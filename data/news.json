@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-29T01:47:05.229110+00:00",
-  "last_attempt": "2026-11-29T01:47:05.229110+00:00",
+  "last_updated": "2026-11-29T03:53:30.796364+00:00",
+  "last_attempt": "2026-11-29T03:53:30.796364+00:00",
   "timezone": "UTC; affichage en heure de Paris dans le navigateur",
   "article_count": 300,
   "raw_article_count": 907,
-  "unique_story_count": 820,
+  "unique_story_count": 817,
   "sources_configured": 46,
   "sources_with_errors": [
     "Actu.fr",
@@ -13,22 +13,22 @@
     "Le Point"
   ],
   "note": "Certains flux n’ont pas répondu lors de cette collecte : Actu.fr, Les Échos, La Voix du Nord, Le Point. La sélection peut donc être incomplète.",
-  "featured_window_start": "2026-10-30T01:47:05.229110+00:00",
-  "featured_window_end": "2026-11-29T01:47:05.229110+00:00",
+  "featured_window_start": "2026-10-30T03:53:30.796364+00:00",
+  "featured_window_end": "2026-11-29T03:53:30.796364+00:00",
   "featured_pool_count": 904,
   "featured_sources_count": 42,
   "featured_ranking_method": "diversité des médias, volume d'articles liés, position dans les flux RSS et fraîcheur sur 30 jours",
   "featured_news": [
     {
-      "id": "7d03fd4f0d82",
-      "title": "Présidentielle 2027 : le plan de Marine Le Pen pour conquérir la jeunesse",
-      "summary": "Exonération partielle d’impôt sur le revenu, gratuité du permis de conduire, lancement d’une chaîne Twitch : lors de sa première convention nationale de la jeunesse, le RN a détaillé sa stratégie pour rivaliser avec Jean-Luc Mélenchon et David Lisnard auprès des jeunes électeurs.",
-      "source": "Le JDD",
+      "id": "91e10a0c8fbd",
+      "title": "Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
+      "summary": "<p>Le bras de fer se poursuit entre Gabriel Attal et Édouard Philippe sur <a href=\"https://www.20minutes.fr/politique/4266444-20261128-direct-presidentielle-2027-plan-pen-outre-mer-melenchon-veut-nouvelle-relation-franco-allemande\">la présidentielle 2027</a>. Le premier a de nouveau mis samedi la pression sur le second au sujet d’une primaire de la…",
+      "source": "20 Minutes",
       "feed_rank": 1,
-      "url": "https://www.lejdd.fr/politique/presidentielle-2027-le-plan-de-marine-le-pen-pour-conquerir-la-jeunesse-189975",
-      "published_at": "2026-11-29T01:31:42+00:00",
+      "url": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149",
+      "published_at": "2026-11-29T02:45:22+00:00",
       "category": "Société",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : le plan de Marine Le Pen pour conquérir la jeunesse ».",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire ».",
       "coverage_sources": [
         "France Info (Radio)",
         "Franceinfo (TV)",
@@ -62,9 +62,9 @@
         "INA – La Revue des médias"
       ],
       "coverage_count": 30,
-      "mention_count": 101,
-      "importance_score": 33.953,
-      "latest_coverage_at": "2026-11-29T01:31:42+00:00"
+      "mention_count": 102,
+      "importance_score": 33.966,
+      "latest_coverage_at": "2026-11-29T02:45:22+00:00"
     },
     {
       "id": "114ea3f08edc",
@@ -92,7 +92,7 @@
       ],
       "coverage_count": 12,
       "mention_count": 12,
-      "importance_score": 24.484,
+      "importance_score": 24.463,
       "latest_coverage_at": "2026-11-28T21:31:42+00:00"
     },
     {
@@ -120,7 +120,7 @@
       ],
       "coverage_count": 11,
       "mention_count": 13,
-      "importance_score": 23.79,
+      "importance_score": 23.784,
       "latest_coverage_at": "2026-11-28T17:50:12+00:00"
     },
     {
@@ -146,7 +146,7 @@
       ],
       "coverage_count": 9,
       "mention_count": 9,
-      "importance_score": 21.854,
+      "importance_score": 21.848,
       "latest_coverage_at": "2026-11-28T19:39:25+00:00"
     },
     {
@@ -171,8 +171,32 @@
       ],
       "coverage_count": 8,
       "mention_count": 8,
-      "importance_score": 20.895,
+      "importance_score": 20.871,
       "latest_coverage_at": "2026-11-28T17:53:40+00:00"
+    },
+    {
+      "id": "690ec16f3791",
+      "title": "Black Friday : de faux sites plus vrais que nature",
+      "summary": "Le Black Friday est une opération commerciale qui a, de nouveau, déferlé sur la France en cette année 2026. Attention toutefois aux arnaques : les promotions les plus alléchantes cachent parfois de faux sites qui n'ont rien à vendre, mais beaucoup à vous prendre. Amazon, Fnac, la billetterie de concerts Live Nation, Intermarché ou Leroy Merlin : les…",
+      "source": "TF1 Info (TF1 / LCI)",
+      "feed_rank": 24,
+      "url": "https://www.tf1info.fr/conso/videos/video-black-friday-de-faux-sites-plus-vrais-que-nature-7524-2478736.html",
+      "published_at": "2026-11-28T19:50:15+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité musicale illustre la construction d'une communauté autour d'un artiste ou d'un événement. Les équipes de communication peuvent observer l'articulation entre identité visuelle, réseaux sociaux, expérience en direct et relais des fans. Sujet suivi : « Black Friday : de faux sites plus vrais que nature ».",
+      "coverage_sources": [
+        "TF1 Info (TF1 / LCI)",
+        "Euronews",
+        "RMC",
+        "Alternatives économiques",
+        "Futura",
+        "Konbini",
+        "Creapills"
+      ],
+      "coverage_count": 7,
+      "mention_count": 8,
+      "importance_score": 20.301,
+      "latest_coverage_at": "2026-11-28T19:50:15+00:00"
     },
     {
       "id": "f4ea15e5c0b9",
@@ -194,7 +218,7 @@
       ],
       "coverage_count": 6,
       "mention_count": 9,
-      "importance_score": 19.729,
+      "importance_score": 19.718,
       "latest_coverage_at": "2026-11-28T22:02:48+00:00"
     },
     {
@@ -217,7 +241,7 @@
       ],
       "coverage_count": 6,
       "mention_count": 6,
-      "importance_score": 19.123,
+      "importance_score": 19.11,
       "latest_coverage_at": "2026-11-28T22:04:14+00:00"
     },
     {
@@ -240,7 +264,7 @@
       ],
       "coverage_count": 6,
       "mention_count": 6,
-      "importance_score": 18.836,
+      "importance_score": 18.83,
       "latest_coverage_at": "2026-11-28T23:04:00+00:00"
     },
     {
@@ -262,7 +286,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 7,
-      "importance_score": 18.334,
+      "importance_score": 18.329,
       "latest_coverage_at": "2026-11-28T17:44:37+00:00"
     },
     {
@@ -270,7 +294,7 @@
       "title": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
       "summary": "Les prix des denrées ont déjà progressé de 1,3 % sur un an en novembre, selon les données publiées vendredi par l’Insee. Cette augmentation s’explique notamment par la forte hausse des étiquettes sur les produits frais, qui ont bondi de 9,4 % par rapport à novembre 2025.",
       "source": "Le Monde",
-      "feed_rank": 10,
+      "feed_rank": 9,
       "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
       "published_at": "2026-11-28T22:52:29+00:00",
       "category": "Politique",
@@ -284,7 +308,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 5,
-      "importance_score": 18.104,
+      "importance_score": 18.098,
       "latest_coverage_at": "2026-11-28T22:52:29+00:00"
     },
     {
@@ -306,7 +330,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 6,
-      "importance_score": 18.102,
+      "importance_score": 18.097,
       "latest_coverage_at": "2026-11-28T17:40:03+00:00"
     },
     {
@@ -328,7 +352,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 5,
-      "importance_score": 17.959,
+      "importance_score": 17.935,
       "latest_coverage_at": "2026-11-28T20:19:45+00:00"
     },
     {
@@ -350,7 +374,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 5,
-      "importance_score": 17.883,
+      "importance_score": 17.859,
       "latest_coverage_at": "2026-11-28T22:31:13+00:00"
     },
     {
@@ -358,7 +382,7 @@
       "title": "Protoxyde d'azote : une saisie à 900 000 euros",
       "summary": "Plus de 500 000 cartouches de protoxyde d'azote ont été retrouvées dans un entrepôt de Rosny-sous-Bois. Vendredi dernier, les policiers pensaient intervenir sur un trafic de drogue, c'était du gaz hilarant. Le produit est interdit à la vente aux mineurs et sa consommation sera bientôt passible d'un an de prison. Les séquelles peuvent être irréversibles…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 21,
+      "feed_rank": 22,
       "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-protoxyde-d-azote-une-saisie-a-900-000-euros-70226-2478738.html",
       "published_at": "2026-11-28T20:00:17+00:00",
       "category": "Économie",
@@ -372,7 +396,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 6,
-      "importance_score": 17.781,
+      "importance_score": 17.759,
       "latest_coverage_at": "2026-11-28T20:00:17+00:00"
     },
     {
@@ -393,7 +417,7 @@
       ],
       "coverage_count": 4,
       "mention_count": 8,
-      "importance_score": 17.294,
+      "importance_score": 17.288,
       "latest_coverage_at": "2026-11-28T23:14:04+00:00"
     },
     {
@@ -414,7 +438,7 @@
       ],
       "coverage_count": 4,
       "mention_count": 5,
-      "importance_score": 16.79,
+      "importance_score": 16.784,
       "latest_coverage_at": "2026-11-28T22:13:24+00:00"
     },
     {
@@ -435,7 +459,7 @@
       ],
       "coverage_count": 4,
       "mention_count": 5,
-      "importance_score": 16.547,
+      "importance_score": 16.541,
       "latest_coverage_at": "2026-11-28T20:22:42+00:00"
     },
     {
@@ -456,7 +480,7 @@
       ],
       "coverage_count": 4,
       "mention_count": 4,
-      "importance_score": 16.376,
+      "importance_score": 16.37,
       "latest_coverage_at": "2026-11-28T22:20:52+00:00"
     },
     {
@@ -477,38 +501,50 @@
       ],
       "coverage_count": 4,
       "mention_count": 4,
-      "importance_score": 16.348,
+      "importance_score": 16.343,
       "latest_coverage_at": "2026-11-28T20:43:00+00:00"
-    },
-    {
-      "id": "e3dfb77e40f2",
-      "title": "\"C’est une double peine\" : les sinistrés du Nord face au froid après les inondations",
-      "summary": "Le premier coup de froid de la saison arrive dans l’est du pays, mais également dans le nord avec des températures qui ont atteint -4 degrés dans les Hauts-de-France. Le gel et le froid viennent s’ajouter à l’humidité pour les victimes des inondations dans près de 200 communes du Montreuillois où l’état de catastrophe naturelle a été reconnu.",
-      "source": "Franceinfo (TV)",
-      "feed_rank": 10,
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/c-est-une-double-peine-les-sinistres-du-nord-face-au-froid-apres-les-inondations_8305098.html#xtor=RSS-3-[lestitres]",
-      "published_at": "2026-11-28T20:21:47+00:00",
-      "category": "Environnement",
-      "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « \"C’est une double peine\" : les sinistrés du Nord face au froid après les inondations ».",
-      "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "TF1 Info (TF1 / LCI)",
-        "Paris Match"
-      ],
-      "coverage_count": 4,
-      "mention_count": 4,
-      "importance_score": 16.187,
-      "latest_coverage_at": "2026-11-28T20:21:47+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "2e086253214f",
+      "title": "Football : Sima gratifie le RC Lens du premier quintuplé de la Ligue 1 depuis 2014",
+      "summary": "<p>C&#x27;est un exploit puissance cinq que la <a href=\"https://www.20minutes.fr/sport/ligue-1/\">Ligue 1</a> attendait depuis douze ans. Abdallah Sima a mis un quintuplé samedi, offrant ainsi à <a href=\"https://www.20minutes.fr/sport/rc_lens/\">Lens</a> la victoire à <a href=\"https://www.20minutes.fr/sport/sco_angers/\">Angers</a> (5-2).</p><h2>Une…",
+      "source": "20 Minutes",
+      "feed_rank": 3,
+      "url": "https://www.20minutes.fr/sport/football/4266544-20261129-football-sima-gratifie-rc-lens-premier-quintuple-ligue-1-depuis-2014?at_medium=display&at_campaign=149",
+      "published_at": "2026-11-29T03:38:09+00:00",
+      "category": "Sport",
+      "communication_angle": "Le sport associe performance, émotion collective et exposition médiatique. Cette actualité permet d'analyser la réputation d'un athlète ou d'un club, la communication des sponsors et la nécessité de réagir vite sans commenter à chaud des informations non vérifiées. Sujet suivi : « Football : Sima gratifie le RC Lens du premier quintuplé de la Ligue 1 depuis 2014 ».",
+      "coverage_sources": [
+        "20 Minutes"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "91e10a0c8fbd",
+      "title": "Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
+      "summary": "<p>Le bras de fer se poursuit entre Gabriel Attal et Édouard Philippe sur <a href=\"https://www.20minutes.fr/politique/4266444-20261128-direct-presidentielle-2027-plan-pen-outre-mer-melenchon-veut-nouvelle-relation-franco-allemande\">la présidentielle 2027</a>. Le premier a de nouveau mis samedi la pression sur le second au sujet d’une primaire de la…",
+      "source": "20 Minutes",
+      "feed_rank": 1,
+      "url": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149",
+      "published_at": "2026-11-29T02:45:22+00:00",
+      "category": "Société",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire ».",
+      "coverage_sources": [
+        "TF1 Info (TF1 / LCI)",
+        "20 Minutes"
+      ],
+      "coverage_count": 2,
+      "mention_count": 2
+    },
     {
       "id": "f7acb8f5ee84",
       "title": "Football : Alavés brise la série de 10 victoires du Real Madrid, Mbappé buteur en vain",
       "summary": "<p>Le <a href=\"https://www.20minutes.fr/sport/real_madrid/\">Real Madrid</a> a vécu samedi une mauvaise soirée. Vainqueur de ses dix derniers matchs toutes compétitions confondues, le club a vu sa série stoppée par Alavés en Liga (2-1) sous les sifflets du stade Santiago Bernabéu, au terme d’un match houleux où Jude Bellingham a reçu un carton…",
       "source": "20 Minutes",
-      "feed_rank": 2,
+      "feed_rank": 5,
       "url": "https://www.20minutes.fr/sport/football/4266536-20261129-football-alaves-brise-serie-10-victoires-real-madrid-mbappe-buteur-vain?at_medium=display&at_campaign=149",
       "published_at": "2026-11-29T01:33:40+00:00",
       "category": "Culture",
@@ -562,10 +598,11 @@
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Un civil palestinien tué par l’armée israélienne en Cisjordanie » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
+        "Le Monde",
         "Ouest-France"
       ],
-      "coverage_count": 1,
-      "mention_count": 1
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
       "id": "87caaa4feb67",
@@ -588,7 +625,7 @@
       "title": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
       "summary": "Remaniant la copie du gouvernement, les sénateurs se sont notamment opposés à l’une des mesures les plus décriées par les élus locaux : la réduction de près de 2,1 milliards d’euros du fonds de compensation pour la TVA, principal soutien de l’Etat à l’investissement des collectivités.",
       "source": "Le Monde",
-      "feed_rank": 12,
+      "feed_rank": 11,
       "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
       "published_at": "2026-11-28T23:59:57+00:00",
       "category": "Politique",
@@ -659,6 +696,22 @@
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Basket-ball. N2M : Montaigu, implacable à domicile face à son dauphin Garonne, conforte sa place de leader ».",
       "coverage_sources": [
         "Ouest-France"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "2ab7b0cb5710",
+      "title": "Nivat Soir du samedi 28 novembre 2026",
+      "summary": "Au sommaire : 1 600 drones en 24h sur la Russie, Kiev frappe fort. La ministre Sabrina Roubache est l'invitée de LCI. La France en récession : le pire est à venir ? Avoir son réseau satellitaire, Poutine en rêve.",
+      "source": "TF1 Info (TF1 / LCI)",
+      "feed_rank": 1,
+      "url": "https://www.tf1info.fr/replay-lci/videos/video-nivat-soir-du-samedi-28-novembre-2026-2478768.html",
+      "published_at": "2026-11-28T23:14:44+00:00",
+      "category": "Politique",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Nivat Soir du samedi 28 novembre 2026 ».",
+      "coverage_sources": [
+        "TF1 Info (TF1 / LCI)"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -876,7 +929,7 @@
       "title": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
       "summary": "Les prix des denrées ont déjà progressé de 1,3 % sur un an en novembre, selon les données publiées vendredi par l’Insee. Cette augmentation s’explique notamment par la forte hausse des étiquettes sur les produits frais, qui ont bondi de 9,4 % par rapport à novembre 2025.",
       "source": "Le Monde",
-      "feed_rank": 10,
+      "feed_rank": 9,
       "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
       "published_at": "2026-11-28T22:52:29+00:00",
       "category": "Politique",
@@ -1263,7 +1316,7 @@
       "title": "La mort de Jean-Claude Vannier, un des plus imaginatifs arrangeurs et compositeurs des années 1960 et 1970",
       "summary": "Il avait notamment travaillé aux côtés de Serge Gainsbourg pour l’album-concept « Histoire de Melody Nelson », mais aussi avec Michel Polnareff, Johnny Hallyday ou Brigitte Fontaine. Il s’est éteint le 26 novembre à l’âge de 83 ans.",
       "source": "Le Monde",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.lemonde.fr/disparitions/article/2026/11/28/la-mort-de-jean-claude-vannier-un-des-plus-imaginatifs-arrangeurs-et-compositeurs-des-annees-1960-et-1970_6816148_3382.html",
       "published_at": "2026-11-28T22:02:11+00:00",
       "category": "Société",
@@ -1295,7 +1348,7 @@
       "title": "Procès d’Émilie König : « Là où je peux déverser ma haine »… Comment Émilie König est devenue une figure de Daesh",
       "summary": "<p><strong>À la cour d’assises spécialement composée,</strong></p><p><a href=\"https://www.20minutes.fr/societe/emilie-knig/\">Émilie König</a> le sait pertinemment : lundi soir, lorsque la cour reviendra après avoir délibéré, elle sera condamnée pour association de malfaiteurs terroriste. « Je suis impardonnable », « j’assume pleinement mes…",
       "source": "20 Minutes",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.20minutes.fr/justice/4266136-20261128-proces-emilie-konig-peux-deverser-haine-comment-emilie-konig-devenue-figure-daesh?at_medium=display&at_campaign=149",
       "published_at": "2026-11-28T21:54:59+00:00",
       "category": "Société",
@@ -1344,7 +1397,7 @@
       "title": "\"L'inflation est inévitable\" : les prix des produits alimentaires vont augmenter, prévient Serge Papin",
       "summary": "Le ministre du Commerce, Serge Papin, a annoncé une hausse à venir des prix des produits alimentaires. \"L'inflation dans l'alimentaire est inévitable\", a-t-il prévenu dans les colonnes de \"La Tribune Dimanche\". Cette déclaration intervient avant le début des négociations commerciales annuelles entre distributeurs et industriels, qui s'annoncent houleuses.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.tf1info.fr/politique/l-inflation-est-inevitable-les-prix-des-produits-alimentaires-vont-augmenter-previent-serge-papin-2478766.html",
       "published_at": "2026-11-28T21:50:09+00:00",
       "category": "Politique",
@@ -1458,7 +1511,7 @@
       "title": "Vente aux enchères : une collection de voitures miniatures",
       "summary": "Une vente aux enchères des plus étonnantes aura lieu à Lyon, dimanche. Un collectionneur se sépare d'une trentaine de voitures insolites, des modèles plus audacieux les uns que les autres, conçus en petite quantité au lendemain de la Seconde Guerre mondiale. Des automobiles hautes d'une moyenne d'1,30 m. Qu'elles aient trois ou quatre roues, elles sont…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.tf1info.fr/societe/videos/video-vente-aux-encheres-une-collection-de-voitures-miniatures-96223-2478765.html",
       "published_at": "2026-11-28T21:30:16+00:00",
       "category": "Économie",
@@ -1490,7 +1543,7 @@
       "title": "Des dizaines de milliers de manifestants ont défilé en France contre les violences faites aux femmes",
       "summary": "Le ministère de l'Intérieur dénombre 44.500 manifestants en France ce 28 novembre, dans des cortèges contre les violences faites aux femmes. À Paris, deux cortèges distincts ont défilé à l'initiative de la Fondation des Femmes et de Nous Toutes.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.tf1info.fr/societe/des-dizaines-de-milliers-de-manifestants-ont-defile-en-france-contre-les-violences-faites-aux-femmes-2478752.html",
       "published_at": "2026-11-28T21:26:21+00:00",
       "category": "Société",
@@ -1539,7 +1592,7 @@
       "title": "Opéra de Toulon : un chantier hors norme",
       "summary": "Nous vous emmenons au cœur de l’un des chantiers les plus spectaculaires de la ville de Toulon, que nous avons suivi pendant plusieurs mois. L’Opéra est fermé au public depuis 2023 pour une transformation totale. C’est la première fois depuis son inauguration, en 1862, que ce monument historique fait l’objet d’une rénovation d’une telle ampleur. Les…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.tf1info.fr/traditions-et-patrimoine/videos/video-opera-de-toulon-un-chantier-hors-norme-97599-2478759.html",
       "published_at": "2026-11-28T21:15:16+00:00",
       "category": "Société",
@@ -1555,7 +1608,7 @@
       "title": "Avec les Bleus avant la finale",
       "summary": "Le XV de France va-t-il inscrire un nouveau titre à son palmarès ? Le 29 novembre 2026, les joueurs tricolores joueront la finale du Championnat des nations. Ils vont retrouver sur le terrain la meilleure équipe du monde, l'Afrique du Sud, qu'ils avaient rencontrée et battue en début de la compétition, mais le choc s'annonce tout de même redoutable.…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.tf1info.fr/sport/videos/video-avec-les-bleus-avant-la-finale-12074-2478761.html",
       "published_at": "2026-11-28T21:15:15+00:00",
       "category": "Sport",
@@ -1571,7 +1624,7 @@
       "title": "Tempête aux États-Unis : de nombreux Américains privés d'électricité pour Thanksgiving",
       "summary": "Cette année, la fête de Thanksgiving a largement été perturbée aux États-Unis. Deux tempêtes ont frappé les deux côtes du pays et de nombreuses rues ont été traversées par les eaux. Un million de foyers ont été privés d'électricité et environ 400 vols ont été annulés. À New York, la traditionnelle parade de Thanksgiving a même été reportée",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 7,
+      "feed_rank": 8,
       "url": "https://www.tf1info.fr/environnement-ecologie/videos/video-tempete-aux-etats-unis-de-nombreux-americains-prives-d-electricite-pour-thanksgiving-77809-2478763.html",
       "published_at": "2026-11-28T21:15:07+00:00",
       "category": "International",
@@ -1619,7 +1672,7 @@
       "title": "Chine : des méthodes musclées pour relancer la natalité",
       "summary": "La Chine, qui avait appliqué la politique de l'enfant unique, incite aujourd'hui les femmes à avoir une famille nombreuse. En 2025, le pays a enregistré son plus bas niveau de natalité depuis 1949. Depuis la naissance de son deuxième fils, une femme reçoit chaque mois 800 yuans, ainsi qu'une subvention de 7 500 euros pour l'achat d'un logement et la…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.tf1info.fr/international/videos/video-chine-des-methodes-musclees-pour-relancer-la-natalite-37489-2478756.html",
       "published_at": "2026-11-28T21:05:11+00:00",
       "category": "Politique",
@@ -1715,7 +1768,7 @@
       "title": "LCI Direct du samedi 28 novembre 2026",
       "summary": "Au sommaire : Ukraine, les entrailles du front. Canon français, des forces de l'ordre blessées. La France en récession, qui va payer le prix ? 2027, Lisnard peut-il fédérer au-delà de LR ?",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.tf1info.fr/replay-lci/videos/video-lci-direct-du-samedi-28-novembre-2026-2478725.html",
       "published_at": "2026-11-28T20:56:33+00:00",
       "category": "Économie",
@@ -1731,7 +1784,7 @@
       "title": "Drone à longue portée : l'arme fatale des Ukrainiens",
       "summary": "Dans la nuit de vendredi, Moscou a annoncé avoir détruit 1 200 drones ukrainiens. Les offensives lancées par Kiev sont désormais redoutées par le Kremlin, avec des cibles à des milliers de kilomètres à l'intérieur de la Russie. Les drones ont permis à l'Ukraine de rééquilibrer un peu le rapport de force. Aujourd'hui, le pays est à la pointe de cette…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.tf1info.fr/international/videos/video-drone-a-longue-portee-l-arme-fatale-des-ukrainiens-5243-2478754.html",
       "published_at": "2026-11-28T20:55:11+00:00",
       "category": "Sciences & tech",
@@ -1800,7 +1853,7 @@
       "title": "États-Unis : Un séisme de magnitude 5 fait quelques dégâts à l’aéroport de Los Angeles",
       "summary": "<p>Non, ce n’était pas le Big One. Un séisme de magnitude 5 a frappé la côte ouest des <a href=\"https://www.20minutes.fr/monde/etats-unis/\">États-Unis</a> samedi dans la matinée, touchant notamment l’aéroport de <a href=\"https://www.20minutes.fr/dossier/los_angeles\">Los Angeles</a> où un avion de ligne a dû renoncer à se poser, selon des vidéos diffusées…",
       "source": "20 Minutes",
-      "feed_rank": 11,
+      "feed_rank": 14,
       "url": "https://www.20minutes.fr/planete/4266519-20261128-etats-unis-seisme-magnitude-5-fait-quelques-degats-aeroport-los-angeles?at_medium=display&at_campaign=149",
       "published_at": "2026-11-28T20:47:39+00:00",
       "category": "International",
@@ -1900,7 +1953,7 @@
       "title": "Info/Infox : supermarchés, les balances trompent-elles vraiment les consommateurs ?",
       "summary": "Les supermarchés sont au cœur d'une polémique cette semaine sur les réseaux sociaux. Une vidéo accuse les balances des rayons fruits et légumes d'ajouter quelques grammes et, donc, quelques centimes à la facture. Mais, après vérification, ce n'est pas le magasin qui vole, mais la cliente qui se sert un peu plus de tomates sans les payer. La balance est…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 12,
+      "feed_rank": 13,
       "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-info-infox-supermarches-les-balances-trompent-elles-vraiment-les-consommateurs-21666-2478751.html",
       "published_at": "2026-11-28T20:35:11+00:00",
       "category": "Médias & communication",
@@ -1932,7 +1985,7 @@
       "title": "Oui, on se caille mais on ne vit pas pour autant une vague de froid",
       "summary": "<p>Vous avez sorti les moufles, le bonnet, le <a href=\"https://www.20minutes.fr/tempo/style/4178528-20251019-jetez-sticks-levres-comment-faut-bien-hydrater-levres-selon-dermatologues\">baume à lèvres</a> et vous ne pouvez pas vous empêcher d’adresser un « Ca caille dehors ! » au voisin croisé dans l’ascenseur ? Normal, après un mois de novembre…",
       "source": "20 Minutes",
-      "feed_rank": 3,
+      "feed_rank": 6,
       "url": "https://www.20minutes.fr/planete/4266517-20261128-oui-caille-vit-autant-vague-froid?at_medium=display&at_campaign=149",
       "published_at": "2026-11-28T20:28:21+00:00",
       "category": "Société",
@@ -1980,7 +2033,7 @@
       "title": "Une ville chauffée grâce à l'eau de mer",
       "summary": "Aux Sables-d'Olonne, un système de thalassothermie permet de chauffer plus de 300 logements. Écoles, piscines, palais des congrès… Dix-sept bâtiments publics et privés sont reliés à ce réseau de chaleur. Un dispositif inédit en France, qui utilise l'eau de l'océan. Le coût de l'investissement, huit millions d'euros, sera amorti entre huit et douze ans.…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.tf1info.fr/environnement-ecologie/videos/video-une-ville-chauffee-grace-a-l-eau-de-mer-88786-2478748.html",
       "published_at": "2026-11-28T20:25:12+00:00",
       "category": "Économie",
@@ -1996,7 +2049,7 @@
       "title": "Sécheresse : des sapins plus petits et plus chers",
       "summary": "Si vous êtes un inconditionnel du sapin de Noël, sachez que les ventes débutent traditionnellement ce week-end. Mais cette année, en raison de la sécheresse, il faudra peut-être revoir vos ambitions à la baisse. Les arbres sont plus chers, avec une hausse moyenne de 9 %, et également plus petits. Alors que leur taille habituelle tourne autour de 1,50…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.tf1info.fr/conso/videos/video-secheresse-des-sapins-plus-petits-et-plus-chers-66728-2478746.html",
       "published_at": "2026-11-28T20:25:11+00:00",
       "category": "Environnement",
@@ -2046,7 +2099,7 @@
       "title": "Le marché de Noël pour sauver la saison à Strasbourg",
       "summary": "L’édition 2026 du célèbre marché de Noël de Strasbourg s’est ouverte le 28 novembre. Dans cette ville, le mois de décembre est devenu le plus fréquenté de l'année. Hôteliers et restaurateurs misent tout sur ces prochaines semaines. Elles représentent 15 à 20 % de leurs chiffres d'affaires annuels. Les manifestations de novembre ont paralysé…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 17,
+      "feed_rank": 18,
       "url": "https://www.tf1info.fr/regions/videos/video-le-marche-de-noel-pour-sauver-la-saison-a-strasbourg-33699-2478744.html",
       "published_at": "2026-11-28T20:20:15+00:00",
       "category": "Société",
@@ -2094,7 +2147,7 @@
       "title": "Après les inondations : des températures négatives pour les sinistrés",
       "summary": "Une semaine après les inondations, l'eau s'est retirée des rues à Ramecourt. Les sinistrés doivent désormais faire face à un froid glacial qui empêche les maisons de sécher. Ils ne voient pas le bout du tunnel, mais ils peuvent compter sur la solidarité des entreprises locales. À Brimeux, l'une des communes les plus touchées, la Protection civile…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 19,
+      "feed_rank": 20,
       "url": "https://www.tf1info.fr/meteo/videos/video-apres-les-inondations-des-temperatures-negatives-pour-les-sinistres-25273-2478741.html",
       "published_at": "2026-11-28T20:15:15+00:00",
       "category": "Économie",
@@ -2192,7 +2245,7 @@
       "title": "Météo du 28 novembre 2026 : Prévisions météo à 21h02",
       "summary": "Météo du samedi 28 novembre 2026 à 21h02 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du samedi 28 novembre 2026 à 21h02 et découvrez les températures du jour, du lendemain et des prochains jours en France métropolitaine et en Corse.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 20,
+      "feed_rank": 21,
       "url": "https://www.tf1info.fr/replay-tf1/videos/video-meteo-du-28-novembre-2026-previsions-meteo-a-21h02-2478742.html",
       "published_at": "2026-11-28T20:04:21+00:00",
       "category": "Société",
@@ -2256,7 +2309,7 @@
       "title": "Protoxyde d'azote : une saisie à 900 000 euros",
       "summary": "Plus de 500 000 cartouches de protoxyde d'azote ont été retrouvées dans un entrepôt de Rosny-sous-Bois. Vendredi dernier, les policiers pensaient intervenir sur un trafic de drogue, c'était du gaz hilarant. Le produit est interdit à la vente aux mineurs et sa consommation sera bientôt passible d'un an de prison. Les séquelles peuvent être irréversibles…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 21,
+      "feed_rank": 22,
       "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-protoxyde-d-azote-une-saisie-a-900-000-euros-70226-2478738.html",
       "published_at": "2026-11-28T20:00:17+00:00",
       "category": "Économie",
@@ -2307,7 +2360,7 @@
       "title": "Miss France 2027 - \"Je bois mon café à 10h pile avec une pomme coupée en 4 !\" : l'interview décalée de Marie Villez, Miss Picardie",
       "summary": "Marie Villez, Miss Picardie, est candidate à l'élection de Miss France 2027 qui aura lieu le 12 décembre à l'Arena Futuroscope. Pour TF1info, elle s'est prêtée à un portrait chinois remanié.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 22,
+      "feed_rank": 23,
       "url": "https://www.tf1info.fr/culture/miss-france-2027-l-interview-decalee-de-marie-villez-miss-picardie-je-bois-mon-cafe-a-10h-pile-avec-une-pomme-coupee-en-4-2474367.html",
       "published_at": "2026-11-28T20:00:00+00:00",
       "category": "Politique",
@@ -2388,7 +2441,7 @@
       "title": "Black Friday : de faux sites plus vrais que nature",
       "summary": "Le Black Friday est une opération commerciale qui a, de nouveau, déferlé sur la France en cette année 2026. Attention toutefois aux arnaques : les promotions les plus alléchantes cachent parfois de faux sites qui n'ont rien à vendre, mais beaucoup à vous prendre. Amazon, Fnac, la billetterie de concerts Live Nation, Intermarché ou Leroy Merlin : les…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 23,
+      "feed_rank": 24,
       "url": "https://www.tf1info.fr/conso/videos/video-black-friday-de-faux-sites-plus-vrais-que-nature-7524-2478736.html",
       "published_at": "2026-11-28T19:50:15+00:00",
       "category": "Société",
@@ -2469,7 +2522,7 @@
       "title": "Navire échoué près d'Ibiza : opération remorquage",
       "summary": "Un remorquage périlleux a commencé cet après-midi au large d’Ibiza, en Espagne. Le cargo, qui a chaviré le jeudi 26 novembre, est toujours retourné. Les autorités espagnoles espèrent pomper sa cargaison de diesel le plus vite possible. Selon elles, le redressement et le déchargement du carburant du navire en pleine mer augmenteraient le risque de…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 24,
+      "feed_rank": 25,
       "url": "https://www.tf1info.fr/international/videos/video-navire-echoue-pres-d-ibiza-operation-remorquage-61810-2478734.html",
       "published_at": "2026-11-28T19:40:14+00:00",
       "category": "Économie",
@@ -2479,22 +2532,6 @@
       ],
       "coverage_count": 1,
       "mention_count": 2
-    },
-    {
-      "id": "f733e5745f8d",
-      "title": "Le JT de 20 heures de TF1 du samedi 28 novembre 2026",
-      "summary": "Retrouvez en replay l’émission « JT 20h WE » du samedi 28 novembre 2026.",
-      "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 25,
-      "url": "https://www.tf1info.fr/replay-tf1/videos/video-le-jt-de-20-heures-de-tf1-du-samedi-28-novembre-2026-2478739.html",
-      "published_at": "2026-11-28T19:39:33+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Le JT de 20 heures de TF1 du samedi 28 novembre 2026 » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "TF1 Info (TF1 / LCI)"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
     },
     {
       "id": "7a870bee98e8",
@@ -2847,11 +2884,10 @@
       "category": "Politique",
       "communication_angle": "Cette mobilisation révèle un écart possible entre le discours des organisations et l'expérience vécue par leurs publics. Elle demande d'écouter les revendications, de reconnaître les impacts concrets et d'éviter les formules toutes faites qui risquent d'envenimer le dialogue. Sujet suivi : « Paris. Violences faites aux femmes : « On ne lâche rien ! »… les manifestants pressent pour une loi intégrale ».",
       "coverage_sources": [
-        "Le Monde",
         "Le Dauphiné Libéré"
       ],
-      "coverage_count": 2,
-      "mention_count": 2
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "565ea1613ec7",
@@ -2922,7 +2958,7 @@
       "title": "Ligue 1 : Abdallah Sima inscrit un quintuplé à Angers et permet à Lens de se relancer",
       "summary": "L’attaquant sénégalais de 25 ans a réalisé une prestation exceptionnelle, samedi, lors de la victoire des Sang et Or sur la pelouse angevine (5-2). Il a inscrit les cinq buts lensois, dont quatre en deuxième période.",
       "source": "Le Monde",
-      "feed_rank": 11,
+      "feed_rank": 10,
       "url": "https://www.lemonde.fr/sport/article/2026/11/28/ligue-1-abdallah-sima-inscrit-un-quintuple-a-angers-et-permet-a-lens-de-se-relancer_6816140_3242.html",
       "published_at": "2026-11-28T18:44:49+00:00",
       "category": "Sport",
@@ -3101,7 +3137,7 @@
       "title": "Pauline Ferrand-Prévot ne veut plus qu’on l’appelle par son nom de famille",
       "summary": "<p>Les initiales les plus connues du cyclisme féminin vont bientôt disparaître, au profil d’un nouveau surnom auquel il va falloir s’habituer. Exit PFP, pour <a href=\"https://www.20minutes.fr/sport/cyclisme/4243642-20260912-routine-sert-guide-dessous-prepa-cycliste-pauline-ferrand-prevot\">Pauline Ferrand-Prévot</a>, championne olympique en 2024 et…",
       "source": "20 Minutes",
-      "feed_rank": 22,
+      "feed_rank": 24,
       "url": "https://www.20minutes.fr/sport/cyclisme/4266509-20261128-pauline-ferrand-prevot-veut-plus-appelle-nom-famille?at_medium=display&at_campaign=149",
       "published_at": "2026-11-28T18:23:17+00:00",
       "category": "Société",
@@ -3230,7 +3266,7 @@
       "title": "PSG - Lorient : Dembélé leur a tout fait, Paris n'a pas eu besoin de forcer... Le match à revivre en direct",
       "summary": "Le PSG accueille le FC Lorient au Parc des Princes samedi soir, quatre jours après avoir concédé le nul face à la Roma en Ligue des champions et affiché de gros manques en attaque",
       "source": "20 Minutes",
-      "feed_rank": 12,
+      "feed_rank": 15,
       "url": "https://www.20minutes.fr/sport/football/ligue-1/4266286-20261128-direct-psg-lorient-dembele-fait-trembler-barre-paris-demarre-fort?at_medium=display&at_campaign=149",
       "published_at": "2026-11-28T18:02:36+00:00",
       "category": "Sport",
@@ -3614,7 +3650,7 @@
       "title": "La France appelle à des élections en Palestine début 2027",
       "summary": "<p>Huit pays (Australie, Belgique, Canada, France, Luxembourg, Norvège, <a href=\"https://www.20minutes.fr/dossier/pologne\">Pologne</a> et Royaume-Uni) se mobilisent pour des élections rapides en <a href=\"https://www.20minutes.fr/monde/palestine/\">Palestine</a> jugeant dans une déclaration conjointe « le renouvellement démocratique palestinien…",
       "source": "20 Minutes",
-      "feed_rank": 9,
+      "feed_rank": 11,
       "url": "https://www.20minutes.fr/monde/pologne/4266507-20261128-france-appelle-elections-palestine-debut-2027?at_medium=display&at_campaign=149",
       "published_at": "2026-11-28T17:43:59+00:00",
       "category": "Politique",
@@ -4111,23 +4147,6 @@
       "mention_count": 1
     },
     {
-      "id": "fe23ec32eb8f",
-      "title": "Cinq personnes mises en examen pour \"meurtre en bande organisée\" après la mort d'un jeune homme non loin des Champs-Elysées lors du sacre européen du PSG",
-      "summary": "Le jeune homme avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, \"saignant abondamment du visage\".",
-      "source": "Franceinfo (TV)",
-      "feed_rank": 13,
-      "url": "https://www.franceinfo.fr/societe/justice/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-jeune-homme-aux-abords-des-champs-elysees_8304834.html#xtor=RSS-3-[lestitres]",
-      "published_at": "2026-11-28T17:04:32+00:00",
-      "category": "Politique",
-      "communication_angle": "Cette décision ou prise de position influe sur le débat public. Le communicant doit identifier les publics touchés, séparer annonce et mesure effective et anticiper les questions qui pourraient émerger. Pour travailler ce cas, partez du sujet précis — « Cinq personnes mises en examen pour \"meurtre en bande organisée\" après la mort d'un jeune homme non loin des Champs-Elysées lors du sacre européen du  » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)"
-      ],
-      "coverage_count": 2,
-      "mention_count": 2
-    },
-    {
       "id": "49f89470797a",
       "title": "\"J’ai ma part de responsabilité. Quand on donne quinze jours de vacances…\" : les raisons de la contre-performance du MHR à l’UBB",
       "summary": "Montpellier a pris une fessée à Bordeaux-Bègles (40-10), ce samedi 28 novembre. Apathiques, indisciplinés et absents dans tous les secteurs de jeu, les joueurs du MHR n’ont jamais existé face à une équipe de l’UBB...",
@@ -4235,22 +4254,6 @@
       "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « “En roue libre”, “Douce Nuit”, “Blade Runner 2099”… Que valent les séries de la semaine ? ».",
       "coverage_sources": [
         "Télérama"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "86e4f8a95970",
-      "title": "« Je n’aurais pas réussi si j’avais gardé mon prénom arabe » : confrontés au racisme, ils ont été contraints de changer de nom pour pouvoir travailler",
-      "summary": "Ils se prénomment Karim, Hakima, Khadija mais, au travail, se font appeler Alexandre, Isabelle, Hélène. Dissimuler ses origines pour décrocher un emploi ou un contrat est un choix qui, même quand il est assumé, peut avoir un fort impact identitaire.",
-      "source": "Le Monde",
-      "feed_rank": 16,
-      "url": "https://www.lemonde.fr/intimites/article/2026/11/28/je-n-aurais-pas-reussi-si-j-avais-garde-mon-prenom-arabe-confrontes-au-racisme-ils-ont-ete-contraints-de-changer-de-nom-pour-pouvoir-travailler_6816131_6190330.html",
-      "published_at": "2026-11-28T17:00:06+00:00",
-      "category": "Économie",
-      "communication_angle": "Cette actualité concerne des personnes et la relation entre une organisation et ses équipes. La communication interne doit être cohérente avec les décisions réelles, préciser le calendrier et les accompagnements prévus, et respecter la dignité des personnes concernées. Sujet suivi : « « Je n’aurais pas réussi si j’avais gardé mon prénom arabe » : confrontés au racisme, ils ont été contraints de changer de nom pour pouvoir travailler ».",
-      "coverage_sources": [
-        "Le Monde"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -4726,6 +4729,25 @@
       "mention_count": 1
     },
     {
+      "id": "d77d2fe2d5f7",
+      "title": "Violences après le sacre du PSG : cinq personnes mises en examen pour « meurtre en bande organisée » d’un homme près des Champs-Elysées",
+      "summary": "L’homme, roué de coups, avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, après la victoire du PSG face à Arsenal en finale de la Ligue des champions, « saignant abondamment du visage », a rappelé le parquet.",
+      "source": "Le Monde",
+      "feed_rank": 15,
+      "url": "https://www.lemonde.fr/societe/article/2026/11/28/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-homme-pres-des-champs-elysees_6816127_3224.html",
+      "published_at": "2026-11-28T16:23:38+00:00",
+      "category": "Politique",
+      "communication_angle": "Cette décision ou prise de position influe sur le débat public. Le communicant doit identifier les publics touchés, séparer annonce et mesure effective et anticiper les questions qui pourraient émerger. Pour travailler ce cas, partez du sujet précis — « Violences après le sacre du PSG : cinq personnes mises en examen pour « meurtre en bande organisée » d’un homme près des Champs-Elysées » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
+        "Le Monde",
+        "Sud Ouest"
+      ],
+      "coverage_count": 4,
+      "mention_count": 4
+    },
+    {
       "id": "9a34d8bd656c",
       "title": "Haute-Saône : l'activité d'un abattoir suspendue après une plainte de L214 pour «sévices graves»",
       "summary": "Le préfet de Haute-Saône a suspendu l'activité d'abattage des animaux de boucherie à Luxeuil-les-Bains. L'établissement est visé par une enquête judiciaire après une plainte de l'association L214 et la diffusion d'images. L'activité d'abattage est suspendue à Luxeuil-les-Bains. La préfecture de Haute-Saône a annoncé vendredi 27 novembre cette décision,…",
@@ -4751,22 +4773,6 @@
       "published_at": "2026-11-28T16:20:21+00:00",
       "category": "Économie",
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : à quoi ressemble le programme ultra libéral de David Lisnard ? ».",
-      "coverage_sources": [
-        "Sud Ouest"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "61bb3e132689",
-      "title": "Meurtre en bande organisée à Paris : cinq personnes écrouées après les violences du sacre du PSG",
-      "summary": "Cinq suspects ont été mis en examen et placés en détention provisoire après le lynchage mortel d’un jeune homme en marge des célébrations du titre du PSG en mai dernier",
-      "source": "Sud Ouest",
-      "feed_rank": 17,
-      "url": "https://www.sudouest.fr/sport/meurtre-en-bande-organisee-a-paris-cinq-personnes-ecrouees-apres-les-violences-du-sacre-du-psg-31708117.php",
-      "published_at": "2026-11-28T16:20:04+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Meurtre en bande organisée à Paris : cinq personnes écrouées après les violences du sacre du PSG » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "Sud Ouest"
       ],
@@ -4988,7 +4994,7 @@
       "source": "Le Monde",
       "feed_rank": 2,
       "url": "https://www.lemonde.fr/international/article/2026/11/28/guerre-en-ukraine-dans-les-tranchees-d-une-foret-de-la-banlieue-de-kiev-des-adolescents-s-entrainent-a-la-guerre_6816126_3210.html",
-      "published_at": "2026-11-28T16:00:07+00:00",
+      "published_at": "2026-11-28T16:00:02+00:00",
       "category": "Médias & communication",
       "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « Guerre en Ukraine : dans les tranchées d’une forêt de la banlieue de Kiev, des adolescents s’entraînent à la guerre ».",
       "coverage_sources": [
@@ -5050,7 +5056,7 @@
       "title": "« Mon pistolet à moi, c’est un pistolet à eau »… Michel Drucker revient sur ses échanges avec Pascal Praud sur CNews",
       "summary": "<p>C’est la séquence télé qui fait le buzz depuis ce 27 novembre. De passage sur le plateau de L’Heure des pros sur <a href=\"https://www.20minutes.fr/medias/cnews/\">CNews</a> pour assurer la promotion de son livre, <a href=\"https://www.20minutes.fr/television/michel-drucker/\">Michel Drucker</a> a surpris tout le monde en bousculant <a…",
       "source": "20 Minutes",
-      "feed_rank": 10,
+      "feed_rank": 12,
       "url": "https://www.20minutes.fr/arts-stars/television/4266500-20261128-pistolet-pistolet-eau-michel-drucker-revient-echanges-pascal-praud-cnews?at_medium=display&at_campaign=149",
       "published_at": "2026-11-28T15:56:09+00:00",
       "category": "Sport",
@@ -5105,22 +5111,6 @@
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Owen Chow : treize ans de prison, le prix de la démocratie à Hong Kong ».",
       "coverage_sources": [
         "Courrier International"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "a899e8be30e6",
-      "title": "MotoGP : La moto du champion du monde Marc Marquez prend feu",
-      "summary": "<p>Il a annoncé qu’il <a href=\"https://www.20minutes.fr/sport/moto-gp/4266237-20261127-espagne-surprise-generale-marc-marquez-annonce-fin-carriere-issue-week-end-grand-prix\">participait à ses dernières courses ce week-end</a>. Une énorme surprise que personne n’avait vu venir. Mais ce n’était pas fini. Ce samedi, Marc Marquez a vu sa Ducati prendre feu…",
-      "source": "20 Minutes",
-      "feed_rank": 24,
-      "url": "https://www.20minutes.fr/sport/moto-gp/4266496-20261128-motogp-moto-champion-monde-marc-marquez-prend-feu?at_medium=display&at_campaign=149",
-      "published_at": "2026-11-28T15:46:46+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « MotoGP : La moto du champion du monde Marc Marquez prend feu » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "20 Minutes"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -5353,6 +5343,22 @@
       ],
       "coverage_count": 3,
       "mention_count": 3
+    },
+    {
+      "id": "a4a651262f84",
+      "title": "En Algérie, les «enfants de l’aube» suscitent la polémique",
+      "summary": "Une opération très médiatisée envoie de jeunes garçons à la prière dans les mosquées avant le lever du soleil. Critiquée par une frange de la population algérienne, dont la directrice du quotidien «El Fadjr» qui doit comparaître devant la justice dimanche 29 novembre, l’affaire a pris une tournure politique.",
+      "source": "Libération",
+      "feed_rank": 8,
+      "url": "https://www.liberation.fr/international/afrique/en-algerie-les-enfants-de-laube-suscitent-la-polemique-20261128_3C7NCZ7WGJGZZCJHTWNAM3A6JY/",
+      "published_at": "2026-11-28T15:22:00+00:00",
+      "category": "Politique",
+      "communication_angle": "Cette controverse ou mise en cause se joue aussi sur le terrain de la confiance. Pour les communicants, le travail consiste à distinguer les faits confirmés des réactions, préparer une réponse vérifiable et éviter une prise de parole défensive qui aggraverait la crise. Sujet suivi : « En Algérie, les «enfants de l’aube» suscitent la polémique ».",
+      "coverage_sources": [
+        "Libération"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
     }
   ]
 }
