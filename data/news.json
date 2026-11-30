@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-30T00:02:41.402405+00:00",
-  "last_attempt": "2026-11-30T00:02:41.402405+00:00",
+  "last_updated": "2026-11-30T01:00:14.404809+00:00",
+  "last_attempt": "2026-11-30T01:00:14.404809+00:00",
   "timezone": "UTC; affichage en heure de Paris dans le navigateur",
   "article_count": 300,
   "raw_article_count": 906,
-  "unique_story_count": 779,
+  "unique_story_count": 778,
   "sources_configured": 46,
   "sources_with_errors": [
     "Actu.fr",
@@ -13,22 +13,22 @@
     "Le Point"
   ],
   "note": "Certains flux n’ont pas répondu lors de cette collecte : Actu.fr, Les Échos, La Voix du Nord, Le Point. La sélection peut donc être incomplète.",
-  "featured_window_start": "2026-10-31T00:02:41.402405+00:00",
-  "featured_window_end": "2026-11-30T00:02:41.402405+00:00",
+  "featured_window_start": "2026-10-31T01:00:14.404809+00:00",
+  "featured_window_end": "2026-11-30T01:00:14.404809+00:00",
   "featured_pool_count": 904,
   "featured_sources_count": 42,
   "featured_ranking_method": "diversité des médias, volume d'articles liés, position dans les flux RSS et fraîcheur sur 30 jours",
   "featured_news": [
     {
-      "id": "a8664adb76c7",
-      "title": "Élections législatives en Espagne : la droite remporte les élections et devrait diriger le pays avec le soutien de l’extrême droite",
-      "summary": "Avec 132 sièges, le Parti Populaire de droite de Alberto Nuñez Feijoo remporte les législatives du dimanche 29 novembre, face au Premier ministre sortant, le socialiste Pedro Sanchez, arrivé second avec 116 députés élus. La droite devrait s’allier à l’extrême droite qui, avec 52 sièges, lui assurerait la majorité absolue.",
-      "source": "Ouest-France",
+      "id": "bf71db34313f",
+      "title": "Financement libyen : la cour d'appel rend sa décision, Nicolas Sarkozy joue sa liberté",
+      "summary": "La cour d'appel de Paris rendra sa décision lundi après-midi à l'encontre de dix prévenus, dont l'ancien président Nicolas Sarkozy, dans le dossier des soupçons de financement libyen de sa campagne de 2007. Il avait été condamné, en première instance, à cinq ans de prison.",
+      "source": "France 24",
       "feed_rank": 1,
-      "url": "https://www.ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-alberto-nunez-feijoo-arrive-en-tete-devant-pedro-sanchez-selon-de-premieres-estimations-334a890c-ec0d-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-      "published_at": "2026-11-29T23:47:38+00:00",
+      "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+      "published_at": "2026-11-30T00:09:04+00:00",
       "category": "Politique",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Élections législatives en Espagne : la droite remporte les élections et devrait diriger le pays avec le soutien de l’extrême droite ».",
+      "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « Financement libyen : la cour d'appel rend sa décision, Nicolas Sarkozy joue sa liberté ».",
       "coverage_sources": [
         "France Info (Radio)",
         "Franceinfo (TV)",
@@ -67,9 +67,37 @@
         "Télérama"
       ],
       "coverage_count": 35,
-      "mention_count": 243,
-      "importance_score": 36.621,
-      "latest_coverage_at": "2026-11-29T23:55:14+00:00"
+      "mention_count": 242,
+      "importance_score": 36.612,
+      "latest_coverage_at": "2026-11-30T00:09:04+00:00"
+    },
+    {
+      "id": "1d8c29ce8867",
+      "title": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
+      "summary": "Israël autorise un \"déploiement pilote\" de la Force internationale de stabilisation (ISF) prévue par le plan de paix de Donald Trump à Gaza. Ce plan prévoit également un retrait progressif de l'armée israélienne de la bande de Gaza, ce qu'Israël refuse avant le désarmement complet du Hamas.",
+      "source": "France 24",
+      "feed_rank": 5,
+      "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
+      "published_at": "2026-11-29T21:42:24+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu ».",
+      "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
+        "Le Monde",
+        "France 24",
+        "RFI",
+        "Libération",
+        "Ouest-France",
+        "Sud Ouest",
+        "L'Humanité",
+        "La Croix",
+        "Le Dauphiné Libéré"
+      ],
+      "coverage_count": 11,
+      "mention_count": 13,
+      "importance_score": 24.011,
+      "latest_coverage_at": "2026-11-29T21:42:24+00:00"
     },
     {
       "id": "d8dcdf2a2533",
@@ -94,37 +122,35 @@
         "Valeurs actuelles"
       ],
       "coverage_count": 10,
-      "mention_count": 20,
-      "importance_score": 24.024,
+      "mention_count": 19,
+      "importance_score": 23.944,
       "latest_coverage_at": "2026-11-29T21:20:17+00:00"
     },
     {
-      "id": "1d8c29ce8867",
-      "title": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
-      "summary": "Israël autorise un \"déploiement pilote\" de la Force internationale de stabilisation (ISF) prévue par le plan de paix de Donald Trump à Gaza. Ce plan prévoit également un retrait progressif de l'armée israélienne de la bande de Gaza, ce qu'Israël refuse avant le désarmement complet du Hamas.",
-      "source": "France 24",
-      "feed_rank": 4,
-      "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
-      "published_at": "2026-11-29T21:42:24+00:00",
-      "category": "International",
-      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu ».",
+      "id": "a43fdc3190ef",
+      "title": "La partie «recettes» du projet de budget de l'Etat pour 2027 adoptée au Sénat",
+      "summary": "Le Sénat a adopté ce dimanche 29 novembre la première partie du projet de budget de l'État pour 2027, consacrée aux recettes, par 194 voix contre 119. Un premier feu vert pour le budget 2027. Après plusieurs jours de débats, les sénateurs ont adopté dimanche la partie «recettes» du projet de loi de finances, tout en y apportant plusieurs modifications.…",
+      "source": "CNews",
+      "feed_rank": 10,
+      "url": "https://www.cnews.fr/france/2026-11-29/la-partie-recettes-du-projet-de-budget-de-letat-pour-2027-adoptee-au-senat",
+      "published_at": "2026-11-29T19:53:36+00:00",
+      "category": "Politique",
+      "communication_angle": "Un arbitrage budgétaire transforme des chiffres abstraits en choix qui touchent des publics précis. Les communicants institutionnels doivent rendre les conséquences compréhensibles, expliciter les compromis et anticiper les questions des bénéficiaires, contribuables ou partenaires. Sujet suivi : « La partie «recettes» du projet de budget de l'Etat pour 2027 adoptée au Sénat ».",
       "coverage_sources": [
         "France Info (Radio)",
         "Franceinfo (TV)",
-        "Le Monde",
-        "France 24",
-        "RFI",
+        "Le Figaro",
+        "CNews",
         "Libération",
-        "Ouest-France",
+        "RMC",
         "Sud Ouest",
-        "L'Humanité",
-        "La Croix",
-        "Le Dauphiné Libéré"
+        "Le Dauphiné Libéré",
+        "Public Sénat"
       ],
-      "coverage_count": 11,
-      "mention_count": 13,
-      "importance_score": 24.013,
-      "latest_coverage_at": "2026-11-29T21:42:24+00:00"
+      "coverage_count": 9,
+      "mention_count": 22,
+      "importance_score": 23.587,
+      "latest_coverage_at": "2026-11-29T19:53:36+00:00"
     },
     {
       "id": "e883a0c232c0",
@@ -150,33 +176,8 @@
       ],
       "coverage_count": 10,
       "mention_count": 10,
-      "importance_score": 22.971,
+      "importance_score": 22.973,
       "latest_coverage_at": "2026-11-29T20:47:25+00:00"
-    },
-    {
-      "id": "a43fdc3190ef",
-      "title": "La partie «recettes» du projet de budget de l'Etat pour 2027 adoptée au Sénat",
-      "summary": "Le Sénat a adopté ce dimanche 29 novembre la première partie du projet de budget de l'État pour 2027, consacrée aux recettes, par 194 voix contre 119. Un premier feu vert pour le budget 2027. Après plusieurs jours de débats, les sénateurs ont adopté dimanche la partie «recettes» du projet de loi de finances, tout en y apportant plusieurs modifications.…",
-      "source": "CNews",
-      "feed_rank": 10,
-      "url": "https://www.cnews.fr/france/2026-11-29/la-partie-recettes-du-projet-de-budget-de-letat-pour-2027-adoptee-au-senat",
-      "published_at": "2026-11-29T19:53:36+00:00",
-      "category": "Politique",
-      "communication_angle": "Un arbitrage budgétaire transforme des chiffres abstraits en choix qui touchent des publics précis. Les communicants institutionnels doivent rendre les conséquences compréhensibles, expliciter les compromis et anticiper les questions des bénéficiaires, contribuables ou partenaires. Sujet suivi : « La partie «recettes» du projet de budget de l'Etat pour 2027 adoptée au Sénat ».",
-      "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "Le Figaro",
-        "CNews",
-        "Libération",
-        "Sud Ouest",
-        "Le Dauphiné Libéré",
-        "Public Sénat"
-      ],
-      "coverage_count": 8,
-      "mention_count": 20,
-      "importance_score": 22.765,
-      "latest_coverage_at": "2026-11-29T19:53:36+00:00"
     },
     {
       "id": "83a49cfe2c5e",
@@ -198,7 +199,7 @@
       ],
       "coverage_count": 6,
       "mention_count": 6,
-      "importance_score": 19.095,
+      "importance_score": 19.138,
       "latest_coverage_at": "2026-11-29T21:05:11+00:00"
     },
     {
@@ -221,7 +222,7 @@
       ],
       "coverage_count": 6,
       "mention_count": 6,
-      "importance_score": 18.972,
+      "importance_score": 18.97,
       "latest_coverage_at": "2026-11-29T21:04:49+00:00"
     },
     {
@@ -243,7 +244,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 7,
-      "importance_score": 18.318,
+      "importance_score": 18.316,
       "latest_coverage_at": "2026-11-29T21:59:37+00:00"
     },
     {
@@ -265,7 +266,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 5,
-      "importance_score": 17.779,
+      "importance_score": 17.777,
       "latest_coverage_at": "2026-11-29T23:03:04+00:00"
     },
     {
@@ -287,7 +288,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 5,
-      "importance_score": 17.714,
+      "importance_score": 17.711,
       "latest_coverage_at": "2026-11-29T19:22:33+00:00"
     },
     {
@@ -309,7 +310,7 @@
       ],
       "coverage_count": 5,
       "mention_count": 5,
-      "importance_score": 17.525,
+      "importance_score": 17.522,
       "latest_coverage_at": "2026-11-29T17:17:01+00:00"
     },
     {
@@ -330,7 +331,7 @@
       ],
       "coverage_count": 4,
       "mention_count": 4,
-      "importance_score": 16.391,
+      "importance_score": 16.389,
       "latest_coverage_at": "2026-11-29T17:59:44+00:00"
     },
     {
@@ -351,7 +352,7 @@
       ],
       "coverage_count": 4,
       "mention_count": 4,
-      "importance_score": 16.214,
+      "importance_score": 16.211,
       "latest_coverage_at": "2026-11-29T19:58:49+00:00"
     },
     {
@@ -371,7 +372,7 @@
       ],
       "coverage_count": 3,
       "mention_count": 3,
-      "importance_score": 14.616,
+      "importance_score": 14.598,
       "latest_coverage_at": "2026-11-29T23:52:40+00:00"
     },
     {
@@ -391,7 +392,7 @@
       ],
       "coverage_count": 3,
       "mention_count": 3,
-      "importance_score": 14.534,
+      "importance_score": 14.531,
       "latest_coverage_at": "2026-11-29T21:43:36+00:00"
     },
     {
@@ -410,7 +411,7 @@
       ],
       "coverage_count": 2,
       "mention_count": 9,
-      "importance_score": 14.48,
+      "importance_score": 14.477,
       "latest_coverage_at": "2026-11-29T12:02:17+00:00"
     },
     {
@@ -430,15 +431,35 @@
       ],
       "coverage_count": 3,
       "mention_count": 4,
-      "importance_score": 14.419,
+      "importance_score": 14.416,
       "latest_coverage_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "29215f26cce9",
+      "title": "Des boutiques de Milan au rideau baissé sont transformées en logements",
+      "summary": "À Milan et dans d'autres villes italiennes, crise économique et crise du logement se rejoignent. Des boutiques fermées sont rachetées puis transformées en logements, entre règles variables et spéculation, désormais répandue en Europe.",
+      "source": "Euronews",
+      "feed_rank": 10,
+      "url": "https://fr.euronews.com/2026/11/29/des-boutiques-de-milan-au-rideau-baisse-sont-transformees-en-logements",
+      "published_at": "2026-11-29T15:35:50+00:00",
+      "category": "Économie",
+      "communication_angle": "Cette évolution peut modifier les comportements d'achat ou les décisions des organisations. Elle invite à réévaluer les messages sur le prix, la valeur et les conséquences concrètes pour les publics concernés. Pour travailler ce cas, partez du sujet précis — « Des boutiques de Milan au rideau baissé sont transformées en logements » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Euronews",
+        "RMC",
+        "Reporterre"
+      ],
+      "coverage_count": 3,
+      "mention_count": 3,
+      "importance_score": 14.346,
+      "latest_coverage_at": "2026-11-29T15:35:50+00:00"
     },
     {
       "id": "531c94bedf5a",
       "title": "Isère. Concert néonazi près de Grenoble : le festival « rock antiwokisme » annulé pour la première fois par Renaud Mannheim, l'organisateur",
       "summary": "Il faut croire que la mobilisation des autorités a fonctionné.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 5,
+      "feed_rank": 4,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/29/le-festival-rock-antiwokisme-organise-par-une-figure-de-l-ultradroite-finalement-annule",
       "published_at": "2026-11-29T20:52:00+00:00",
       "category": "Culture",
@@ -450,7 +471,7 @@
       ],
       "coverage_count": 3,
       "mention_count": 3,
-      "importance_score": 14.318,
+      "importance_score": 14.33,
       "latest_coverage_at": "2026-11-29T20:52:00+00:00"
     },
     {
@@ -470,31 +491,27 @@
       ],
       "coverage_count": 3,
       "mention_count": 3,
-      "importance_score": 14.172,
+      "importance_score": 14.169,
       "latest_coverage_at": "2026-11-29T17:51:08+00:00"
-    },
-    {
-      "id": "f36ad4c97dd9",
-      "title": "Présidentielle 2027 : \"Je n'ai jamais fait allégeance à un parti\", pourquoi le chanteur Vianney refuse de prendre position",
-      "summary": "Invité de l'émission \"Quelle époque\" diffusée sur France 2 samedi soir, Vianney a été interrogé sur la prochaine élection présidentielle. Le chanteur a notamment expliqué sa décision de ne pas prendre parti alors que...",
-      "source": "La Dépêche du Midi",
-      "feed_rank": 15,
-      "url": "https://www.ladepeche.fr/2026/11/29/presidentielle-2027-je-nai-jamais-fait-allegeance-a-un-parti-pourquoi-le-chanteur-vianney-refuse-de-prendre-position-13677343.php",
-      "published_at": "2026-11-29T16:20:03+00:00",
-      "category": "Politique",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : \"Je n'ai jamais fait allégeance à un parti\", pourquoi le chanteur Vianney refuse de prendre position ».",
-      "coverage_sources": [
-        "L'Humanité",
-        "La Dépêche du Midi",
-        "Paris Match"
-      ],
-      "coverage_count": 3,
-      "mention_count": 3,
-      "importance_score": 14.152,
-      "latest_coverage_at": "2026-11-29T16:20:03+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "bf71db34313f",
+      "title": "Financement libyen : la cour d'appel rend sa décision, Nicolas Sarkozy joue sa liberté",
+      "summary": "La cour d'appel de Paris rendra sa décision lundi après-midi à l'encontre de dix prévenus, dont l'ancien président Nicolas Sarkozy, dans le dossier des soupçons de financement libyen de sa campagne de 2007. Il avait été condamné, en première instance, à cinq ans de prison.",
+      "source": "France 24",
+      "feed_rank": 1,
+      "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+      "published_at": "2026-11-30T00:09:04+00:00",
+      "category": "Politique",
+      "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « Financement libyen : la cour d'appel rend sa décision, Nicolas Sarkozy joue sa liberté ».",
+      "coverage_sources": [
+        "France 24"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
     {
       "id": "d4e6e43e2792",
       "title": "EN DIRECT Législatives en Espagne : La droite et l’extrême droite largement au-delà de la majorité absolue…",
@@ -563,7 +580,7 @@
       "title": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
       "summary": "L’épidémie d’Ebola a fait plus de 6 000 morts sur les plus de 12 000 cas recensés depuis mi-mai, selon le dernier bilan des autorités congolaises, dimanche. Pour l'endiguer, des essais de deux vaccins expérimentaux doivent commencer lundi dans l'est de la RD Congo, a annoncé l'OMS.",
       "source": "France 24",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
       "published_at": "2026-11-29T23:37:40+00:00",
       "category": "Sciences & tech",
@@ -579,7 +596,7 @@
       "title": "Espagne. Législatives : la droite l'emporte et ouvre la porte du gouvernement à l'extrême droite",
       "summary": "Le PP d'Alberto Nuñez Feijoo arrive en tête et obtient la majorité absolue avec Vox, qui décroche 52 sièges. Pedro Sanchez évoque « une triste nuit ».",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 14,
+      "feed_rank": 11,
       "url": "https://www.ledauphine.com/politique/2026/11/29/legislatives-anticipees-les-bureaux-de-vote-ont-ouvert-droite-et-extreme-droite-aux-portes-du-pouvoir",
       "published_at": "2026-11-29T23:32:00+00:00",
       "category": "Politique",
@@ -771,7 +788,7 @@
     {
       "id": "ea665450c7da",
       "title": "Grâce à un « essai de survivants », le XV de France terrasse l’Afrique du Sud en finale du Championnat des nations",
-      "summary": "Les joueurs de Fabien Galthié se sont imposés dans un match haletant, en marquant un essai après la sirène, dimanche 29 novembre, dans le stade de Twickenham, face aux doubles champions du monde springboks. Un signe envoyé à la concurrence à dix mois du Mondial en Australie.",
+      "summary": "Les joueurs de Fabien Galthié se sont imposés dans un match haletant, en marquant un essai après la sirène, dimanche 29 novembre, dans le stade de Twickenham, face aux doubles champions du monde springboks. Un message fort envoyé à la concurrence à dix mois du Mondial en Australie.",
       "source": "Le Monde",
       "feed_rank": 3,
       "url": "https://www.lemonde.fr/sport/article/2026/11/29/grace-a-un-essai-de-survivants-le-xv-de-france-terrasse-l-afrique-du-sud-en-finale-du-championnat-des-nations_6816418_3242.html",
@@ -821,7 +838,7 @@
       "title": "Deuxième journée consécutive d'affrontements entre police et manifestants en Albanie",
       "summary": "Des milliers de personnes, menées par les étudiants, ont défilé dimanche à Tirana pour réclamer la démission du Premier ministre albanais, Edi Rama. Ces manifestations ont été marquées, pour la deuxième journée consécutive, par des affrontements avec les policiers. Selon les forces de l'ordre, 20 manifestants ont été arrêtés.",
       "source": "France 24",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.france24.com/fr/europe/20261129-deuxieme-journee-consecutive-affrontements-entre-police-et-manifestants-albanie-edi-rama-arrestations-lacrymogenes",
       "published_at": "2026-11-29T22:42:39+00:00",
       "category": "Politique",
@@ -981,7 +998,7 @@
       "title": "La Cédéao \"préoccupée\" par le report des élections en Guinée-Bissau",
       "summary": "En Guinée-Bissau, la CEDEAO demande aux autorités militaires de revoir leur calendrier de transition. Après le report des élections présidentielle et législatives à novembre 2028, l'organisation sous-régionale appelle à un retour plus rapide à l'ordre constitutionnel. Une annonce qui suscite pas mal de réactions à Bissau.",
       "source": "France 24",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261129-la-c%C3%A9d%C3%A9ao-pr%C3%A9occup%C3%A9e-par-le-report-des-%C3%A9lections-en-guin%C3%A9e-bissau",
       "published_at": "2026-11-29T22:16:44+00:00",
       "category": "Politique",
@@ -1340,7 +1357,7 @@
       "title": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
       "summary": "Israël autorise un \"déploiement pilote\" de la Force internationale de stabilisation (ISF) prévue par le plan de paix de Donald Trump à Gaza. Ce plan prévoit également un retrait progressif de l'armée israélienne de la bande de Gaza, ce qu'Israël refuse avant le désarmement complet du Hamas.",
       "source": "France 24",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
       "published_at": "2026-11-29T21:42:24+00:00",
       "category": "International",
@@ -1359,7 +1376,7 @@
       "title": "Rugby. France - Afrique du Sud : sorti sur civière, Louis Bielle-Biarrey souffrirait d'une fracture du péroné",
       "summary": "L'ailier du XV de France Louis Bielle-Biarrey est sorti sur blessure après 28 minutes de jeu dimanche, durant la finale du Championnat des nations contre l'Afrique du Sud. Selon L'Equipe ce dimanche",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 15,
+      "feed_rank": 12,
       "url": "https://www.ledauphine.com/sport/2026/11/29/france-afrique-du-sud-louis-bielle-biarrey-sort-sur-civiere-durant-la-finale-du-championnat-des-nations",
       "published_at": "2026-11-29T21:42:00+00:00",
       "category": "Sport",
@@ -1519,7 +1536,7 @@
       "title": "Afrique-Europe : vers une nouvelle alliance dans un monde en trois verticales ?",
       "summary": "Et si la mondialisation changeait de sens ? Dans son ouvrage « Le Monde en 3 verticales », l’économiste Jean-Louis Guigou défend l’émergence de trois grands ensembles économiques organisés du Nord au Sud. Il plaide pour un rapprochement stratégique entre l’Afrique, la Méditerranée et l’Europe, fondé sur la coproduction, l’industrialisation du continent…",
       "source": "France 24",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-afrique-europe-vers-une-nouvelle-alliance-dans-un-monde-en-trois-verticales",
       "published_at": "2026-11-29T21:26:03+00:00",
       "category": "Économie",
@@ -1663,7 +1680,7 @@
       "title": "Suède : le Premier ministre conservateur reconduit grâce au ralliement du parti du Centre",
       "summary": "Le Premier ministre sortant conservateur Ulf Kristersson sera élu lundi à la tête du gouvernement grâce au ralliement du Parti du Centre, qui avait jusqu'ici refuser de rejoindre une coalition influencée par l'extrême droite. Or, ce gouvernement minoritaire devra compter sur le soutien des Démocrates de Suède, le parti d'extrême droite, pour faire…",
       "source": "France 24",
-      "feed_rank": 7,
+      "feed_rank": 8,
       "url": "https://www.france24.com/fr/europe/20261129-su%C3%A8de-le-premier-ministre-conservateur-reconduit-gr%C3%A2ce-au-ralliement-du-parti-du-centre",
       "published_at": "2026-11-29T21:07:11+00:00",
       "category": "Politique",
@@ -1791,7 +1808,7 @@
       "title": "Isère. Concert néonazi près de Grenoble : le festival « rock antiwokisme » annulé pour la première fois par Renaud Mannheim, l'organisateur",
       "summary": "Il faut croire que la mobilisation des autorités a fonctionné.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 5,
+      "feed_rank": 4,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/29/le-festival-rock-antiwokisme-organise-par-une-figure-de-l-ultradroite-finalement-annule",
       "published_at": "2026-11-29T20:52:00+00:00",
       "category": "Culture",
@@ -2015,7 +2032,7 @@
       "title": "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa",
       "summary": "La coalition a annoncé avoir intercepté trois missiles de croisière et un drone du mouvement pro-iranien visant l’ouest du royaume, ciblé régulièrement depuis la reprise du conflit au Yémen cet été.",
       "source": "Le Monde",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
       "published_at": "2026-11-29T20:24:35+00:00",
       "category": "Société",
@@ -2031,7 +2048,7 @@
       "title": "Benoît Pellistrandi, invité de l'Edition spéciale consacrée aux législatives anticipées en Espagne",
       "summary": "Revivez notre édition spéciale consacrée aux élections législatives anticipées en Espagne, commentées par l'historien Benoît Pellistrandi. Les premières estimations donnent le PP en tête, suivi du PSOE du Premier ministre sortant Pedro Sanchez; le parti d'extrême-droite Vox apparaît en position de faiseur de roi. La participation elle est historique,…",
       "source": "France 24",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261129-beno%C3%AEt-pellistrandi-invit%C3%A9-de-l-edition-sp%C3%A9ciale-consacr%C3%A9e-aux-l%C3%A9gislatives-anticip%C3%A9es-en-espagne",
       "published_at": "2026-11-29T20:24:24+00:00",
       "category": "Politique",
@@ -2159,7 +2176,7 @@
       "title": "Hockey sur glace - Ligue Magnus. Sept buts encaissés : Gap volontaire mais impuissant contre Rouen",
       "summary": "Malgré une rencontre jouée avec intensité, les Gapençais ont pu constater ce qui les sépare du haut du panier de la Magnus ce dimanche avec la réception de Rouen (3-7).",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 16,
+      "feed_rank": 13,
       "url": "https://www.ledauphine.com/sport/2026/11/29/les-rapaces-volontaires-mais-impuissants",
       "published_at": "2026-11-29T20:18:00+00:00",
       "category": "Société",
@@ -2239,7 +2256,7 @@
       "title": "Rugby : les Bleus ont cru en eux jusqu'au bout pour décrocher un premier sacre planétaire",
       "summary": "Largement supérieurs en première période de la finale du Championnat des nations, les Bleus ont complètement perdu le fil dimanche face aux Sud-Africains en deuxième mi-temps, ravivant les traumatismes du quart de finale perdu contre ces mêmes adversaires lors du Mondial 2023. Mais ils ont trouvé les ressources pour résister et arracher la victoire.",
       "source": "France 24",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.france24.com/fr/sports/20261129-rugby-les-bleus-ont-cru-en-eux-jusqu-au-bout-pour-d%C3%A9crocher-un-premier-sacre-plan%C3%A9taire",
       "published_at": "2026-11-29T20:05:30+00:00",
       "category": "Sport",
@@ -2454,7 +2471,7 @@
       "title": "Rugby. Attissogbe couronne les Bleus, Verhaeghe roi des airs... Les notes du XV de France face aux Boks",
       "summary": "La France s'est offert la première édition du Championnat des nations dimanhce en dominant l'Afrique du Sud (40-34) à Londres. Alors que Théo Attissogbe a signé un doublé en étant à la conclusion d’une action mémorable dans le temps additionnel, Florian Verhaeghe a lui de nouveau fait parler ses grandes qualités aériennes, si précieuses. Voici les notes…",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 2,
+      "feed_rank": 14,
       "url": "https://www.ledauphine.com/sport/2026/11/29/attissogbe-couronne-les-bleus-verhaeghe-roi-des-airs-les-notes-du-xv-de-france-face-aux-boks",
       "published_at": "2026-11-29T19:55:00+00:00",
       "category": "Sport",
@@ -2532,27 +2549,11 @@
       "mention_count": 1
     },
     {
-      "id": "492d0f84a972",
-      "title": "Cyber Monday: ventes flash, fausses promos et sites frauduleux... les pièges à éviter ce lundi",
-      "summary": "Après le Black November et le Black Friday, le Cyber Monday marque la fin des grandes opérations promotionnelles en ligne, souvent étendues jusqu'au 30 novembre. Les conseils de Géraldine sur RMC pour profiter des dernières offres sans tomber dans les pièges ou les arnaques.",
-      "source": "RMC",
-      "feed_rank": 1,
-      "url": "https://rmc.bfmtv.com/actualites/economie/cyber-monday-ventes-flash-fausses-promos-et-sites-frauduleux-les-pieges-a-eviter-ce-lundi_AN-202611290396.html",
-      "published_at": "2026-11-29T19:34:56+00:00",
-      "category": "Médias & communication",
-      "communication_angle": "Cette actualité touche à la diffusion des messages et à la confiance dans les canaux. Elle invite à penser transparence, responsabilité éditoriale et adéquation entre canal, message et public. Pour travailler ce cas, partez du sujet précis — « Cyber Monday: ventes flash, fausses promos et sites frauduleux... les pièges à éviter ce lundi » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "RMC"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "e2dc3566df0b",
       "title": "Espagne : \"Il semblerait que la mobilisation ait été plus importante à droite qu'à gauche\"",
       "summary": "Les premiers résultats des élections législatives commencent à tomber en Espagne. Nous en parlons avec notre invité Benoît Pellistrandi, historien spécialiste de l'Espagne, et notre chroniqueur international Bruno Daroux.",
       "source": "France 24",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-espagne-il-semblerait-que-la-mobilisation-ait-%C3%A9t%C3%A9-plus-importante-%C3%A0-droite-qu-%C3%A0-gauche",
       "published_at": "2026-11-29T19:34:05+00:00",
       "category": "Politique",
@@ -2986,7 +2987,7 @@
       "title": "Rugby : les Bleus s'offrent le Championnat des nations au terme d'un match fou face aux Springboks",
       "summary": "Consultez l’article original pour retrouver le contexte, les détails et les éventuelles mises à jour.",
       "source": "France 24",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.france24.com/fr/sports/20261129-rugby-en-direct-suivez-les-retrouvailles-explosives-entre-les-bleus-et-les-springboks",
       "published_at": "2026-11-29T18:50:06+00:00",
       "category": "Sport",
@@ -3036,7 +3037,7 @@
       "title": "Drôme. Un enfant de 13 ans se blesse à la tête en tombant du capot d’une voiture en circulation",
       "summary": "Un accident s’est produit alors que plusieurs adolescents jouaient avec une voiture sans permis sur un parking avenue de Provence, à Livron-sur-Drôme, dimanche 29 novembre dans l’après-midi.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 7,
+      "feed_rank": 5,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/29/un-enfant-de-13-ans-se-blesse-a-la-tete-en-tombant-du-capot-d-une-voiture-en-circulation",
       "published_at": "2026-11-29T18:48:00+00:00",
       "category": "Société",
@@ -3181,7 +3182,7 @@
       "title": "Technologies. Data centers : face aux milliards de l’IA, un vent de fronde monte en France",
       "summary": "Portés par plus de cent milliards d’euros d’investissements, les projets de data centers géants se multiplient en France. Mais sur le terrain, cette expansion suscite une opposition croissante. Entre artificialisation des sols, consommation énergétique et risques de pollution, riverains, associations et élus locaux dénoncent un déploiement imposé sans…",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 3,
+      "feed_rank": 2,
       "url": "https://www.ledauphine.com/economie/2026/11/29/data-centers-face-aux-milliards-de-l-ia-un-vent-de-fronde-monte-en-france",
       "published_at": "2026-11-29T18:30:00+00:00",
       "category": "Économie",
@@ -3399,7 +3400,7 @@
       "title": "Chambéry. Un mineur interpellé après avoir mis un autocollant “ACAB” sur un véhicule de police",
       "summary": "Il y a finalement eu une deuxième interpellation par les forces de l’ordre à Chambéry lors de l’acte VII contre la vie chère et en soutien à la jeunesse, ce samedi 28 novembre.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 18,
+      "feed_rank": 16,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/29/un-mineur-interpelle-apres-avoir-mis-un-autocollant-acab-sur-un-vehicule-de-police",
       "published_at": "2026-11-29T18:05:00+00:00",
       "category": "Société",
@@ -3544,7 +3545,7 @@
       "title": "Hautes-Alpes . Trois mois sans voir le soleil dans ce hameau : « On fait avec, on vit avec, c’est tout »",
       "summary": "Encastré dans la vallée du Valgaudemar, au cœur du parc national des Ecrins, le hameau des Andrieux compte cinq habitants permanents. De novembre à février, les lieux sont plongés dans une ombre permanente durant une centaine de jours.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 4,
+      "feed_rank": 3,
       "url": "https://www.ledauphine.com/insolite/2026/11/29/trois-mois-sans-voir-le-soleil-on-fait-avec-on-vit-avec-c-est-tout",
       "published_at": "2026-11-29T18:00:00+00:00",
       "category": "Société",
@@ -3576,7 +3577,7 @@
       "title": "Chamonix. Un parapentiste heurte et reste suspendu aux câbles d’un télésiège",
       "summary": "C’est un parapentiste dans une mauvaise posture que les secouristes du Peloton de gendarmerie de haute montagne (PGHM) de Chamonix ont secouru, vers 14 heures ce dimanche 29 novembre, sur le domaine du Brévent (Chamonix).",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 10,
+      "feed_rank": 8,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/29/un-parapentiste-heurte-et-reste-suspendu-aux-cables-d-un-telesiege",
       "published_at": "2026-11-29T17:58:00+00:00",
       "category": "Société",
@@ -3592,7 +3593,7 @@
       "title": "Chambéry. « Je n’avais jamais vu autant de monde » : Avec la nouvelle formule du marché de Noël, un week-end de fréquentation record au centre-ville",
       "summary": "Depuis vendredi, les rues de Chambéry n’ont pas désempli. Un contraste saisissant par rapport aux week-ends précédents où le terme de “ville morte” était évoqué. Et si la nouvelle formule du marché de Noël y était pour quelque chose ?",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 11,
+      "feed_rank": 9,
       "url": "https://www.ledauphine.com/culture-loisirs/2026/11/29/je-n-avais-jamais-vu-autant-de-monde-avec-la-nouvelle-formule-du-marche-de-noel-un-week-end-record-au-centre-ville",
       "published_at": "2026-11-29T17:57:00+00:00",
       "category": "International",
@@ -3673,7 +3674,7 @@
       "title": "Économie. Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
       "summary": "Les sénateurs ont voté dimanche le volet recettes du budget de l'Etat. Le Premier ministre reçoit cette semaine les groupes parlementaires, dont le PS lundi.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 19,
+      "feed_rank": 17,
       "url": "https://www.ledauphine.com/economie/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-lecornu-entame-une-semaine-de-tractations",
       "published_at": "2026-11-29T17:40:00+00:00",
       "category": "Politique",
@@ -3785,7 +3786,7 @@
       "title": "Insolite. Alors que la saison de ski débute, ils surfent à Annecy dans une eau à 10 degrés : « C’est quand même un truc incroyable ! »",
       "summary": "Ces 28 et 29 novembre, les adhérents de l’association Surfeurs d’eau douce ont ressorti leurs planches et leurs combinaisons pour aller dompter la vague du Thiou, comme ils le font depuis six ans. Une rentrée un peu fraîche mais pas dénuée de projets.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 13,
+      "feed_rank": 10,
       "url": "https://www.ledauphine.com/sport/2026/11/29/alors-que-la-saison-de-ski-debute-ils-surfent-a-annecy-dans-une-eau-a-10-degres-c-est-quand-meme-un-truc-incroyable",
       "published_at": "2026-11-29T17:32:00+00:00",
       "category": "Société",
@@ -3813,27 +3814,11 @@
       "mention_count": 1
     },
     {
-      "id": "7eaf16b34463",
-      "title": "Médicaments et IA: surdosages au paracétamol, erreur chez une femme enceinte... l'ANSM alerte",
-      "summary": "L'Agence nationale de sécurité du médicament met en garde contre des erreurs liées à des conseils d'intelligence artificielle, avec huit cas signalés en France entre 2024 et 2026 dont une hospitalisation. L'agence détaille les bons réflexes à adopter face à un doute sur une dose ou un traitement.",
-      "source": "RMC",
-      "feed_rank": 2,
-      "url": "https://rmc.bfmtv.com/actualites/societe/sante/medicaments-et-ia-surdosages-au-paracetamol-erreur-chez-une-femme-enceinte-l-ansm-alerte_AV-202611290325.html",
-      "published_at": "2026-11-29T17:31:27+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "Cette actualité liée à l'IA pose une question très concrète aux communicants : comment gagner en rapidité sans sacrifier l'exactitude, la transparence ni le ton de marque ? Elle invite à définir ce qui peut être automatisé et ce qui doit rester validé par un humain. Sujet suivi : « Médicaments et IA: surdosages au paracétamol, erreur chez une femme enceinte... l'ANSM alerte ».",
-      "coverage_sources": [
-        "RMC"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "8b1a70d5cb78",
       "title": "Israël : pas d'accord entre Gadi Eisenkot et Benjamin Netanyahu",
       "summary": "Gadi Eisenkot, chef du parti israélien de centre droit Yashar, a semblé éloigner la perspective d'un gouvernement d'union nationale incluant le Premier ministre israélien Benjamin Netanyahu, après un entretien de deux heures entre les deux hommes dimanche à Tel-Aviv. Benjamin Netanyahu avait évoqué \"la sécurité\" avec lui, l'appelant à \"passer au-dessus…",
       "source": "France 24",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-isra%C3%ABl-pas-d-accord-entre-gadi-eisenkot-et-benjamin-netanyahu",
       "published_at": "2026-11-29T17:31:21+00:00",
       "category": "Politique",
@@ -3929,7 +3914,7 @@
       "title": "Technologies. Data centers : des projets d’envergure et des contestations dans nos départements",
       "summary": "Consultez l’article original pour retrouver le contexte, les détails et les éventuelles mises à jour.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 20,
+      "feed_rank": 18,
       "url": "https://www.ledauphine.com/economie/2026/11/29/datacenter-des-projets-d-envergure-et-des-contestations-dans-nos-departements",
       "published_at": "2026-11-29T17:30:00+00:00",
       "category": "Sciences & tech",
@@ -4044,7 +4029,7 @@
       "title": "Israël : la peine de mort demandée pour la première fois contre un Palestinien",
       "summary": "La peine de mort sera requise lundi par le Parquet militaire israélien à l'encontre Qadri Samara, un Palestinien jugé pour le meurtre du colon franco-israélien Netanel Choukroun en septembre. Il s'agit de la première application de la loi instaurant \"la peine de mort pour les terroristes\", conçue pour ne viser que les Palestiniens et dénoncée par l'ONU…",
       "source": "France 24",
-      "feed_rank": 19,
+      "feed_rank": 20,
       "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-la-peine-de-mort-demand%C3%A9e-pour-la-premi%C3%A8re-fois-contre-un-palestinienl",
       "published_at": "2026-11-29T17:17:34+00:00",
       "category": "Politique",
@@ -4112,6 +4097,22 @@
       "mention_count": 3
     },
     {
+      "id": "7804bea00276",
+      "title": "Rugby. L'ASBC humilié à Monaco, Aubenas-Vals marque 87 points : les résultats du week-end",
+      "summary": "Retrouvez tous les résultats de ce week-end pour nos clubs régionaux, de la Nationale 2 à la Fédérale 3, en passant par l'Élite 1 féminine.",
+      "source": "Le Dauphiné Libéré",
+      "feed_rank": 19,
+      "url": "https://www.ledauphine.com/sport/2026/11/28/aubenas-vals-pour-confirmer-les-amazones-du-fcg-a-la-relance-des-gros-derbies-les-affiches-du-week-end",
+      "published_at": "2026-11-29T17:17:00+00:00",
+      "category": "Médias & communication",
+      "communication_angle": "Le sport associe performance, émotion collective et exposition médiatique. Cette actualité permet d'analyser la réputation d'un athlète ou d'un club, la communication des sponsors et la nécessité de réagir vite sans commenter à chaud des informations non vérifiées. Sujet suivi : « Rugby. L'ASBC humilié à Monaco, Aubenas-Vals marque 87 points : les résultats du week-end ».",
+      "coverage_sources": [
+        "Le Dauphiné Libéré"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "9af0684b71d0",
       "title": "Écrits antisémites de Bardella : du complotisme aux incohérences, le RN s’embourbe dans ses mensonges",
       "summary": "Malgré les nouvelles révélations du « Monde » et de Mediapart sur les propos antisémites tenus entre 2013 et 2015 par le président du Rassemblement national, l’intéressé, comme les cadres du parti, continuent de tout nier en bloc. En usant d’arguments qui flirtent avec le complotisme et le ridicule.",
@@ -4139,6 +4140,22 @@
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Jean-Luc Mélenchon peut-il réussir à rassembler la gauche ? ».",
       "coverage_sources": [
         "France Inter"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "92d564ff8d1a",
+      "title": "Isère. « Redonner à Charles sa place dans l'histoire du ski » : son grand-père a inventé le premier téléski",
+      "summary": "Pour ne pas que Charles, son génial papy, tombe dans l’oubli, Jean-Luc Rossat a rassemblé toutes les archives de l’histoire du pionnier du Col de Porte (Isère). À part une plaque, ne subsistent que peu de traces de sa géniale invention.",
+      "source": "Le Dauphiné Libéré",
+      "feed_rank": 20,
+      "url": "https://www.ledauphine.com/societe/2026/11/29/redonner-a-charles-sa-place-dans-l-histoire-du-ski-son-grand-pere-a-invente-le-premier-teleski",
+      "published_at": "2026-11-29T17:15:00+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Isère. « Redonner à Charles sa place dans l'histoire du ski » : son grand-père a inventé le premier téléski » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Le Dauphiné Libéré"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -4260,7 +4277,7 @@
       "title": "Haute-Savoie. Le chantier XXL de la liaison A40-Chasseurs attendu de pied ferme face à « l'enfer » des embouteillages",
       "summary": "La RD 903 entre l’A40 sur la commune de Nangy et le carrefour des Chasseurs sur Cranves-Sales assure le contournement du Grand Genève, de l’aire urbaine d’Annemasse et l’accès au Chablais et à la vallée de l’Arve. Ce nœud routier de la Haute-Savoie va être entièrement revu à partir de 2028. Les automobilistes comme les riverains, las des bouchons,…",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 8,
+      "feed_rank": 6,
       "url": "https://www.ledauphine.com/economie/2026/11/29/le-chantier-xxl-du-carrefour-des-chasseurs-attendu-de-pied-ferme-face-a-l-enfer-des-embouteillages",
       "published_at": "2026-11-29T17:09:00+00:00",
       "category": "Société",
@@ -4517,7 +4534,7 @@
       "title": "Birmanie : plus de soixante morts après des frappes aériennes",
       "summary": "Des frappes aériennes en Birmanie, notamment lors d'un mariage et sur un marché, ont fait une soixantaine de morts ce week-end, selon des témoins cités ce dimanche 29 novembre.",
       "source": "France 24",
-      "feed_rank": 21,
+      "feed_rank": 22,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-birmanie-plus-de-soixante-morts-apr%C3%A8s-des-frappes-a%C3%A9riennes",
       "published_at": "2026-11-29T16:45:33+00:00",
       "category": "Société",
@@ -4535,29 +4552,13 @@
       "title": "Syrie : à Damas, un artisan fait revivre le patrimoine grâce aux mosaïques",
       "summary": "À Damas, au milieu des destructions, un artisan syrien de 30 ans redonne vie aux bâtiments détruits par plus d'une décennie de guerre civile grâce à des mosaïques complexes. Une manière de préserver et de transmettre un savoir-faire ancestral.",
       "source": "France 24",
-      "feed_rank": 22,
+      "feed_rank": 23,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-syrie-%C3%A0-damas-un-artisan-fait-revivre-le-patrimoine-gr%C3%A2ce-aux-mosa%C3%AFques",
       "published_at": "2026-11-29T16:43:04+00:00",
       "category": "International",
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Syrie : à Damas, un artisan fait revivre le patrimoine grâce aux mosaïques ».",
       "coverage_sources": [
         "France 24"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "4bfe967b145c",
-      "title": "Présidentielle: un porte-parole des députés PS jette le trouble sur la candidature de Raphaël Glucksmann",
-      "summary": "Le député PS Romain Eskenazi a provoqué un malaise ce samedi 28 novembre en évoquant un possible soutien de Raphaël Glucksmann à François Hollande en cas de décrochage dans les sondages. Un propos rapidement corrigé sur les réseaux sociaux, alors que la campagne du candidat social-démocrate peine à décoller.",
-      "source": "RMC",
-      "feed_rank": 3,
-      "url": "https://rmc.bfmtv.com/actualites/politique/presidentielle-un-porte-parole-des-deputes-ps-jette-le-trouble-sur-la-candidature-de-raphael-glucksmann_AV-202611290317.html",
-      "published_at": "2026-11-29T16:42:59+00:00",
-      "category": "Médias & communication",
-      "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « Présidentielle: un porte-parole des députés PS jette le trouble sur la candidature de Raphaël Glucksmann ».",
-      "coverage_sources": [
-        "RMC"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -4903,7 +4904,7 @@
       "title": "Albanie : nouvelle manifestation et affrontements à Tirana",
       "summary": "La police albanaise a fait usage de gaz lacrymogènes et de canons à eau samedi à Tirana, lors d'une nouvelle manifestation antigouvernementale au cours de laquelle des jeunes hommes masqués ont mis le feu à au moins un bâtiment officiel.",
       "source": "France 24",
-      "feed_rank": 23,
+      "feed_rank": 24,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-albanie-nouvelle-manifestation-et-affrontements-%C3%A0-tirana",
       "published_at": "2026-11-29T16:14:55+00:00",
       "category": "Société",
@@ -4974,22 +4975,6 @@
       "communication_angle": "Cette décision ou prise de position influe sur le débat public. Le communicant doit identifier les publics touchés, séparer annonce et mesure effective et anticiper les questions qui pourraient émerger. Pour travailler ce cas, partez du sujet précis — « Le Sénat supprime la fiscalisation des indemnités journalières pour les affections de longue durée » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "Public Sénat"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "48bfd6e52c4d",
-      "title": "En Espagne, Pedro Sanchez joue son futur politique",
-      "summary": "Ce dimanche 29 novembre, le Premier ministre espagnol Pedro Sánchez joue son avenir politique lors d'élections législatives qu'il a lui-même convoquées. Les Espagnols interrogés affirment craindre \"un retour en arrière de plusieurs décennies\" avec une entrée de l'extrême droite au gouvernement.",
-      "source": "France 24",
-      "feed_rank": 24,
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-en-espagne-pedro-sanchez-joue-son-futur-politique",
-      "published_at": "2026-11-29T16:09:14+00:00",
-      "category": "Politique",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « En Espagne, Pedro Sanchez joue son futur politique ».",
-      "coverage_sources": [
-        "France 24"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -5361,6 +5346,22 @@
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Qui accueillera la croix de la visite du pape en France ? Il ne vous reste que quelques heures pour départager ».",
       "coverage_sources": [
         "CNews"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "c46089318cd5",
+      "title": "BHV : après des mois de tourmente, trois offres de reprises pour le grand magasin parisien",
+      "summary": "Des dossiers de reprises ont été déposés pour le grand magasin parisien placé en redressement judiciaire début novembre. Le tribunal des activités économiques de Paris examinera ces propositions le 18 décembre.",
+      "source": "L'Humanité",
+      "feed_rank": 12,
+      "url": "https://www.humanite.fr/social-et-economie/bhv/bhv-apres-des-mois-de-tourmente-trois-offres-de-reprises-pour-le-grand-magasin-parisien",
+      "published_at": "2026-11-29T15:46:42+00:00",
+      "category": "Économie",
+      "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « BHV : après des mois de tourmente, trois offres de reprises pour le grand magasin parisien ».",
+      "coverage_sources": [
+        "L'Humanité"
       ],
       "coverage_count": 1,
       "mention_count": 1
