@@ -105,7 +105,7 @@ const COMMUNICATION_ANALYSIS_RULES = [
     creative: "Préparer un message d'alerte lisible, une FAQ mise à jour et une page de référence horodatée ; faire passer les consignes utiles avant le discours institutionnel."
   },
   {
-    keywords: ["election", "elections", "presidentielle", "legislatives", "municipales", "scrutin", "vote", "candidat", "sondage", "urnes", "campagne electorale"],
+    keywords: ["election", "elections", "presidentielle", "legislatives", "municipales", "scrutin", "vote", "voter", "votent", "candidat", "candidate", "candidature", "primaire", "sondage", "urnes", "campagne electorale"],
     strategy: "Séparer données, projections et prises de position ; identifier les publics et les questions prioritaires sans traiter un sondage ou une déclaration comme un résultat acquis.",
     creative: "Rendre les enjeux comparables avec une chronologie, un graphique sourcé ou un format « qui propose quoi ? » ; maintenir une hiérarchie visuelle neutre et un vocabulaire non partisan."
   },
@@ -236,15 +236,29 @@ const CATEGORY_STRATEGY_FALLBACKS = {
 };
 
 function normalizeForAnalysis(value) {
-  return String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("fr");
+  return String(value || "").replace(/[’‘ʼ´`]/g, "'").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("fr");
 }
 
+// Mots entiers et pluriels réguliers, comme côté collecteur (fetch_news.py) : « loi » ne correspond
+// pas à « emploi », ni « chine » à « machine », ni « onu » à « bonus ».
+function normalizeKeywordText(value) {
+  const folded = normalizeForAnalysis(value).replace(/[^\x00-\x7f]/g, "");
+  return folded.replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter(Boolean).map(token => {
+    if (token.length > 5 && token.endsWith("eaux")) return token.slice(0, -1);
+    if (token.length > 4 && token.endsWith("aux")) return `${token.slice(0, -3)}al`;
+    if (token.length > 4 && token.endsWith("s")) return token.slice(0, -1);
+    return token;
+  }).join(" ");
+}
+const NORMALIZED_ANALYSIS_RULES = COMMUNICATION_ANALYSIS_RULES.map(rule => ({
+  rule,
+  keywords: rule.keywords.map(normalizeKeywordText).filter(Boolean)
+}));
+
 function communicationAnalysisFor(item) {
-  const subject = normalizeForAnalysis(`${item.title || ""} ${item.summary || ""}`);
-  const matchedRule = COMMUNICATION_ANALYSIS_RULES.find(rule =>
-    rule.keywords.some(keyword => subject.includes(keyword))
-  );
-  if (matchedRule) return { strategy: matchedRule.strategy, creative: matchedRule.creative };
+  const subject = ` ${normalizeKeywordText(`${item.title || ""} ${item.summary || ""}`)} `;
+  const matched = NORMALIZED_ANALYSIS_RULES.find(entry => entry.keywords.some(keyword => subject.includes(` ${keyword} `)));
+  if (matched) return { strategy: matched.rule.strategy, creative: matched.rule.creative };
 
   const category = normalizeForAnalysis(item.category || "");
   const storedAngle = Array.isArray(item.communication_angle)
@@ -272,84 +286,143 @@ function createCommunicationPointList(item) {
   });
   return list;
 }
-function renderFeatured(data) {
-  if (!featuredGrid) return;
-  const stories = Array.isArray(data.featured_news) ? data.featured_news.slice(0, 20) : [];
-  featuredGrid.replaceChildren();
-  if (featuredStart) featuredStart.textContent = formatShortDate(data.featured_window_start);
-  if (featuredEnd) featuredEnd.textContent = formatShortDate(data.featured_window_end || data.last_updated);
-  if (featuredMeta) {
-    const pool = Number(data.featured_pool_count || 0);
-    const sources = Number(data.featured_sources_count || 0);
-    featuredMeta.textContent = stories.length
-      ? `${stories.length} sujets retenus parmi ${pool} articles récents · ${sources} sources suivies`
-      : "En attente des articles du mois";
+// Dernier classement affiché : lu par le fil plein écran du téléphone (reel.js).
+let featuredState = { stories: [], windowStart: null, windowEnd: null, meta: "", method: "" };
+
+function buildFeaturedCard(story, index) {
+  const card = document.createElement("article");
+  card.className = "top-story-card";
+  const top = document.createElement("div");
+  top.className = "top-story-card-top";
+  const rank = document.createElement("span");
+  rank.className = "top-story-rank";
+  rank.textContent = String(index + 1).padStart(2, "0");
+  const category = document.createElement("span");
+  category.className = "top-story-category";
+  category.textContent = safeText(story.category, "Actualité");
+  category.dataset.category = safeText(story.category, "Actualité");
+  top.append(rank, category);
+  const title = document.createElement("h3");
+  title.className = "top-story-title";
+  title.textContent = safeText(story.title, "Actualité");
+  const summary = document.createElement("p");
+  summary.className = "top-story-summary";
+  summary.textContent = safeText(story.summary, "Consultez la source originale pour les détails.");
+  const coverage = document.createElement("p");
+  coverage.className = "top-story-coverage";
+  coverage.textContent = describeCoverage(story);
+  const sourceLine = document.createElement("p");
+  sourceLine.className = "top-story-sources";
+  const names = Array.isArray(story.coverage_sources) ? story.coverage_sources : [];
+  sourceLine.textContent = names.slice(0, 3).join(" · ") + (names.length > 3 ? ` · +${names.length - 3}` : "");
+  const angle = document.createElement("div");
+  angle.className = "communication-angle top-story-communication-angle";
+  const angleIcon = document.createElement("span");
+  angleIcon.className = "angle-icon";
+  angleIcon.textContent = "✳";
+  const angleContent = document.createElement("div");
+  const angleHeading = document.createElement("strong");
+  angleHeading.textContent = "Pourquoi c’est important en communication";
+  const angleCopy = createCommunicationPointList(story);
+  angleContent.append(angleHeading, angleCopy);
+  angle.append(angleIcon, angleContent);
+  const footer = document.createElement("div");
+  footer.className = "top-story-footer";
+  const date = document.createElement("time");
+  date.textContent = formatDate(story.published_at);
+  const link = document.createElement("a");
+  link.className = "top-story-link";
+  link.textContent = "Lire ↗";
+  if (story.url && /^https?:\/\//i.test(story.url)) {
+    link.href = story.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.setAttribute("aria-label", `Lire l’article source : ${safeText(story.title, "actualité")}`);
+  } else {
+    link.removeAttribute("href");
+    link.textContent = "Source indisponible";
   }
-  if (featuredEmpty) featuredEmpty.hidden = stories.length > 0;
-  stories.forEach((story, index) => {
-    const card = document.createElement("article");
-    card.className = "top-story-card";
-    const top = document.createElement("div");
-    top.className = "top-story-card-top";
-    const rank = document.createElement("span");
-    rank.className = "top-story-rank";
-    rank.textContent = String(index + 1).padStart(2, "0");
-    const category = document.createElement("span");
-    category.className = "top-story-category";
-    category.textContent = safeText(story.category, "Actualité");
-    category.dataset.category = safeText(story.category, "Actualité");
-    top.append(rank, category);
-    const title = document.createElement("h3");
-    title.className = "top-story-title";
-    title.textContent = safeText(story.title, "Actualité");
-    const summary = document.createElement("p");
-    summary.className = "top-story-summary";
-    summary.textContent = safeText(story.summary, "Consultez la source originale pour les détails.");
-    const coverage = document.createElement("p");
-    coverage.className = "top-story-coverage";
-    const sourceCount = Number(story.coverage_count || (story.coverage_sources || []).length || 1);
-    const mentionCount = Number(story.mention_count || 1);
-    coverage.textContent = `${sourceCount} média${sourceCount > 1 ? "s" : ""} · ${mentionCount} article${mentionCount > 1 ? "s" : ""} lié${mentionCount > 1 ? "s" : ""}`;
-    const sourceLine = document.createElement("p");
-    sourceLine.className = "top-story-sources";
-    const names = Array.isArray(story.coverage_sources) ? story.coverage_sources : [];
-    sourceLine.textContent = names.slice(0, 3).join(" · ") + (names.length > 3 ? ` · +${names.length - 3}` : "");
-    const angle = document.createElement("div");
-    angle.className = "communication-angle top-story-communication-angle";
-    const angleIcon = document.createElement("span");
-    angleIcon.className = "angle-icon";
-    angleIcon.textContent = "✳";
-    const angleContent = document.createElement("div");
-    const angleHeading = document.createElement("strong");
-    angleHeading.textContent = "Pourquoi c’est important en communication";
-    const angleCopy = createCommunicationPointList(story);
-    angleContent.append(angleHeading, angleCopy);
-    angle.append(angleIcon, angleContent);
-    const footer = document.createElement("div");
-    footer.className = "top-story-footer";
-    const date = document.createElement("time");
-    date.textContent = formatDate(story.published_at);
-    const link = document.createElement("a");
-    link.className = "top-story-link";
-    link.textContent = "Lire ↗";
-    if (story.url && /^https?:\/\//i.test(story.url)) {
-      link.href = story.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.setAttribute("aria-label", `Lire l’article source : ${safeText(story.title, "actualité")}`);
-    } else {
-      link.removeAttribute("href");
-      link.textContent = "Source indisponible";
-    }
-    footer.append(date, link);
-    card.append(top, title, summary, coverage, sourceLine, angle, footer);
-    featuredGrid.append(card);
-  });
+  footer.append(date, link);
+  card.append(top, title, summary, coverage, sourceLine, angle, footer);
+  return card;
 }
 
-function render() {
+// « 28 médias · 211 articles liés · 16 jours » : étendue, volume et durée de la couverture.
+function describeCoverage(story) {
+  const sourceCount = Number(story.coverage_count || (story.coverage_sources || []).length || 1);
+  const mentionCount = Number(story.mention_count || 1);
+  const days = Number(story.active_days || 0);
+  return `${sourceCount} média${sourceCount > 1 ? "s" : ""} · ${mentionCount} article${mentionCount > 1 ? "s" : ""} lié${mentionCount > 1 ? "s" : ""}${days > 1 ? ` · ${days} jours` : ""}`;
+}
+
+function renderFeatured(data) {
+  const stories = Array.isArray(data.featured_news) ? data.featured_news.filter(story => story && typeof story === "object").slice(0, 20) : [];
+  const pool = Number(data.featured_pool_count || 0);
+  const sources = Number(data.featured_sources_count || 0);
+  const storyCount = Number(data.featured_story_count || 0);
+  const metaText = stories.length
+    ? (storyCount
+      ? `${stories.length} actualités retenues parmi ${storyCount} sujets suivis sur 30 jours · ${sources} sources suivies`
+      : `${stories.length} sujets retenus parmi ${pool} articles récents · ${sources} sources suivies`)
+    : "En attente des articles du mois";
+  featuredState = {
+    stories,
+    windowStart: data.featured_window_start || null,
+    windowEnd: data.featured_window_end || data.last_updated || null,
+    meta: metaText,
+    method: safeText(data.featured_ranking_method)
+  };
+  if (featuredGrid) {
+    featuredGrid.replaceChildren();
+    if (featuredStart) featuredStart.textContent = formatShortDate(featuredState.windowStart);
+    if (featuredEnd) featuredEnd.textContent = formatShortDate(featuredState.windowEnd);
+    if (featuredMeta) featuredMeta.textContent = metaText;
+    if (featuredEmpty) featuredEmpty.hidden = stories.length > 0;
+    stories.forEach((story, index) => featuredGrid.append(buildFeaturedCard(story, index)));
+  }
+  document.dispatchEvent(new CustomEvent("actusup:featured"));
+}
+
+// Le collecteur calcule normalement le classement avec l'archive des 30 jours. Sans « featured_news »
+// (ancien fichier de données), ranking.js le recalcule dans le navigateur à partir des articles publiés.
+function hasFeatured(data) {
+  return Array.isArray(data.featured_news) && data.featured_news.some(story => story && safeText(story.title));
+}
+function loadRankingScript() {
+  if (window.ActuSUPRanking) return Promise.resolve(window.ActuSUPRanking);
+  return new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = "ranking.js";
+    script.onload = () => (window.ActuSUPRanking ? resolve(window.ActuSUPRanking) : reject(new Error("ranking.js")));
+    script.onerror = () => reject(new Error("ranking.js"));
+    document.head.append(script);
+  });
+}
+async function withClientRanking(data, articles) {
+  if (hasFeatured(data)) return data;
+  try {
+    const ranking = await loadRankingScript();
+    const now = Date.now();
+    const top = ranking.buildMonthlyTop(articles, now);
+    if (!top.length) return data;
+    return {
+      ...data,
+      featured_news: top,
+      featured_window_start: new Date(now - 30 * 24 * 60 * 60 * 1000).toISOString(),
+      featured_window_end: new Date(now).toISOString(),
+      featured_pool_count: articles.length,
+      featured_sources_count: new Set(articles.map(item => item && item.source).filter(Boolean)).size,
+      featured_story_count: 0
+    };
+  } catch (error) {
+    return data;
+  }
+}
+
+// Sélection courante (catégorie, recherche, tri) : partagée par la grille classique et le fil du téléphone.
+function getFilteredNews() {
   const query = searchInput.value.trim().toLocaleLowerCase("fr");
-  let filtered = allNews.filter(item => {
+  const filtered = allNews.filter(item => {
     const matchesCategory = selectedCategory === "Toutes" || item.category === selectedCategory;
     const angleText = Array.isArray(item.communication_angle)
       ? item.communication_angle.join(" ")
@@ -359,6 +432,10 @@ function render() {
   });
   if (sortSelect.value === "source") filtered.sort((a,b) => safeText(a.source).localeCompare(safeText(b.source), "fr"));
   else filtered.sort((a,b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
+  return filtered;
+}
+function render() {
+  const filtered = getFilteredNews();
   grid.replaceChildren();
   filtered.slice(0, visibleCount).forEach(item => {
     const fragment = template.content.cloneNode(true);
@@ -378,6 +455,7 @@ function render() {
   resultCount.textContent = `${filtered.length} article${filtered.length > 1 ? "s" : ""} dans la sélection`;
   emptyState.hidden = filtered.length !== 0;
   loadMore.hidden = filtered.length <= visibleCount;
+  document.dispatchEvent(new CustomEvent("actusup:updated"));
 }
 function setCategory(category) {
   selectedCategory = category;
@@ -409,7 +487,7 @@ async function loadNews({ manual = false } = {}) {
     const collectedArticles = Array.isArray(data.articles) ? data.articles : [];
     allNews = keepArticlesFromLast30Days(collectedArticles);
     updateCategoryCounts();
-    renderFeatured(data);
+    renderFeatured(await withClientRanking(data, collectedArticles));
     updateLabel.textContent = formatUpdated(data.last_updated);
 
     // Ne jamais masquer une alerte de fraîcheur ou de source par le simple rechargement.
@@ -490,8 +568,30 @@ document.addEventListener("visibilitychange", () => {
 
 updateCategoryCounts();
 document.addEventListener("keydown", event => {
-  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+  // Certains événements synthétiques (saisie automatique) n'ont pas de « key ».
+  if ((event.metaKey || event.ctrlKey) && String(event.key || "").toLowerCase() === "k") {
     event.preventDefault(); searchInput.focus();
   }
 });
+
+// Interface publique : le fil plein écran du téléphone (reel.js) est une simple présentation de
+// ces mêmes données et fonctions ; il ne duplique ni le filtrage, ni le tri, ni le chargement.
+window.ActuSUP = {
+  pageSize: PAGE_SIZE,
+  getFilteredNews,
+  getFeatured: () => featuredState,
+  getState: () => ({ category: selectedCategory, query: searchInput.value, sort: sortSelect.value, visibleCount, total: allNews.length }),
+  setCategory,
+  setQuery(value) { searchInput.value = String(value || ""); visibleCount = PAGE_SIZE; render(); },
+  setSort(value) { sortSelect.value = value === "source" ? "source" : "recent"; render(); },
+  showMore() { visibleCount += PAGE_SIZE; render(); },
+  reset() { searchInput.value = ""; sortSelect.value = "recent"; setCategory("Toutes"); },
+  refresh: () => loadNews({ manual: true }),
+  updateCategoryCounts,
+  communicationAnalysisFor,
+  createCommunicationPointList,
+  describeCoverage,
+  formatDate,
+  safeText
+};
 loadNews();

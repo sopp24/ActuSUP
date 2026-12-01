@@ -12,6 +12,7 @@
   <link rel="apple-touch-icon" href="assets/actusup-180.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="reel.css" media="(max-width: 600px)">
 
   <style>
     /* Baromètre compact : seules les informations de synthèse restent visibles au départ. */
@@ -178,16 +179,16 @@
           <div>
             <p class="top-stories-eyebrow">LE BAROMÈTRE DU MOIS</p>
             <h2 id="top-stories-title">Les 20 infos qui comptent<span>.</span></h2>
-            <p class="top-stories-intro">Les sujets les plus couverts sur les 30 derniers jours, sélectionnés à partir des flux des médias suivis.</p>
+            <p class="top-stories-intro">Les actualités les plus importantes des 30 derniers jours, tous sujets confondus, sélectionnées à partir des flux des médias suivis.</p>
             <p class="top-stories-window">Du <time id="top-stories-start">—</time> au <time id="top-stories-end">—</time></p>
           </div>
           <div class="top-stories-meta"><span class="top-stories-live-dot" aria-hidden="true"></span><span id="top-stories-meta">Analyse de la couverture médiatique en cours…</span></div>
         </div>
         <button id="toggle-top-stories" class="top-stories-toggle" type="button" aria-expanded="false" aria-controls="top-stories-details">Voir les 20 actus du mois</button>
         <div id="top-stories-details" class="top-stories-details" hidden>
-          <div id="top-stories-grid" class="top-stories-grid" aria-live="polite"></div>
+          <div id="top-stories-grid" class="top-stories-grid"></div>
           <p id="top-stories-empty" class="top-stories-empty" hidden>Les 20 sujets seront affichés après la prochaine collecte des flux d’actualité.</p>
-          <p class="top-stories-method">Classement fondé sur le nombre de médias distincts qui relaient un sujet, le volume d’articles associés et leur fraîcheur. Il s’agit d’un indicateur de couverture, pas d’un jugement définitif sur l’importance d’une information.</p>
+          <p class="top-stories-method">Chaque actualité regroupe les articles de plusieurs médias qui racontent la même histoire. Le classement tient compte du nombre de médias distincts (pondéré par leur poids éditorial), du nombre de jours de couverture, du volume d’articles, de la présence en tête des flux et d’une fraîcheur dégressive ; les contenus de confort ou promotionnels sont écartés et les rubriques sont diversifiées. Il s’agit d’un indicateur de couverture, pas d’un jugement définitif sur l’importance d’une information.</p>
         </div>
       </div>
     </section>
@@ -209,10 +210,10 @@
     <section class="toolbar-section" aria-label="Filtres des actualités">
       <div class="section-topline">
         <div><p class="eyebrow dark">LA SÉLECTION</p><h2>Le fil d’actualité<span class="period">.</span></h2></div>
-        <div class="result-count" id="result-count">Chargement…</div>
+        <div class="result-count" id="result-count" role="status">Chargement…</div>
       </div>
       <div class="controls">
-        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Rechercher un sujet, un média…" autocomplete="off"><kbd>⌘ K</kbd></label>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Rechercher un sujet, un média…" aria-label="Rechercher un sujet ou un média" autocomplete="off"><kbd>⌘ K</kbd></label>
         <label class="sort-label" for="sort-select">Trier</label>
         <select id="sort-select" aria-label="Trier les actualités"><option value="recent">Plus récentes</option><option value="source">Par média</option></select>
         <button id="refresh-news" class="refresh-button" type="button" aria-label="Actualiser les actualités" title="Récupérer les dernières données disponibles"><span class="refresh-icon" aria-hidden="true">↻</span><span class="refresh-label">Actualiser</span></button>
@@ -231,7 +232,7 @@
       </div>
     </section>
 
-    <section class="news-section" aria-live="polite">
+    <section class="news-section" aria-label="Articles">
       <div id="status-message" class="status-message" hidden></div>
       <div id="news-grid" class="news-grid"></div>
       <div id="empty-state" class="empty-state" hidden>
@@ -263,8 +264,9 @@
     </article>
   </template>
   <script src="app.js" defer></script>
+  <script src="reel.js" defer></script>
 
-<a style="display:none!important" aria-hidden="true" tabindex="-1" class="sopp-home-float" href="https://sopp24.github.io/SOPP-agents/" aria-label="Retour à l’accueil de SOPP Agents" title="Retour à SOPP Agents"><img src="https://sopp24.github.io/SOPP-agents/assets/brand-mark.webp" alt="" aria-hidden="true"></a>
+<a style="display:none!important" aria-hidden="true" tabindex="-1" class="sopp-home-float" href="https://sopp24.github.io/SOPP-agents/" aria-label="Retour à l’accueil de SOPP Agents" title="Retour à SOPP Agents"><img src="https://sopp24.github.io/SOPP-agents/assets/brand-mark.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
 <script>
 (() => {
   const button = document.querySelector(".sopp-home-float");
