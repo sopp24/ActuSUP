@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "fetch_news.py"
+      - "story_ranking.py"
       - "requirements.txt"
   schedule:
     # Une exécution au début de chaque heure.
@@ -84,6 +85,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news.json
+          # Archive du classement du mois (histoires suivies d'une collecte à l'autre).
+          if [ -f data/story_archive.json ]; then git add data/story_archive.json; fi
           if git diff --cached --quiet; then
             echo "Aucune modification des actualités à enregistrer."
           else
