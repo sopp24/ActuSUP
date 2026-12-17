@@ -1,27 +1,22 @@
 {
-  "last_updated": "2026-12-17T00:31:05.706020+00:00",
-  "last_attempt": "2026-12-17T00:31:05.706020+00:00",
+  "last_updated": "2026-12-17T02:18:31.070916+00:00",
+  "last_attempt": "2026-12-17T02:18:31.070916+00:00",
   "timezone": "UTC; affichage en heure de Paris dans le navigateur",
   "article_count": 300,
-  "raw_article_count": 813,
-  "unique_story_count": 745,
+  "raw_article_count": 882,
+  "unique_story_count": 763,
   "sources_configured": 46,
   "sources_with_errors": [
-    "Franceinfo (TV)",
-    "France 24",
-    "RFI",
     "Actu.fr",
     "Les Échos",
-    "Ouest-France",
     "La Voix du Nord",
     "Le Point",
-    "L'Obs",
-    "France Info (Radio)"
+    "L'Obs"
   ],
-  "note": "Certains flux n’ont pas répondu lors de cette collecte : Franceinfo (TV), France 24, RFI, Actu.fr, Les Échos, Ouest-France, La Voix du Nord, Le Point, L'Obs, France Info (Radio). La sélection peut donc être incomplète.",
-  "featured_window_start": "2026-11-17T00:31:05.706020+00:00",
-  "featured_window_end": "2026-12-17T00:31:05.706020+00:00",
-  "featured_pool_count": 812,
+  "note": "Certains flux n’ont pas répondu lors de cette collecte : Actu.fr, Les Échos, La Voix du Nord, Le Point, L'Obs. La sélection peut donc être incomplète.",
+  "featured_window_start": "2026-11-17T02:18:31.070916+00:00",
+  "featured_window_end": "2026-12-17T02:18:31.070916+00:00",
+  "featured_pool_count": 881,
   "featured_story_count": 360,
   "featured_sources_count": 38,
   "featured_ranking_method": "importance sur 30 jours : médias distincts (pondérés) qui relaient la même histoire, persistance sur plusieurs jours, volume d'articles, présence en tête des flux, signaux éditoriaux, fraîcheur douce ; contenus de confort ou promotionnels écartés et diversité des sujets imposée",
@@ -64,7 +59,7 @@
       ],
       "coverage_count": 25,
       "mention_count": 150,
-      "importance_score": 31.218,
+      "importance_score": 31.166,
       "latest_coverage_at": "2026-12-16T09:31:54+00:00",
       "first_coverage_at": "2026-11-30T17:32:24+00:00",
       "active_days": 16,
@@ -111,7 +106,7 @@
       ],
       "coverage_count": 28,
       "mention_count": 120,
-      "importance_score": 29.144,
+      "importance_score": 29.094,
       "latest_coverage_at": "2026-12-16T12:49:18+00:00",
       "first_coverage_at": "2026-11-30T18:57:08+00:00",
       "active_days": 14,
@@ -150,11 +145,11 @@
         "Télérama"
       ],
       "coverage_count": 21,
-      "mention_count": 60,
-      "importance_score": 27.875,
-      "latest_coverage_at": "2026-12-16T21:19:45+00:00",
+      "mention_count": 62,
+      "importance_score": 28.161,
+      "latest_coverage_at": "2026-12-17T01:04:44+00:00",
       "first_coverage_at": "2026-12-06T16:12:47+00:00",
-      "active_days": 9,
+      "active_days": 10,
       "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « France: à son procès, Vincent Bolloré nie toute corruption dans l'affaire des «ports africains» »."
     },
     {
@@ -188,7 +183,7 @@
       ],
       "coverage_count": 18,
       "mention_count": 79,
-      "importance_score": 27.817,
+      "importance_score": 27.77,
       "latest_coverage_at": "2026-12-16T16:57:59+00:00",
       "first_coverage_at": "2026-12-01T05:38:49+00:00",
       "active_days": 13,
@@ -226,7 +221,7 @@
       ],
       "coverage_count": 19,
       "mention_count": 53,
-      "importance_score": 26.636,
+      "importance_score": 26.591,
       "latest_coverage_at": "2026-12-16T10:20:07+00:00",
       "first_coverage_at": "2026-12-12T05:58:04+00:00",
       "active_days": 5,
@@ -267,7 +262,7 @@
       ],
       "coverage_count": 22,
       "mention_count": 97,
-      "importance_score": 30.001,
+      "importance_score": 29.949,
       "latest_coverage_at": "2026-12-16T21:23:19+00:00",
       "first_coverage_at": "2026-11-30T09:41:06+00:00",
       "active_days": 16,
@@ -310,7 +305,7 @@
       ],
       "coverage_count": 24,
       "mention_count": 75,
-      "importance_score": 27.544,
+      "importance_score": 27.497,
       "latest_coverage_at": "2026-12-16T17:41:21+00:00",
       "first_coverage_at": "2026-12-09T19:34:00+00:00",
       "active_days": 8,
@@ -346,7 +341,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 35,
-      "importance_score": 23.417,
+      "importance_score": 23.379,
       "latest_coverage_at": "2026-12-15T13:41:17+00:00",
       "first_coverage_at": "2026-12-03T18:16:33+00:00",
       "active_days": 11,
@@ -382,7 +377,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 29,
-      "importance_score": 22.535,
+      "importance_score": 22.497,
       "latest_coverage_at": "2026-12-16T10:00:00+00:00",
       "first_coverage_at": "2026-11-26T16:35:44+00:00",
       "active_days": 15,
@@ -415,7 +410,7 @@
       ],
       "coverage_count": 14,
       "mention_count": 17,
-      "importance_score": 22.216,
+      "importance_score": 22.179,
       "latest_coverage_at": "2026-12-16T10:32:36+00:00",
       "first_coverage_at": "2026-12-07T22:48:51+00:00",
       "active_days": 6,
@@ -460,7 +455,7 @@
       ],
       "coverage_count": 26,
       "mention_count": 107,
-      "importance_score": 29.417,
+      "importance_score": 29.366,
       "latest_coverage_at": "2026-12-16T23:06:26+00:00",
       "first_coverage_at": "2026-12-01T09:24:05+00:00",
       "active_days": 15,
@@ -496,7 +491,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 42,
-      "importance_score": 24.271,
+      "importance_score": 24.23,
       "latest_coverage_at": "2026-12-16T17:16:16+00:00",
       "first_coverage_at": "2026-12-12T23:53:39+00:00",
       "active_days": 4,
@@ -532,7 +527,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 44,
-      "importance_score": 26.423,
+      "importance_score": 26.378,
       "latest_coverage_at": "2026-12-16T17:13:55+00:00",
       "first_coverage_at": "2026-12-08T09:22:40+00:00",
       "active_days": 9,
@@ -574,7 +569,7 @@
       ],
       "coverage_count": 23,
       "mention_count": 102,
-      "importance_score": 28.671,
+      "importance_score": 28.622,
       "latest_coverage_at": "2026-12-16T17:27:22+00:00",
       "first_coverage_at": "2026-12-02T10:11:20+00:00",
       "active_days": 15,
@@ -615,7 +610,7 @@
       ],
       "coverage_count": 22,
       "mention_count": 37,
-      "importance_score": 20.926,
+      "importance_score": 20.902,
       "latest_coverage_at": "2026-12-06T06:44:55+00:00",
       "first_coverage_at": "2026-12-01T23:18:18+00:00",
       "active_days": 4,
@@ -651,7 +646,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 26,
-      "importance_score": 20.14,
+      "importance_score": 20.112,
       "latest_coverage_at": "2026-12-11T12:30:57+00:00",
       "first_coverage_at": "2026-12-07T07:49:03+00:00",
       "active_days": 2,
@@ -681,7 +676,7 @@
       ],
       "coverage_count": 11,
       "mention_count": 39,
-      "importance_score": 23.357,
+      "importance_score": 23.318,
       "latest_coverage_at": "2026-12-15T17:23:05+00:00",
       "first_coverage_at": "2026-12-01T20:22:13+00:00",
       "active_days": 14,
@@ -713,7 +708,7 @@
       ],
       "coverage_count": 13,
       "mention_count": 14,
-      "importance_score": 18.374,
+      "importance_score": 18.345,
       "latest_coverage_at": "2026-12-14T18:44:31+00:00",
       "first_coverage_at": "2026-12-14T15:23:24+00:00",
       "active_days": 1,
@@ -752,7 +747,7 @@
       ],
       "coverage_count": 20,
       "mention_count": 71,
-      "importance_score": 28.416,
+      "importance_score": 28.367,
       "latest_coverage_at": "2026-12-16T22:46:23+00:00",
       "first_coverage_at": "2026-12-01T06:02:03+00:00",
       "active_days": 15,
@@ -783,7 +778,7 @@
       ],
       "coverage_count": 12,
       "mention_count": 22,
-      "importance_score": 18.038,
+      "importance_score": 18.014,
       "latest_coverage_at": "2026-12-10T07:54:55+00:00",
       "first_coverage_at": "2026-12-06T22:20:33+00:00",
       "active_days": 4,
@@ -792,11 +787,124 @@
   ],
   "articles": [
     {
+      "id": "15520197d040",
+      "title": "Double meurtre à Serris : le principal suspect, fils et frère des victimes mis en examen et placé en détention provisoire",
+      "summary": "Une femme de 58 ans et son fils de 25 ans ont été retrouvés égorgés lundi 14 décembre 2026 dans leur appartement de Serris (Seine-et-Marne). Un autre fils de la famille, âgé de 28 ans, a reconnu les faits en garde à vue. Il a été mis en examen mercredi 16 décembre et placé en détention provisoire.",
+      "source": "Ouest-France",
+      "feed_rank": 1,
+      "url": "https://www.ouest-france.fr/societe/justice/double-meurtre-a-serris-le-principal-suspect-fils-et-frere-des-victimes-mis-en-examen-et-place-en-detention-provisoire-6cd3622e-f9b0-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "published_at": "2026-12-17T02:00:41+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Double meurtre à Serris : le principal suspect, fils et frère des victimes mis en examen et placé en détention provisoire » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Le Monde",
+        "Ouest-France"
+      ],
+      "coverage_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "84c4a1c782f6",
+      "title": "Etats-Unis : Plus de 200 millions de dollars de puces Nvidia volées retrouvées en Californie",
+      "summary": "<p>C’est une sacrée prise pour la police. Le signalement du vol d’un semi-remorque a conduit les autorités californiennes à retrouver deux cargaisons de puces Nvidia d’une valeur totale estimée à plus de 200 millions de dollars. Deux hommes ont été interpellés, rapportent le <a…",
+      "source": "20 Minutes",
+      "feed_rank": 6,
+      "url": "https://www.20minutes.fr/monde/etats-unis/4270581-20261217-etats-unis-plus-200-millions-dollars-puces-nvidia-volees-retrouvees-californie?at_medium=display&at_campaign=149",
+      "published_at": "2026-12-17T01:33:16+00:00",
+      "category": "International",
+      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Etats-Unis : Plus de 200 millions de dollars de puces Nvidia volées retrouvées en Californie ».",
+      "coverage_sources": [
+        "20 Minutes"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "72e72081c16a",
+      "title": "Décision de la Cour de cassation sur Le Pen : Mélenchon se dit «très surpris» par le calendrier judiciaire",
+      "summary": "Le candidat insoumis a estimé mercredi que l’examen du pourvoi en cassation de Marine Le Pen, prévu le 4 mars, risquait de peser sur le scrutin présidentiel.",
+      "source": "Le Figaro",
+      "feed_rank": 3,
+      "url": "https://www.lefigaro.fr/politique/decision-de-la-cour-de-cassation-sur-le-pen-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-20261217",
+      "published_at": "2026-12-17T01:19:49+00:00",
+      "category": "Politique",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Décision de la Cour de cassation sur Le Pen : Mélenchon se dit «très surpris» par le calendrier judiciaire ».",
+      "coverage_sources": [
+        "Le Figaro"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "985055e07e6f",
+      "title": "La playlist soundsystem de Djubaka",
+      "summary": "La playlist de nouveautés de notre programmateur musical, Djubaka.",
+      "source": "France Inter",
+      "feed_rank": 1,
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-jeudi-17-decembre-2026-5557458",
+      "published_at": "2026-12-17T01:03:00+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « La playlist soundsystem de Djubaka » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "France Inter"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "755ddaa4677e",
+      "title": "L'année 2026 devrait être l’année la plus chaude jamais enregistrée au Royaume-Uni",
+      "summary": "Le pays a connu cette année son été le plus chaud, avec sept vagues de chaleur entre mai et septembre, ainsi qu’une sécheresse exceptionnelle.",
+      "source": "Le Figaro",
+      "feed_rank": 15,
+      "url": "https://www.lefigaro.fr/sciences/l-annee-2026-devrait-etre-l-annee-la-plus-chaude-jamais-enregistree-au-royaume-uni-20261217",
+      "published_at": "2026-12-17T00:31:26+00:00",
+      "category": "International",
+      "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « L'année 2026 devrait être l’année la plus chaude jamais enregistrée au Royaume-Uni ».",
+      "coverage_sources": [
+        "Le Figaro"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "fdb54a20553b",
+      "title": "La ville de Paris met à l’abri près de 300 personnes, dont de nombreux enfants, après une brève occupation du parvis de l’Hôtel de Ville",
+      "summary": "La mairie de Paris a hébergé en urgence près de 300 personnes, mercredi 16 décembre 2026, essentiellement des familles migrantes, dont 220 dans la Halle des Blancs-Manteaux (IIIe arrondissement). Elles avaient brièvement occupé le parvis de l’Hôtel de Ville, où se tenait le Conseil de Paris.",
+      "source": "Ouest-France",
+      "feed_rank": 2,
+      "url": "https://www.ouest-france.fr/societe/logement/la-ville-de-paris-met-a-labri-pres-de-300-personnes-dont-de-nombreux-enfants-apres-une-breve-occupation-du-parvis-de-lhotel-de-ville-a60bad2e-f9ad-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "published_at": "2026-12-17T00:23:32+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « La ville de Paris met à l’abri près de 300 personnes, dont de nombreux enfants, après une brève occupation du parvis de l’Hôtel de Ville » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Ouest-France"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "88fb00fa5d2c",
+      "title": "Brésil : les recherches de 15 disparus dans le naufrage d’un bateau de pêche suspendues",
+      "summary": "La Marine brésilienne a annoncé mercredi la suspension des recherches, une semaine après le naufrage d’un bateau de pêche au large de l’État du Rio Grande do Sul.",
+      "source": "Le Figaro",
+      "feed_rank": 16,
+      "url": "https://www.lefigaro.fr/international/bresil-les-recherches-de-15-disparus-dans-le-naufrage-d-un-bateau-de-peche-suspendues-20261217",
+      "published_at": "2026-12-17T00:22:33+00:00",
+      "category": "Sciences & tech",
+      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Brésil : les recherches de 15 disparus dans le naufrage d’un bateau de pêche suspendues ».",
+      "coverage_sources": [
+        "Le Figaro"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "b5358a2a6802",
       "title": "Les feux de forêt dans le monde ont entraîné une hausse record du carbone dans l’atmosphère",
       "summary": "<p>La concentration de dioxyde de carbone (CO2) dans l’atmosphère a connu une hausse record en 2024 sous l’effet des nombreux mégafeux qui ont touché la planète, selon une étude publiée mercredi dans la revue <em>Science Advances</em>.</p><p>Les chercheurs attribuent principalement cette augmentation aux incendies survenus en Amérique du Sud tropicale,…",
       "source": "20 Minutes",
-      "feed_rank": 6,
+      "feed_rank": 8,
       "url": "https://www.20minutes.fr/planete/4270567-20261217-feux-foret-monde-entraine-hausse-record-carbone-atmosphere?at_medium=display&at_campaign=149",
       "published_at": "2026-12-17T00:19:44+00:00",
       "category": "Environnement",
@@ -822,25 +930,73 @@
       "coverage_sources": [
         "Le Monde",
         "France 24",
-        "Le Figaro",
         "RFI",
+        "Ouest-France",
         "20 Minutes"
       ],
       "coverage_count": 5,
-      "mention_count": 4
+      "mention_count": 5
+    },
+    {
+      "id": "773eda73a675",
+      "title": "Guerre en Ukraine: Smila, ville d'accueil pour des milliers de personnes déplacées",
+      "summary": "Près de 3,7 millions de personnes sont toujours déplacées à l'intérieur du pays, selon l'Organisation internationale pour les migrations. Pour beaucoup, l'exil dure : près de sept personnes déplacées sur dix ont quitté leur foyer depuis plus de deux ans. Dans le centre de l'Ukraine, Smila, important carrefour ferroviaire par lequel des milliers de…",
+      "source": "RFI",
+      "feed_rank": 4,
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261217-guerre-en-ukraine-smila-ville-d-accueil-pour-des-milliers-de-personnes-d%C3%A9plac%C3%A9es",
+      "published_at": "2026-12-17T00:13:32+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Guerre en Ukraine: Smila, ville d'accueil pour des milliers de personnes déplacées ».",
+      "coverage_sources": [
+        "RFI"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "b4600c9453f3",
       "title": "Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard",
       "summary": "Invitée de BFMTV mercredi soir, la candidate du RN prédit une alliance entre ses rivaux de Reconquête et de Nouvelle Énergie, qui partagent, selon elle, «un certain nombre de points communs».",
       "source": "Le Figaro",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-marine-le-pen-pense-qu-eric-zemmour-et-sarah-knafo-finiront-par-rejoindre-david-lisnard-20261216",
       "published_at": "2026-12-17T00:10:36+00:00",
       "category": "Politique",
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard ».",
       "coverage_sources": [
         "Le Figaro"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "879273e16ed9",
+      "title": "France: avant Noël, l'équilibre délicat des prix de l'alimentaire, entre prix en hausse et prix stables",
+      "summary": "À quelques jours de Noël, les Français sont en plein préparatifs de leurs repas de fêtes. Mais avec la hausse des prix de l'énergie liés à la crise au Moyen-Orient, avec les mauvaises récoltes après un été caniculaire en Europe, et un pouvoir d'achat en berne, les traditionnels festins de fin d'année pourraient bien être compromis. En théorie du moins,…",
+      "source": "RFI",
+      "feed_rank": 11,
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261217-france-avant-no%C3%ABl-l-%C3%A9quilibre-d%C3%A9licat-des-prix-de-l-alimentaire-entre-prix-en-hausse-et-prix-stables",
+      "published_at": "2026-12-17T00:07:15+00:00",
+      "category": "Économie",
+      "communication_angle": "La hausse des prix touche directement les arbitrages quotidiens et la perception de la valeur. Les marques doivent examiner la sensibilité au prix, justifier leurs promesses par des bénéfices tangibles et éviter les messages déconnectés des contraintes vécues. Sujet suivi : « France: avant Noël, l'équilibre délicat des prix de l'alimentaire, entre prix en hausse et prix stables ».",
+      "coverage_sources": [
+        "RFI"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "2063bd78c67e",
+      "title": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
+      "summary": "Google va solder pour un milliard de dollars les poursuites de l'agence américaine de protection des consommateurs, qui lui reprochait d'avoir intégré par défaut des fonctionnalités d'IA à son moteur de recherche pour les élèves aux États-Unis. Les écoles et les parents auront accès à une version sans \"AI Overviews\" ni \"AI Mode\".",
+      "source": "France 24",
+      "feed_rank": 1,
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+      "published_at": "2026-12-16T23:41:38+00:00",
+      "category": "Économie",
+      "communication_angle": "Cette actualité liée à l'IA pose une question très concrète aux communicants : comment gagner en rapidité sans sacrifier l'exactitude, la transparence ni le ton de marque ? Elle invite à définir ce qui peut être automatisé et ce qui doit rester validé par un humain. Sujet suivi : « Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes ».",
+      "coverage_sources": [
+        "France 24"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -866,13 +1022,29 @@
       "title": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
       "summary": "Le Renseignement canadien a affirmé lundi que des fusillades depuis des véhicules, menées cette année contre des commerces juifs, des synagogues et le consulat américain à Toronto, portent la marque de modes d'action iraniens, et que des projets d'attaques meurtrières liés à Téhéran ont été déjoués.",
       "source": "France 24",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
       "published_at": "2026-12-16T23:15:29+00:00",
       "category": "International",
       "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain ».",
       "coverage_sources": [
         "France 24"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "867b888c82af",
+      "title": "Rochebin Soir du mercredi 16 décembre 2026",
+      "summary": "Au sommaire : Lisnard-Le Pen-Mélenchon : le match à 3 se resserre. Nouveaux billets : le grand délire bureaucratique ? Trump : un appel de 50 minutes pour pourrir Zelensky. Trump-Xi : ils font \"ami-ami\" à Miami ?",
+      "source": "TF1 Info (TF1 / LCI)",
+      "feed_rank": 1,
+      "url": "https://www.tf1info.fr/replay-lci/videos/video-rochebin-soir-du-mercredi-16-decembre-2026-2483111.html",
+      "published_at": "2026-12-16T23:14:24+00:00",
+      "category": "Sport",
+      "communication_angle": "Le sport associe performance, émotion collective et exposition médiatique. Cette actualité permet d'analyser la réputation d'un athlète ou d'un club, la communication des sponsors et la nécessité de réagir vite sans commenter à chaud des informations non vérifiées. Sujet suivi : « Rochebin Soir du mercredi 16 décembre 2026 ».",
+      "coverage_sources": [
+        "TF1 Info (TF1 / LCI)"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -953,6 +1125,22 @@
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027: \"On pense que cette dynamique est capable, après une victoire éventuelle de David Lisnard, de porter une majorité à l'Assemblée n ».",
       "coverage_sources": [
         "BFMTV"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "5e008cb50c74",
+      "title": "L'Anomalie, le théâtre libre de Bertrand de Roffignac",
+      "summary": "Le théâtre est un art foncièrement politique, et ce dans toutes ses dimensions. C'est le credo de Bertrand de Roffignac. Comédien et metteur en scène de 32 ans, il a monté une pièce intitulée Grand peur et misère de la Ve République dans un lieu culturel au fonctionnement atypique : l'Anomalie, un théâtre autonome et éphémère.",
+      "source": "RFI",
+      "feed_rank": 16,
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261216-l-anomalie-le-th%C3%A9%C3%A2tre-libre-de-bertrand-de-roffignac",
+      "published_at": "2026-12-16T23:02:35+00:00",
+      "category": "Culture",
+      "communication_angle": "Cette actualité participe aux références et conversations culturelles du moment. Elle peut inspirer une campagne, à condition de comprendre le contexte de l'œuvre et de ne pas instrumentaliser les communautés qu'elle mobilise. Pour travailler ce cas, partez du sujet précis — « L'Anomalie, le théâtre libre de Bertrand de Roffignac » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "RFI"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -1074,7 +1262,7 @@
       "title": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
       "summary": "Alors que le sommet du G20 organisé par les États-Unis s’est clôturé par une déclaration finale muette sur le climat et la guerre en Ukraine, deux polémiques virales enflamment les réseaux sociaux. Donald Trump s'en serait pris directement à Emmanuel Macron lors du dîner de gala. En réalité, il s'agit d'images générées par l'IA. Quant au Premier ministre…",
       "source": "France 24",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
       "published_at": "2026-12-16T22:39:22+00:00",
       "category": "International",
@@ -1086,27 +1274,11 @@
       "mention_count": 1
     },
     {
-      "id": "b20b9e3f53dd",
-      "title": "Neveu de Raoni, interprète et «homme de confiance» : qui est Megaron Txucarramae, le successeur pas encore désigné du défunt cacique",
-      "summary": "Megaron Txucarramae participe à une veillée pour Raoni Metuktire, le chef indigène de l’Amazonie brésilienne décédé lundi après un combat contre le cancer, dans le village de Piaraçu, au Brésil, 15 décembre 2026.",
-      "source": "Le Figaro",
-      "feed_rank": 14,
-      "url": "https://www.lefigaro.fr/international/neveu-de-raoni-interprete-et-homme-de-confiance-qui-est-megaron-txucarramae-le-successeur-pas-encore-designe-du-defunt-cacique-20261216",
-      "published_at": "2026-12-16T22:38:44+00:00",
-      "category": "Société",
-      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Neveu de Raoni, interprète et «homme de confiance» : qui est Megaron Txucarramae, le successeur pas encore désigné du défunt cacique ».",
-      "coverage_sources": [
-        "Le Figaro"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "f3e8b1fafef2",
       "title": "Euro de handball féminin. « Il va falloir rehausser nos standards », prévient Grâce Zaadi Deuna avant la demie des Bleues contre la Norvège",
       "summary": "Après une fin de tour principal difficile, les Bleues s’apprêtent à affronter l’une des meilleures nations mondiales, la Norvège, en demi-finales de l’Euro féminin de handball. Grâce Zaadi Deuna, la capitaine tricolore, s’est exprimée auprès de nos confrères de L’Équipe pour expliquer comment les Bleues avaient vécu le match couperet Pays-Bas - Allemagne…",
       "source": "Ouest-France",
-      "feed_rank": 1,
+      "feed_rank": 4,
       "url": "https://www.ouest-france.fr/sport/handball/equipe-de-france-feminine/euro-de-handball-feminin-il-va-falloir-rehausser-nos-standards-previent-grace-zaadi-deuna-avant-la-demie-des-bleues-contre-la-norvege-5049ed78-f99a-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "published_at": "2026-12-16T22:36:23+00:00",
       "category": "Économie",
@@ -1122,7 +1294,7 @@
       "title": "Quelques gouttes d'alcool à Noël : pourquoi ce geste est loin d'être anodin pour les enfants",
       "summary": "Certains parents pensent qu'il est inoffensif, voire potentiellement bénéfique, de permettre à leurs enfants de goûter un peu d'alcool pendant les fêtes. Une nouvelle étude suggère que ce ne serait peut-être pas une si bonne idée, car cela conduirait à un risque accru de consommation d'alcool en secret plus tard à l'adolescence.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.tf1info.fr/sante/quelques-gouttes-d-alcool-a-noel-pourquoi-ce-geste-est-loin-d-etre-anodin-pour-les-enfants-2483062.html",
       "published_at": "2026-12-16T22:34:36+00:00",
       "category": "Société",
@@ -1138,7 +1310,7 @@
       "title": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto",
       "summary": "Le directeur du Service canadien du renseignement de sécurité, Daniel Rogers, lors de son discours annuel, à Ottawa, le 16 décembre 2026.",
       "source": "Le Monde",
-      "feed_rank": 6,
+      "feed_rank": 11,
       "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html",
       "published_at": "2026-12-16T22:34:06+00:00",
       "category": "Politique",
@@ -1164,7 +1336,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "75297f10151f",
@@ -1187,7 +1359,7 @@
       "title": "Les dessous de l'accord commercial «historique» signé entre l'Union européenne et l'Inde",
       "summary": "À l'occasion de la venue à Bruxelles, mercredi 16 décembre, du Premier ministre Narendra Modi pour un dîner officiel avec les Vingt-Sept, prévu dans la soirée à l'issue de la cérémonie de signature, l'Inde et l'Union européenne ont signé un accord commercial présenté comme « historique », une zone de libre-échange pour deux milliards de personnes. L'UE…",
       "source": "RFI",
-      "feed_rank": 2,
+      "feed_rank": 5,
       "url": "https://www.rfi.fr/fr/europe/20261216-les-dessous-de-l-accord-commercial-historique-sign%C3%A9-entre-l-union-europ%C3%A9enne-et-l-inde",
       "published_at": "2026-12-16T22:28:47+00:00",
       "category": "Économie",
@@ -1205,7 +1377,7 @@
       "title": "Ligue des champions féminine. Le Paris FC s’impose sur la pelouse du Servette et assure sa place en barrages",
       "summary": "En s’imposant sur la pelouse du Servette FC (0-1), grâce à un but d’Anaele Le Moguedec, le Paris FC a assuré sa place en barrages de Ligue des champions. Le club parisien affrontera la Juventus et Arsenal.",
       "source": "Ouest-France",
-      "feed_rank": 2,
+      "feed_rank": 5,
       "url": "https://www.ouest-france.fr/sport/football/paris-fc/ligue-des-champions-feminine-le-paris-fc-simpose-sur-la-pelouse-du-servette-et-assure-sa-place-en-barrages-d9980d44-f99a-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "published_at": "2026-12-16T22:27:18+00:00",
       "category": "Sport",
@@ -1221,7 +1393,7 @@
       "title": "Le préavis de grève à Roissy et Orly levé pour le début des vacances de Noël",
       "summary": "La CGT et FO avaient déposé un préavis de grève pour le début des vacances de Noël. Il a été levé, mercredi 16 décembre, après un accord signé dans la journée avec Groupe ADP. Selon les syndicats, il prévoit notamment le versement en janvier d'une prime revalorisant les indemnités de transport pour les salariés.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.tf1info.fr/transports/le-preavis-de-greve-a-roissy-et-orly-leve-pour-le-debut-des-vacances-de-noel-2483107.html",
       "published_at": "2026-12-16T22:16:06+00:00",
       "category": "Économie",
@@ -1263,20 +1435,36 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "72345fe3ba22",
       "title": "Hauts-de-France : une adolescente de 13 ans est morte à son domicile après un état grippal, une enquête ouverte",
       "summary": "Une adolescente de 13 ans a été retrouvée morte, mardi 15 décembre 2026, chez elle à Châtillon (Hauts-de-France). Le parquet de Nanterre ouvre une enquête en « recherche des causes de la mort ».",
       "source": "Ouest-France",
-      "feed_rank": 3,
+      "feed_rank": 6,
       "url": "https://www.ouest-france.fr/sante/grippe/hauts-de-france-une-adolescente-de-13-ans-est-morte-a-son-domicile-apres-un-etat-grippal-une-enquete-ouverte-3c5abc42-f996-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "published_at": "2026-12-16T22:08:42+00:00",
       "category": "Société",
       "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « Hauts-de-France : une adolescente de 13 ans est morte à son domicile après un état grippal, une enquête ouverte ».",
       "coverage_sources": [
         "Ouest-France"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "0d05cf881d59",
+      "title": "La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux",
+      "summary": "La mairie avait procédé à deux opérations similaires, lancées par des associations, au Conseil de Paris en octobre et en novembre, où elle avait mobilisé notamment l’Académie du climat pour y héberger en urgence 180 personnes.",
+      "source": "Le Monde",
+      "feed_rank": 10,
+      "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html",
+      "published_at": "2026-12-16T22:02:47+00:00",
+      "category": "Politique",
+      "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux ».",
+      "coverage_sources": [
+        "Le Monde"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -1302,7 +1490,7 @@
       "title": "Aude : Trois morts dans une collision avec une voiture à contresens sur l’A9",
       "summary": "<p>Un conducteur de 27 ans et deux personnes âgées de 57 et 65 ans ont trouvé la mort mercredi après-midi dans une collision frontale sur l’autoroute A9, dans l’<a href=\"https://www.20minutes.fr/faits_divers/4251803-20261006-aude-jeune-conducteur-flashe-239-km-h-route-limitee-110\">Aude</a>.</p><p>Selon un communiqué du procureur de Narbonne,…",
       "source": "20 Minutes",
-      "feed_rank": 9,
+      "feed_rank": 12,
       "url": "https://www.20minutes.fr/faits_divers/4270563-20261216-aude-trois-morts-collision-voiture-contresens-a9?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T22:00:23+00:00",
       "category": "Société",
@@ -1318,7 +1506,7 @@
       "title": "Monoï : l'huile du bout du monde",
       "summary": "Son odeur délicate nous fait voyager. Le monoï est une huile obtenue grâce aux fleurs de tiaré macérées dans de l'huile de coco. Le tiaré ne pousse qu'en Polynésie, il est impossible de le cultiver sous serre. Au laboratoire de Tahiti, on apprend que l'huile brute n'a aucune odeur. L'odeur est un parfum synthétique de tiaré rajouté au dernier moment.…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.tf1info.fr/voyages/videos/video-monoi-l-huile-du-bout-du-monde-47282-2483109.html",
       "published_at": "2026-12-16T22:00:16+00:00",
       "category": "International",
@@ -1346,22 +1534,6 @@
       "mention_count": 1
     },
     {
-      "id": "0ab80aa6fa86",
-      "title": "PSG : cinq titres en 2026, 14 sous Luis Enrique… Ne pas banaliser l’exceptionnel",
-      "summary": "HUMEUR – Les Parisiens ont poursuivi leur moisson de titres en venant à bout du Mamelodi Sundowns ce mercredi, en finale de la Coupe intercontinentale. Tout sauf anodin.",
-      "source": "Le Figaro",
-      "feed_rank": 16,
-      "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/psg-cinq-titres-en-2026-14-sous-luis-enrique-ne-pas-banaliser-l-exceptionnel-20261216",
-      "published_at": "2026-12-16T22:00:00+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « PSG : cinq titres en 2026, 14 sous Luis Enrique… Ne pas banaliser l’exceptionnel » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Le Figaro"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "fbe69ad63f3d",
       "title": "Le Paris Saint-Germain et le Paris FC, respectivement vainqueurs de la Juventus et du Servette, se qualifient pour les barrages de la Ligue des champions féminine",
       "summary": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre. L'OL Lyonnes, déjà qualifié, a battu Häcken (2-0).",
@@ -1376,7 +1548,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "62bdc10315b6",
@@ -1447,7 +1619,7 @@
       "title": "Présidentielle 2027 : à Bordeaux, Édouard Philippe en campagne pour éviter un échec à la Juppé",
       "summary": "REPORTAGE - « En immersion » auprès d’artisans, puis en visite express dans la ville de son mentor, Édouard Philippe s’est présenté mercredi en allié des entrepreneurs contre l’excès de normes et d’impôts, un thème agité par son rival de Nouvelle Énergie, David Lisnard.",
       "source": "Le Figaro",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-bordeaux-edouard-philippe-en-campagne-pour-eviter-un-echec-a-la-juppe-20261216",
       "published_at": "2026-12-16T21:54:05+00:00",
       "category": "Politique",
@@ -1495,7 +1667,7 @@
       "title": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
       "summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027.",
       "source": "France 24",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
       "published_at": "2026-12-16T21:44:11+00:00",
       "category": "Politique",
@@ -1559,7 +1731,7 @@
       "title": "Découvrez le jury de la nouvelle saison de \"Danse avec les stars\" !",
       "summary": "Voici le nouveau jury de la saison 16 de #DALS ! Malika Benjelloun sera présente aux côtés de Jean-Marc Généreux, Fauve Hautot et Chris Marques",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.tf1info.fr/culture/videos/video-decouvrez-le-jury-de-la-nouvelle-saison-de-danse-avec-les-stars-29938-2483105.html",
       "published_at": "2026-12-16T21:40:07+00:00",
       "category": "Médias & communication",
@@ -1591,7 +1763,7 @@
       "title": "Projet de loi sur le logement : les députés assouplissent l'interdiction de louer les passoires thermiques",
       "summary": "L'Assemblée nationale a adopté, mercredi 16 décembre, en nouvelle lecture, le projet de loi sur le logement. Parmi les mesures phares du texte validé par les députés : l'assouplissement de l'interdiction de louer les passoires énergétiques. C'est désormais au Sénat de se pencher sur ces mesures.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.tf1info.fr/immobilier/projet-de-loi-sur-le-logement-les-deputes-assouplissent-l-interdiction-de-louer-les-passoires-thermiques-2483098.html",
       "published_at": "2026-12-16T21:34:10+00:00",
       "category": "Politique",
@@ -1639,7 +1811,7 @@
       "title": "Patinage. Guillaume Cizeron, hospitalisé à cause « d’une pathologie vasculaire », manquera les Championnats de France",
       "summary": "Attendu aux Championnats de France avec Laurence Fournier Beaudry, Guillaume Cizeron a annoncé, ce mercredi 16 décembre, qu’il ne pourrait pas être présence à cause d’une hospitalisation due à une « pathologie vasculaire ».",
       "source": "Ouest-France",
-      "feed_rank": 4,
+      "feed_rank": 7,
       "url": "https://www.ouest-france.fr/sport/patinage-artistique/patinage-guillaume-cizeron-hospitalise-a-cause-dune-pathologie-vasculaire-manquera-les-championnats-de-france-401d15a2-f994-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "published_at": "2026-12-16T21:32:25+00:00",
       "category": "Sport",
@@ -1671,7 +1843,7 @@
       "title": "Hôteliers : un accueil cinq étoiles !",
       "summary": "C'est un métier et pour certains une passion qui demande un investissement de chaque instant, la vie d'hôtelier. Dans les 15 000 établissements français, des hommes et des femmes se lèvent tôt et se couchent très tard pour veiller au confort de leurs clients, même dans des hôtels très modestes. De Chevreuse (Île-de-France) à Tours (Indre-et-Loire), en…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 7,
+      "feed_rank": 8,
       "url": "https://www.tf1info.fr/vie-pro/videos/video-hoteliers-un-accueil-cinq-etoiles-1216-2483100.html",
       "published_at": "2026-12-16T21:25:11+00:00",
       "category": "Économie",
@@ -1693,10 +1865,12 @@
       "category": "Société",
       "communication_angle": "Sur un sujet de santé, la clarté et la prudence sont essentielles : un message imprécis peut créer de l'inquiétude ou de fausses attentes. Les communicants doivent s'appuyer sur des sources médicales fiables, expliquer les incertitudes et adapter le niveau de détail au public. Sujet suivi : « Grippe : l'épidémie sévit dans tout l'Hexagone, le Covid-19 progresse chez les personnes âgées ».",
       "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
         "CNews"
       ],
-      "coverage_count": 1,
-      "mention_count": 1
+      "coverage_count": 3,
+      "mention_count": 3
     },
     {
       "id": "0a63793b22ba",
@@ -1719,7 +1893,7 @@
       "title": "Les partis pris : \"Boomers au bord de la crise de nerfs\", \"Panneaux solaires, l'État zig zag\" et \"ONU, ce qui se joue avec les Émirats\"",
       "summary": "Tous les soirs, Ruth Elkrief, Pascal Perri et Abnousse Shalmani donnent leurs points de vue sur un sujet d'actualité dans 24H Pujadas sur LCI.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.tf1info.fr/replay-lci/videos/video-les-partis-pris-boomers-au-bord-de-la-crise-de-nerfs-panneaux-solaires-l-etat-zig-zag-et-onu-ce-qui-se-joue-avec-les-emirats-37750-2483102.html",
       "published_at": "2026-12-16T21:20:09+00:00",
       "category": "International",
@@ -1735,7 +1909,7 @@
       "title": "Au Sénégal, des travailleurs des JOJ protestent pour dénoncer des salaires impayés",
       "summary": "Au Sénégal, des centaines de salariés des Jeux olympiques de la jeunesse organises il y a un peu plus d'un mois réclament leurs salaires. Ces employés du comité d'organisation de l'événement attendent toujours le paiement de leurs émoluments du mois de novembre, ainsi que le versement de leurs indemnités de fin de contrat et le paiement de leurs congés…",
       "source": "France 24",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s",
       "published_at": "2026-12-16T21:20:08+00:00",
       "category": "Économie",
@@ -1751,7 +1925,7 @@
       "title": "Procès de Vincent Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
       "summary": "Le parquet national financier a requis, mecredi, quatre ans de prison avec sursis contre Vincent Bolloré, l'accusant d'avoir pris en charge des frais de conseils en communication politique fournis au président togolais Faure Gnassingbé en 2010 en échange de concessions portuaires. Les procureurs ont également demandé cinq ans d'interdiction de gérer des…",
       "source": "France 24",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo",
       "published_at": "2026-12-16T21:19:45+00:00",
       "category": "Politique",
@@ -1762,13 +1936,14 @@
         "Le Monde",
         "France 24",
         "Le Figaro",
+        "RFI",
         "Sud Ouest",
         "L'Humanité",
         "La Croix",
         "Valeurs actuelles"
       ],
-      "coverage_count": 9,
-      "mention_count": 7
+      "coverage_count": 10,
+      "mention_count": 10
     },
     {
       "id": "817e81e97875",
@@ -1807,7 +1982,7 @@
       "title": "Tennis. Le père d’Alexandre Zverev désigné meilleur entraîneur de l’année 2026 aux ATP Awards",
       "summary": "Alexandre Zverev Sr. a été élu meilleur coach de l’année 2026 aux ATP Awards ce mercredi 16 décembre. Un résultat logique au vu des performances de son poulain, qui termine l’année numéro 1 mondial.",
       "source": "Ouest-France",
-      "feed_rank": 6,
+      "feed_rank": 9,
       "url": "https://www.ouest-france.fr/sport/tennis/alexander-zverev/tennis-le-pere-dalexandre-zverev-designe-meilleur-entraineur-de-lannee-2026-aux-atp-awards-04534658-f990-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "published_at": "2026-12-16T21:05:18+00:00",
       "category": "Sport",
@@ -1823,7 +1998,7 @@
       "title": "Secret Santa : ces petits cadeaux qui font plaisir",
       "summary": "Tirer un nom au sort, garder le secret, respecter le budget : ce sont les trois principes simplissimes du Secret Santa. En famille, entre amis ou entre collègues, ce rendez-vous est presque devenu une tradition. Et les commerçants en tirent aussi profit. Un succès sur lequel surfent de plus en plus d'enseignes. C'est également une manière ludique et très…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.tf1info.fr/societe/videos/video-secret-santa-ces-petits-cadeaux-qui-font-plaisir-97039-2483095.html",
       "published_at": "2026-12-16T21:05:11+00:00",
       "category": "Économie",
@@ -1855,7 +2030,7 @@
       "title": "Deux octogénaires séquestrés et dépouillés : 20 et 27 ans de prison pour leurs bourreaux",
       "summary": "Une femme et un homme ont été condamnés à 27 et 20 ans de réclusion, mercredi 16 décembre, pour la mort du père de l’accusé et de sa compagne. Les deux victimes, âgées de 84 ans, avaient été enfermées et violentées pendant plusieurs mois à Chahaignes, dans la Sarthe.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.tf1info.fr/justice-faits-divers/sarthe-deux-octogenaires-sequestres-et-depouilles-20-et-27-ans-de-prison-pour-leurs-bourreaux-2483081.html",
       "published_at": "2026-12-16T21:00:42+00:00",
       "category": "Société",
@@ -1871,7 +2046,7 @@
       "title": "Avec l'eau, la salive et les traces de nourriture, les microbes trouvent de quoi se développer : comment bien nettoyer votre brosse à dents",
       "summary": "L'environnement de la salle de bain est propice au développement de bactéries. Nombreuses se retrouvent sur nos brosses à dents. Voici des techniques pour les désinfecter.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 12,
+      "feed_rank": 13,
       "url": "https://www.tf1info.fr/sante/avec-l-eau-la-salive-et-les-traces-de-nourriture-les-microbes-trouvent-de-quoi-se-developper-comment-bien-nettoyer-votre-brosse-a-dents-2403257.html",
       "published_at": "2026-12-16T21:00:10+00:00",
       "category": "Environnement",
@@ -1913,7 +2088,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "368f73a5dcf9",
@@ -1936,7 +2111,7 @@
       "title": "Ukraine / Russie : des centaines de prisonniers échangés",
       "summary": "Les mardi 15 et mercredi 16 décembre, Kiev et Moscou ont procédé à un nouvel échange de prisonniers de guerre. Un peu plus d'un millier de prisonniers ukrainiens ont ainsi été échangés contre des soldats russes détenus par l'Ukraine. Certains ont passé plusieurs années dans les geôles russes avant de retrouver enfin leur famille. À chaque échange, des…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 13,
+      "feed_rank": 14,
       "url": "https://www.tf1info.fr/international/videos/video-ukraine-russie-des-centaines-de-prisonniers-echanges-78934-2483092.html",
       "published_at": "2026-12-16T20:55:11+00:00",
       "category": "International",
@@ -1968,7 +2143,7 @@
       "title": "Toulouse : un directeur de colonie de vacances condamné pour agression sexuelle sur un enfant de 5 ans",
       "summary": "Un directeur de colonie de vacances a été condamné, mercredi 16 décembre, à 18 mois de prison avec sursis. Les faits se sont déroulés lors d'un séjour en Auvergne en 2024. Le directeur adjoint de ce même camp est mis en cause dans une autre affaire pour détention d'images pédopornographiques.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.tf1info.fr/justice-faits-divers/toulouse-un-directeur-de-colonie-de-vacances-condamne-pour-agression-sexuelle-sur-un-enfant-de-5-ans-2483084.html",
       "published_at": "2026-12-16T20:50:24+00:00",
       "category": "Société",
@@ -1984,7 +2159,7 @@
       "title": "Y a-t-il trop de sous-préfectures en France ?",
       "summary": "La Cour des comptes vient de publier un rapport préconisant la fermeture d'une partie des 232 sous-préfectures dont l'implantation n'a pas changé depuis 1926. L’organisme pointe aussi des dépenses trop importantes. Les sous-préfectures coûteraient 275 millions d'euros à l'État, alors que certaines ne disposent que de quelques salariés. Le ministère de…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.tf1info.fr/societe/videos/video-y-a-t-il-trop-de-sous-prefectures-en-france-97029-2483090.html",
       "published_at": "2026-12-16T20:50:15+00:00",
       "category": "Économie",
@@ -2000,7 +2175,7 @@
       "title": "Ce qui attend Marine Le Pen après le rejet des QPC par la Cour de cassation",
       "summary": "DÉCRYPTAGE - La Cour devrait tenir l’audience de la recevabilité des pourvois le 4 mars pour une décision le 1er avril, à 17 jours du premier tour de la présidentielle.",
       "source": "Le Figaro",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215",
       "published_at": "2026-12-16T20:44:42+00:00",
       "category": "Politique",
@@ -2016,13 +2191,16 @@
       "title": "Procès RN : la Cour de cassation rejette la QPC soulevée par Marine Le Pen, son pourvoi examiné le 4 mars 2027",
       "summary": "La Cour de cassation a refusé, mercredi 16 décembre, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. Le pourvoi de la candidate du RN sera examiné le 4 mars prochain avec une décision rendue environ \"quatre semaines plus tard\", avant la tenue du premier tour de l'élection…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.tf1info.fr/justice-faits-divers/proces-rn-la-cour-de-cassation-rejette-la-qpc-deposee-par-marine-le-pen-son-pourvoi-examine-le-4-mars-2027-2483085.html",
       "published_at": "2026-12-16T20:44:01+00:00",
       "category": "Politique",
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Procès RN : la Cour de cassation rejette la QPC soulevée par Marine Le Pen, son pourvoi examiné le 4 mars 2027 ».",
       "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
         "Le Figaro",
+        "RFI",
         "TF1 Info (TF1 / LCI)",
         "BFMTV",
         "CNews",
@@ -2037,8 +2215,8 @@
         "Midi Libre",
         "Public Sénat"
       ],
-      "coverage_count": 14,
-      "mention_count": 18
+      "coverage_count": 17,
+      "mention_count": 22
     },
     {
       "id": "25102faa04bd",
@@ -2061,7 +2239,7 @@
       "title": "Présidentielle 2027. Marine Le Pen sera fixée sur son pourvoi en cassation avant le premier tour du scrutin",
       "summary": "La chambre criminelle de la haute juridiction a refusé ce mercredi 16 décembre de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité posées, entre autres, par la défense de la candidate. Ouvrant la voie à l’examen, lors d’une audience qui devrait se tenir le 4 mars 2027, des pourvois formés par tous condamnés en appel…",
       "source": "Ouest-France",
-      "feed_rank": 7,
+      "feed_rank": 10,
       "url": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-sera-fixee-sur-son-pourvoi-en-cassation-avant-le-premier-tour-du-scrutin-22b39172-f943-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "published_at": "2026-12-16T20:38:22+00:00",
       "category": "Politique",
@@ -2071,7 +2249,7 @@
         "Ouest-France"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "1a0aab1047ca",
@@ -2088,7 +2266,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "b3f42e14141f",
@@ -2111,7 +2289,7 @@
       "title": "Des peines plus lourdes pour les mineurs ultra violents ?",
       "summary": "Six mineurs de 14 à 17 ans ont été reconnus coupables de l'agression sauvage de Théo, en janvier dernier, à Lyon. Le jeune homme de 19 ans vit aujourd'hui avec de graves séquelles. Les peines qui seront infligées à ses agresseurs ne seront connues que dans quelques semaines. Mais la mère de la victime conteste le principe de l'excuse de minorité qui…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 17,
+      "feed_rank": 18,
       "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-des-peines-plus-lourdes-pour-les-mineurs-ultra-violents-1574-2483087.html",
       "published_at": "2026-12-16T20:35:11+00:00",
       "category": "Société",
@@ -2188,65 +2366,17 @@
       "mention_count": 1
     },
     {
-      "id": "979b1de0c36b",
-      "title": "Cristiano Ronaldo se rapproche des 1 000 buts marqués en carrière après un nouveau doublé",
-      "summary": "Al-Nassr s’est imposé 4-2 face à Al-Fayha ce mercredi 16 décembre avec notamment deux buts inscrits par Cristiano Ronaldo. Une performance de l’attaquant portugais de 41 ans qui lui permet de se rapprocher encore plus de la barre des 1 000 buts marqués en carrière.",
-      "source": "Ouest-France",
-      "feed_rank": 8,
-      "url": "https://www.ouest-france.fr/sport/football/cristiano-ronaldo/cristiano-ronaldo-se-rapproche-encore-des-1-000-buts-marques-en-carriere-apres-un-nouveau-double-avec-al-nassr-ef1431f8-f98a-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-      "published_at": "2026-12-16T20:32:30+00:00",
-      "category": "Médias & communication",
-      "communication_angle": "Cette actualité touche à la diffusion des messages et à la confiance dans les canaux. Elle invite à penser transparence, responsabilité éditoriale et adéquation entre canal, message et public. Pour travailler ce cas, partez du sujet précis — « Cristiano Ronaldo se rapproche des 1 000 buts marqués en carrière après un nouveau doublé » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Ouest-France"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "63219fcb54e8",
-      "title": "Marine Le Pen : Encore un revers judiciaire pour la candidate RN après la décision de la Cour de cassation",
-      "summary": "<p>C’est désormais une certitude : Marine Le Pen sera fixée sur son sort judiciaire pendant la campagne présidentielle et donc avant le premier tour de l&#x27;élection. Ce mercredi soir, la Cour de cassation a jugé que les questions prioritaires de constitutionnalité (QPC) formulées par la cheffe de file du RN et les autres personnalités politiques…",
-      "source": "20 Minutes",
-      "feed_rank": 4,
-      "url": "https://www.20minutes.fr/justice/4270472-20261216-marine-pen-encore-revers-judiciaire-candidate-rn-apres-decision-cour-cassation?at_medium=display&at_campaign=149",
-      "published_at": "2026-12-16T20:31:10+00:00",
-      "category": "Politique",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Marine Le Pen : Encore un revers judiciaire pour la candidate RN après la décision de la Cour de cassation ».",
-      "coverage_sources": [
-        "20 Minutes"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "eacb953eb882",
       "title": "Belgique : même les automobilistes français devront avoir une vignette",
       "summary": "Si vous prévoyez de vous rendre en Belgique prochainement avec votre voiture, vous allez devoir payer. A partir du 1er mai, une vignette automobile sera obligatoire pour tous ceux qui empruntent les routes nationales ou les autoroutes. Elle coûtera jusqu'à 125 euros par an. Et les Français, qui vont régulièrement faire leur course de l'autre côté de la…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 18,
+      "feed_rank": 19,
       "url": "https://www.tf1info.fr/international/videos/video-belgique-meme-les-automobilistes-francais-devront-avoir-une-vignette-34408-2483083.html",
       "published_at": "2026-12-16T20:30:15+00:00",
       "category": "Économie",
       "communication_angle": "Cette évolution peut modifier les comportements d'achat ou les décisions des organisations. Elle invite à réévaluer les messages sur le prix, la valeur et les conséquences concrètes pour les publics concernés. Pour travailler ce cas, partez du sujet précis — « Belgique : même les automobilistes français devront avoir une vignette » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "TF1 Info (TF1 / LCI)"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "bf5434ecceb2",
-      "title": "Dangereux, toxiques ou effrayants… Ces jouets des années 1980 et 1990 ne pourraient plus être vendus aujourd’hui",
-      "summary": "Noël approche à grands pas ! Les jouets qui ont passé tous les tests de sécurité se trouvent depuis des mois dans les rayons des grandes surfaces et des magasins. Mais ça n’a pas toujours été le cas. Dans les années 1980 et 1990, d’étonnants jouets étaient vendus. Aujourd’hui, ils ne pourraient plus l’être et c’est tant mieux. En voici quatre.",
-      "source": "Ouest-France",
-      "feed_rank": 9,
-      "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-16/dangereux-toxiques-ou-effrayants-ces-jouets-des-annees-1980-et-1990-ne-pourraient-plus-etre-vendus-aujourd-hui-2f3167e1-1122-48e4-bb8a-3cf3c3b5aff3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-      "published_at": "2026-12-16T20:30:03+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Dangereux, toxiques ou effrayants… Ces jouets des années 1980 et 1990 ne pourraient plus être vendus aujourd’hui » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Ouest-France"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -2278,11 +2408,14 @@
       "category": "Politique",
       "communication_angle": "Un arbitrage budgétaire transforme des chiffres abstraits en choix qui touchent des publics précis. Les communicants institutionnels doivent rendre les conséquences compréhensibles, expliciter les compromis et anticiper les questions des bénéficiaires, contribuables ou partenaires. Sujet suivi : « Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3 ».",
       "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
+        "France 24",
         "Le Figaro",
         "Le Dauphiné Libéré"
       ],
-      "coverage_count": 2,
-      "mention_count": 2
+      "coverage_count": 5,
+      "mention_count": 5
     },
     {
       "id": "67f554eaa6c2",
@@ -2305,7 +2438,7 @@
       "title": "Un bébé naît dans l’avion entre Paris et la Guadeloupe, un énorme cadeau lui est promis",
       "summary": "<p>Un petit garçon a vu le jour au-dessus de l’Atlantique ce mercredi matin. Sa mère a accouché à bord d’un avion de la compagnie Air Caraïbes reliant Pointe-à-Pitre à Paris-Orly, révèle <em><a…",
       "source": "20 Minutes",
-      "feed_rank": 22,
+      "feed_rank": 23,
       "url": "https://www.20minutes.fr/societe/4270560-20261216-bebe-nait-avion-entre-paris-guadeloupe-enorme-cadeau-promis?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T20:25:47+00:00",
       "category": "Société",
@@ -2337,7 +2470,7 @@
       "title": "\"Faire sauter le verrou politique de l'antisémitisme\" : pourquoi le RN tient-il tant à assister à l'hommage national à Ginette Kolinka ?",
       "summary": "Un hommage national est rendu à Ginette Kolinka ce jeudi aux Invalides. Contre le souhait de la famille, le Rassemblement national a décidé d'honorer son invitation et d'assister à la cérémonie. Pourquoi le parti de Marine Le Pen tient-il tant à être présent, malgré la polémique ?",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 19,
+      "feed_rank": 20,
       "url": "https://www.tf1info.fr/politique/marine-le-pen-doit-montrer-patte-blanche-sur-l-antisemitisme-pourquoi-le-rn-tient-il-tant-a-assister-a-l-hommage-national-a-ginette-kolinka-2483054.html",
       "published_at": "2026-12-16T20:24:04+00:00",
       "category": "Politique",
@@ -2363,7 +2496,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "3cc4e9031f65",
@@ -2408,10 +2541,12 @@
       "category": "Politique",
       "communication_angle": "Cette mobilisation révèle un écart possible entre le discours des organisations et l'expérience vécue par leurs publics. Elle demande d'écouter les revendications, de reconnaître les impacts concrets et d'éviter les formules toutes faites qui risquent d'envenimer le dialogue. Sujet suivi : « Mobilisation lycéenne : la région Ile-de-France suspend une aide à la ville de Saint-Denis ».",
       "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
         "Le Monde"
       ],
-      "coverage_count": 1,
-      "mention_count": 1
+      "coverage_count": 3,
+      "mention_count": 3
     },
     {
       "id": "e4fc5912fdab",
@@ -2460,7 +2595,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "7bdd7040cf34",
@@ -2474,22 +2609,6 @@
       "communication_angle": "Le sport associe performance, émotion collective et exposition médiatique. Cette actualité permet d'analyser la réputation d'un athlète ou d'un club, la communication des sponsors et la nécessité de réagir vite sans commenter à chaud des informations non vérifiées. Sujet suivi : « Coupe du monde 2030 : voici les six équipes qualifiées d’office pour la compétition ».",
       "coverage_sources": [
         "CNews"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "a462a7174039",
-      "title": "Une heure pour courir 8 km et engloutir douze donuts : voici le défi fou de cette course qui existe depuis plus de vingt ans",
-      "summary": "Le Krispy Kreme Challenge a été créé en 2004. Ce qui n’était au départ qu’un défi entre amis s’est transformé en un véritable événement à Raleigh, en Caroline du Nord (États-Unis). Courir 8 km et manger douze donuts : voilà ce qui attend les participants de cette course pas comme les autres. Tout ça pour une noble cause.",
-      "source": "Ouest-France",
-      "feed_rank": 10,
-      "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-16/une-heure-pour-courir-8-km-et-engloutir-douze-donuts-voici-le-defi-fou-de-cette-course-qui-existe-depuis-plus-de-vingt-ans-f4cc3375-da7f-4a8c-b8d4-ae2934964096?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-      "published_at": "2026-12-16T20:10:06+00:00",
-      "category": "International",
-      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Une heure pour courir 8 km et engloutir douze donuts : voici le défi fou de cette course qui existe depuis plus de vingt ans ».",
-      "coverage_sources": [
-        "Ouest-France"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -2531,7 +2650,7 @@
       "title": "La loi sur le logement est adoptée en nouvelle lecture à l’Assemblée nationale",
       "summary": "Ce projet de loi, dont une première version avait achoppé en commission paritaire mixte au début de décembre, vise à accélérer la construction, à remettre des biens immobiliers sur le marché et à élargir les avantages fiscaux pour les particuliers qui louent.",
       "source": "Le Monde",
-      "feed_rank": 10,
+      "feed_rank": 8,
       "url": "https://www.lemonde.fr/politique/article/2026/12/16/la-loi-sur-le-logement-est-adoptee-en-nouvelle-lecture-a-l-assemblee-nationale_6822275_823448.html",
       "published_at": "2026-12-16T20:04:53+00:00",
       "category": "Politique",
@@ -2547,7 +2666,7 @@
       "title": "Soirée spéciale Harry Potter : plongée au cœur de la bande originale",
       "summary": "Tout au long de la saga, Harry et ses amis sont escortés par des thèmes musicaux devenus cultes. Nous accueillons Stéphane Lerouge qui connaît bien John Williams, grand compositeur à la manœuvre pour les deux premiers films, et Alexandre Desplat, qui a lui-même composé la musique des deux derniers.",
       "source": "France Inter",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.radiofrance.fr/franceinter/podcasts/soiree-speciale-culture/soiree-speciale-harry-potter-plongee-au-coeur-de-la-bande-originale-5492307",
       "published_at": "2026-12-16T20:04:50+00:00",
       "category": "Culture",
@@ -2575,11 +2694,27 @@
       "mention_count": 1
     },
     {
+      "id": "7f01dfffda6d",
+      "title": "Royaume-Uni: le gouvernement veut imposer une redevance universelle pour financer la BBC",
+      "summary": "Le gouvernement britannique a dévoilé, mercredi 16 décembre, son plan pour pérenniser le financement de la BBC, le service public audiovisuel. Il envisage d'étendre le paiement de la redevance à l'ensemble des foyers, alors que les Britanniques sont de moins en moins nombreux à s'en acquitter.",
+      "source": "RFI",
+      "feed_rank": 6,
+      "url": "https://www.rfi.fr/fr/europe/20261216-royaume-uni-le-gouvernement-veut-faire-payer-la-redevance-audiovisuelle-%C3%A0-tous-les-contribuables",
+      "published_at": "2026-12-16T20:00:56+00:00",
+      "category": "Politique",
+      "communication_angle": "Cette décision ou prise de position influe sur le débat public. Le communicant doit identifier les publics touchés, séparer annonce et mesure effective et anticiper les questions qui pourraient émerger. Pour travailler ce cas, partez du sujet précis — « Royaume-Uni: le gouvernement veut imposer une redevance universelle pour financer la BBC » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "RFI"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "e8244e6cfdd0",
       "title": "Un écureuil qui effraie un hibou, un caïman coiffé… Voici les photos animalières les plus drôles de l’année",
       "summary": "Mardi 8 décembre, les Nikon Comedy Wildlife Awards ont dévoilé leur palmarès de l’année 2026. Le grand gagnant est une photo insolite d’un écureuil sautant par-dessus un hibou qui a l’air surpris. Ce concours de photos animalières a pour but de sensibiliser le grand public à la préservation de la faune sauvage.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 20,
+      "feed_rank": 21,
       "url": "https://www.tf1info.fr/societe/un-ecureuil-qui-effraie-un-hibou-un-caiman-coiffe-voici-les-photos-animalieres-les-plus-droles-de-l-annee-2482064.html",
       "published_at": "2026-12-16T20:00:39+00:00",
       "category": "Société",
@@ -2595,7 +2730,7 @@
       "title": "Universités : trois mois de blocages et de dégradations",
       "summary": "Des étudiants empêchent la tenue des cours et des examens dans une douzaine de nos universités. Ils sont très minoritaires mais occupent illégalement les locaux jour et nuit. Après deux mois et demi ponctués de blocages et de fermetures administratives, les cours ont repris dans de nombreuses facultés. Pour compenser les perturbations liées à la…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 21,
+      "feed_rank": 22,
       "url": "https://www.tf1info.fr/societe/videos/video-universites-trois-mois-de-blocages-et-de-degradations-42576-2483076.html",
       "published_at": "2026-12-16T20:00:18+00:00",
       "category": "Société",
@@ -2611,7 +2746,7 @@
       "title": "Champagne : comment les producteurs se protègent des vols",
       "summary": "Huit cents bouteilles de champagne volées en une nuit, cela s'est passé il y a quelques semaines dans l'entrepôt d'un producteur dans la Marne. Et ce n'est pas un cas isolé. À l'approche des fêtes de fin d'année, les gendarmes multiplient les contrôles pour repérer les véhicules suspects. Les forces de l'ordre recommandent aussi à tous les viticulteurs…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 22,
+      "feed_rank": 23,
       "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-champagne-comment-les-producteurs-se-protegent-des-vols-92943-2483078.html",
       "published_at": "2026-12-16T20:00:17+00:00",
       "category": "Société",
@@ -2625,7 +2760,7 @@
     {
       "id": "de624722608d",
       "title": "France Télévisions : malgré un budget bouclé in extremis, les personnels sont appelés à se mettre en grève jeudi 17 décembre",
-      "summary": "Le conseil d’administration de l’entreprise dirigée par Delphine Ernotte devrait approuver le budget pour 2027, qui acte la baisse de 47 millions d’euros des concours publics. Le groupe table sur 170 millions d’euros d’économies.",
+      "summary": "Le conseil d’administration de l’entreprise dirigée par Delphine Ernotte devrait approuver le budget pour 2027, qui acte la baisse de 47 millions d’euros de la dotation de l’Etat. Le groupe table sur 170 millions d’euros d’économies.",
       "source": "Le Monde",
       "feed_rank": 2,
       "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
@@ -2643,7 +2778,7 @@
       "title": "Météo du 16 décembre 2026 : Prévisions météo à 20h57",
       "summary": "Météo du mercredi 16 décembre 2026 à 20h57 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du mercredi 16 décembre 2026 à 20h57 et découvrez les températures du jour, du lendemain et des prochains jours en France métropolitaine et en Corse.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 23,
+      "feed_rank": 24,
       "url": "https://www.tf1info.fr/replay-tf1/videos/video-meteo-du-16-decembre-2026-previsions-meteo-a-20h57-2483080.html",
       "published_at": "2026-12-16T19:58:45+00:00",
       "category": "Société",
@@ -2707,7 +2842,7 @@
       "title": "Restaurants, boulangeries, supermarchés : la bataille du déjeuner",
       "summary": "L'an dernier, les Français ont dépensé 30 milliards d'euros pour leur pause déjeuner. À midi, les restaurants doivent faire face à la concurrence des supermarchés, des snacks et surtout des boulangeries. Ces dernières attirent désormais de plus en plus de clients à l'heure du déjeuner. Pour se démarquer, les restaurateurs misent sur le fait maison et des…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 24,
+      "feed_rank": 25,
       "url": "https://www.tf1info.fr/conso/videos/video-restaurants-boulangeries-supermarches-la-bataille-du-dejeuner-56172-2483074.html",
       "published_at": "2026-12-16T19:55:11+00:00",
       "category": "Économie",
@@ -2745,14 +2880,19 @@
       "category": "Sport",
       "communication_angle": "Cette actualité génère des émotions et rassemble des communautés engagées. Elle invite à observer le récit médiatique, les partenaires associés et les effets possibles sur l'image des personnes ou organisations concernées. Pour travailler ce cas, partez du sujet précis — « Coupe intercontinentale 2026 : combien le PSG va-t-il toucher après sa victoire contre le Mamelodi Sundowns ? » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
         "Le Monde",
+        "France 24",
+        "RFI",
         "CNews",
         "Euronews",
         "Libération",
+        "Ouest-France",
         "Midi Libre"
       ],
-      "coverage_count": 5,
-      "mention_count": 6
+      "coverage_count": 10,
+      "mention_count": 12
     },
     {
       "id": "277c427db121",
@@ -2770,7 +2910,7 @@
         "Midi Libre"
       ],
       "coverage_count": 3,
-      "mention_count": 2
+      "mention_count": 3
     },
     {
       "id": "ac220b90f60c",
@@ -2841,7 +2981,7 @@
       "title": "Guadeloupe : le président de région, Ary Chalus, rendu inéligible par la Cour de cassation",
       "summary": "Le président de la région Guadeloupe voit son pourvoi en cassation rejeté par la Cour : il est définitivement condamné pour le dépassement de ses fonds de campagne lors de l’élection régionale de 2015.",
       "source": "Le Monde",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.lemonde.fr/politique/article/2026/12/16/guadeloupe-le-president-de-region-ary-chalus-rendu-ineligible-par-la-cour-de-cassation_6822272_823448.html",
       "published_at": "2026-12-16T19:49:27+00:00",
       "category": "Politique",
@@ -2901,22 +3041,6 @@
       "mention_count": 1
     },
     {
-      "id": "d714d3709cdf",
-      "title": "Le JT de 20 heures de TF1 du mercredi 16 décembre 2026",
-      "summary": "« JT 20h Semaine » du mercredi 16 décembre 2026 à 19h57. Grand rendez-vous de l'actualité, le « LE 20H » est le journal diffusé chaque jour en direct à 19h58 sur TF1. Présenté par Gilles Bouleau, Jean-Baptiste Boursier, Anne-Claire Coudray ou encore Audrey Crespo-Mara, le JT de 20h met en lumière de nombreux reportages, documentaires et duplex informant…",
-      "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 25,
-      "url": "https://www.tf1info.fr/replay-tf1/videos/video-le-jt-de-20-heures-de-tf1-du-mercredi-16-decembre-2026-2483079.html",
-      "published_at": "2026-12-16T19:39:30+00:00",
-      "category": "Économie",
-      "communication_angle": "Cette évolution peut modifier les comportements d'achat ou les décisions des organisations. Elle invite à réévaluer les messages sur le prix, la valeur et les conséquences concrètes pour les publics concernés. Pour travailler ce cas, partez du sujet précis — « Le JT de 20 heures de TF1 du mercredi 16 décembre 2026 » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "TF1 Info (TF1 / LCI)"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "0543ba6929f9",
       "title": "Ski-alpinisme. Un parcours nerveux, des talents à observer... ce qu'il faut savoir sur les championnats de France jeunes à Chamrousse",
       "summary": "Chamrousse accueille ce samedi le championnat de France individuel jeunes de ski-alpinisme (catégories U16, U18, U20, hommes et femmes), au départ de Recoin. Une Coupe de France Open (ouverte à tous) sera aussi organisée sur les mêmes parcours.",
@@ -2953,7 +3077,7 @@
       "title": "Guerre hybride : l'arme de Moscou ?",
       "summary": "Les opérations attribuées à la Russie se multiplient en Europe : cyberattaques, sabotages et désinformation. Le Royaume-Uni et la Pologne accusent le Centre 16 du FSB de cibler leurs infrastructures énergétiques. En Estonie, une opération contre une entreprise de défense a également été déjouée. Ces événements renforcent les inquiétudes face aux menaces…",
       "source": "France 24",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou",
       "published_at": "2026-12-16T19:34:50+00:00",
       "category": "International",
@@ -3161,29 +3285,13 @@
       "title": "Malgré les polémiques et la poussée de David Lisnard, Jean-Luc Mélenchon poursuit sa campagne « pieds sous la table »",
       "summary": "DÉCRYPTAGE - En tournée aux Antilles depuis vendredi, l’Insoumis en chef se tient loin des controverses qui le rattrapent dans l’Hexagone et assure qu’il ne déviera pas de sa « trajectoire » présidentielle.",
       "source": "Le Figaro",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.lefigaro.fr/elections/presidentielles/malgre-les-polemiques-et-la-poussee-de-david-lisnard-jean-luc-melenchon-poursuit-sa-campagne-pieds-sous-la-table-20261216",
       "published_at": "2026-12-16T19:21:56+00:00",
       "category": "Politique",
       "communication_angle": "Cette controverse ou mise en cause se joue aussi sur le terrain de la confiance. Pour les communicants, le travail consiste à distinguer les faits confirmés des réactions, préparer une réponse vérifiable et éviter une prise de parole défensive qui aggraverait la crise. Sujet suivi : « Malgré les polémiques et la poussée de David Lisnard, Jean-Luc Mélenchon poursuit sa campagne « pieds sous la table » ».",
       "coverage_sources": [
         "Le Figaro"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "353fd348f76e",
-      "title": "Sole en baisse, maquereau en hausse… Que comprend l’accord sur les quotas de pêche trouvé par les pays de l’UE pour la saison 2027 ?",
-      "summary": "Après d’âpres négociations, les Vingt-Sept ont fini par s’entendre sur les stocks de poisson pêchables par pays et par région pour l’année à venir.",
-      "source": "Libération",
-      "feed_rank": 11,
-      "url": "https://www.liberation.fr/environnement/biodiversite/sole-en-baisse-maquereau-en-hausse-que-comprend-laccord-sur-les-quotas-de-peche-trouve-par-les-pays-de-lue-pour-la-saison-2027-20261216_AH7YLFEYRRERNASVGQIAOUNFFQ/",
-      "published_at": "2026-12-16T19:17:23+00:00",
-      "category": "Société",
-      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Sole en baisse, maquereau en hausse… Que comprend l’accord sur les quotas de pêche trouvé par les pays de l’UE pour la saison 2027 ? ».",
-      "coverage_sources": [
-        "Libération"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -3249,22 +3357,6 @@
       "communication_angle": "Cette évolution peut modifier les comportements d'achat ou les décisions des organisations. Elle invite à réévaluer les messages sur le prix, la valeur et les conséquences concrètes pour les publics concernés. Pour travailler ce cas, partez du sujet précis — « Serbie : les secours fouillent les maisons dévastées quatre jours après la catastrophe industrielle » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "Euronews"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "fa4961e89e39",
-      "title": "Soupçons de fuites vers le RN : après son éviction, le haut fonctionnaire Hugues Moutouh rebondit dans le secteur privé",
-      "summary": "Démis de ses fonctions de préfet du Loiret et de la région Centre-Val de Loire, le 25 novembre, Hugues Moutouh annonce rejoindre une société de conseil qu’il a lui-même créée et où il a exercé avant d’occuper plusieurs postes dans la préfectorale.",
-      "source": "Le Monde",
-      "feed_rank": 16,
-      "url": "https://www.lemonde.fr/politique/article/2026/12/16/soupcons-de-fuites-vers-le-rn-apres-son-eviction-le-haut-fonctionnaire-hugues-moutouh-rebondit-dans-le-secteur-prive_6822269_823448.html",
-      "published_at": "2026-12-16T19:10:11+00:00",
-      "category": "Politique",
-      "communication_angle": "Cette décision ou prise de position influe sur le débat public. Le communicant doit identifier les publics touchés, séparer annonce et mesure effective et anticiper les questions qui pourraient émerger. Pour travailler ce cas, partez du sujet précis — « Soupçons de fuites vers le RN : après son éviction, le haut fonctionnaire Hugues Moutouh rebondit dans le secteur privé » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Le Monde"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -3386,7 +3478,7 @@
       "title": "Budget 2027 : ce que vous pourriez payer en plus sur les indemnités de licenciement et de rupture conventionnelle perçues en 2026",
       "summary": "DÉCRYPTAGE - Le gouvernement prévoit de plafonner drastiquement l’exonération fiscale des indemnités de rupture du contrat de travail, y compris pour celles perçues en 2026. Une mesure rétroactive qui pourrait coûter cher à certains salariés.",
       "source": "Le Figaro",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.lefigaro.fr/conjoncture/budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de-licenciement-et-de-rupture-conventionnelle-percues-en-2026-20261216",
       "published_at": "2026-12-16T19:05:24+00:00",
       "category": "Économie",
@@ -3434,7 +3526,7 @@
       "title": "«J’ai voté pour Emmanuel Grégoire mais là ce n’est pas possible» : les Parisiens outrés par la future hausse du stationnement à 100 euros les quatre heures",
       "summary": "Le maire PS de Paris Emmanuel Grégoire est à l’initiative d’un vaste projet de révision du prix du stationnement dans la capitale. Il devrait permettre 100 millions de recettes supplémentaires pour 2027.",
       "source": "Le Figaro",
-      "feed_rank": 13,
+      "feed_rank": 14,
       "url": "https://www.lefigaro.fr/actualite-france/j-ai-vote-pour-emmanuel-gregoire-mais-la-ce-n-est-pas-possible-les-parisiens-outres-par-la-future-hausse-du-stationnement-a-100-euros-les-quatre-heures-20261216",
       "published_at": "2026-12-16T19:03:38+00:00",
       "category": "Politique",
@@ -3562,7 +3654,7 @@
       "title": "« Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches",
       "summary": "Alors que la guerre dure depuis près de cinq ans et que le nombre de décès augmente fatalement, les Ukrainiens prennent l’habitude de rédiger des mots, destinés à leur famille et à leurs amis, au cas où ils ne reviendraient pas du front. Des missives, souvent cachées, pour exprimer leurs sentiments, mais aussi organiser leurs obsèques selon leurs souhaits.",
       "source": "Le Monde",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.lemonde.fr/international/article/2026/12/16/salut-si-vous-lisez-ces-lignes-je-ne-suis-plus-en-ukraine-des-militaires-redigent-des-lettres-posthumes-pour-dire-adieu-a-leurs-proches_6822267_3210.html",
       "published_at": "2026-12-16T19:00:05+00:00",
       "category": "International",
@@ -3642,7 +3734,7 @@
       "title": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
       "summary": "🇸🇴 En Somalie, une banque lance un dispositif permettant aux femmes d'obtenir un prêt en mettant leurs bijoux en or en garantie. Une initiative face aux difficultés d'accès au crédit, malgré leur poids dans l'économie du pays.",
       "source": "France 24",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire",
       "published_at": "2026-12-16T18:55:38+00:00",
       "category": "Économie",
@@ -3681,22 +3773,6 @@
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « « La baisse de la fécondité n’est pas inéluctable » : peut-on s’attendre à un rebond de la natalité ? » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "La Croix"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "54e08b08db92",
-      "title": "C’est quoi cet accord de libre-échange conclu entre l’UE et l’Inde ?",
-      "summary": "<p>Face à la concurrence chinoise et aux droits de douane imposés par Donald Trump, l’Union européenne et l’Inde misent sur le développement de leurs échanges commerciaux. Après vingt ans de négociations, Bruxelles et New Delhi ont signé mercredi un accord qui prévoit la création d’une zone de libre-échange regroupant deux milliards de…",
-      "source": "20 Minutes",
-      "feed_rank": 25,
-      "url": "https://www.20minutes.fr/monde/4270555-20261216-quoi-accord-libre-echange-conclu-entre-ue-inde?at_medium=display&at_campaign=149",
-      "published_at": "2026-12-16T18:48:10+00:00",
-      "category": "International",
-      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « C’est quoi cet accord de libre-échange conclu entre l’UE et l’Inde ? ».",
-      "coverage_sources": [
-        "20 Minutes"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -3962,7 +4038,7 @@
       "title": "Toulouse : Quatre collégiens mis en examen pour l’intrusion dans un lycée et un début d’incendie",
       "summary": "<p>L’établissement avait pris feu mais l’incendie avait été limité au local de la vie scolaire. Le 5 novembre, tôt, une trentaine de personnes masquées et vêtues de noir, armées pour certaines de mortiers d’artifice <a…",
       "source": "20 Minutes",
-      "feed_rank": 23,
+      "feed_rank": 24,
       "url": "https://www.20minutes.fr/justice/4270554-20261216-toulouse-quatre-collegiens-mis-examen-intrusion-lycee-debut-incendie?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T18:42:10+00:00",
       "category": "Environnement",
@@ -4036,7 +4112,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "49f8783129d9",
@@ -4333,7 +4409,7 @@
       "title": "Solitude : vit-on plus heureux seuls ?",
       "summary": "Selon une étude de la Fondation Jean Jaurès, 46% des Français déclarent se sentir seuls. Quel solitaire êtes-vous ? Votre solitude est-elle subie ou choisie ?",
       "source": "France Inter",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.radiofrance.fr/franceinter/podcasts/le-telephone-sonne/le-18-20-le-telephone-sonne-du-mercredi-16-decembre-2026-2944406",
       "published_at": "2026-12-16T18:19:00+00:00",
       "category": "Société",
@@ -4520,7 +4596,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "28e7bc7d53a3",
@@ -4735,7 +4811,7 @@
       "title": "Ouganda: l'arrestation de Mugisha Muntu suscite une vague de condamnations",
       "summary": "Arrêté mardi 15 décembre par l'armée, l'opposant et ancien chef d'état-major Mugisha Muntu est accusé d'« activités subversives ». Alors que le chef de l'armée, Muhoozi Kainerugaba, a évoqué sa libération après l'avoir menacé de mort, son parti dénonce une persécution politique. Son arrestation intervient en pleine mobilisation de plusieurs formations…",
       "source": "RFI",
-      "feed_rank": 12,
+      "feed_rank": 17,
       "url": "https://www.rfi.fr/fr/afrique/20261216-ouganda-l-arrestation-de-mugisha-muntu-suscite-une-vague-de-condamnations",
       "published_at": "2026-12-16T17:59:38+00:00",
       "category": "Politique",
@@ -4751,7 +4827,7 @@
       "title": "«Il y a eu une baisse drastique du prix de la cocaïne en France pour toucher au maximum la population»",
       "summary": "Dans son rapport, rendu public le 15 décembre, le Centre d'analyse et d'opérations maritimes contre les stupéfiants affirme que l'Europe est confrontée à un « tsunami de cocaïne ». Entretien avec Fabrice Rizzoli, enseignant à Sciences Po et à École des hautes études internationales et politiques, spécialiste de la grande criminalité, auteur du livre…",
       "source": "RFI",
-      "feed_rank": 8,
+      "feed_rank": 12,
       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261216-il-y-a-eu-une-baisse-drastique-du-prix-de-la-coca%C3%AFne-en-france-pour-toucher-au-maximum-la-population",
       "published_at": "2026-12-16T17:59:12+00:00",
       "category": "Économie",
@@ -4825,7 +4901,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "8eb1a02bf60f",
@@ -4848,7 +4924,7 @@
       "title": "Qu’est-ce que le projet « Freyja » ?",
       "summary": "L’Ukraine et ses partenaires européens développent un nouveau système antibalistique baptisé « Freyja », destiné à intercepter les missiles russes. Présenté comme une alternative au Patriot américain, il doit faire l’objet d’un premier test début 2027. Comment fonctionnera ce bouclier et peut-il renforcer l’autonomie militaire européenne ? Le général…",
       "source": "France 24",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261216-qu-est-ce-que-le-projet-freyja",
       "published_at": "2026-12-16T17:54:41+00:00",
       "category": "International",
@@ -4896,7 +4972,7 @@
       "title": "Ce que les tops de fin d’année révèlent des pratiques d’écoute selon les pays",
       "summary": "Chaque fin d’année, grâce notamment au Wrapped de Spotify, chacun fait un point sur ses propres tendances d’écoute. C’est l’occasion de regarder en détail ce que chaque pays a écouté, ou comment ces listes un peu froides révèlent en fait des pratiques culturelles bien particulières",
       "source": "France Inter",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.radiofrance.fr/franceinter/podcasts/la-b-o-du-monde/la-bo-du-monde-du-mercredi-16-decembre-2026-7033547",
       "published_at": "2026-12-16T17:52:15+00:00",
       "category": "Société",
@@ -4912,7 +4988,7 @@
       "title": "Au Rwanda, la nomination d’une ministre des mines, pied de nez à l’Union européenne",
       "summary": "Quatre jours seulement après avoir été placée sous sanction par l’UE, Alice Uwase a été nommée ministre des ressources minérales du Rwanda par le président Paul Kagame. Les Européens lui reprochent son rôle dans l’accaparement des minerais par Kigali dans l’est de la RDC.",
       "source": "Le Monde",
-      "feed_rank": 13,
+      "feed_rank": 16,
       "url": "https://www.lemonde.fr/international/article/2026/12/16/au-rwanda-la-nomination-d-une-ministre-des-mines-pied-de-nez-a-l-union-europeenne_6822254_3210.html",
       "published_at": "2026-12-16T17:51:52+00:00",
       "category": "Politique",
@@ -5040,7 +5116,7 @@
       "title": "Malawi : la mine de Kangankunde débute sa production",
       "summary": "🇲🇼 Le Malawi inaugure sa mine de terres rares de Kangankunde, une étape majeure pour son secteur minier. Les autorités espèrent des retombées économiques qui profiteront davantage à la population.",
       "source": "France 24",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-malawi-la-mine-de-kangankunde-d%C3%A9bute-sa-production",
       "published_at": "2026-12-16T17:46:27+00:00",
       "category": "Économie",
@@ -5072,7 +5148,7 @@
       "title": "Sous les radars du mercredi 16 décembre 2026",
       "summary": "Consultez l’article original pour retrouver le contexte, les détails et les éventuelles mises à jour.",
       "source": "France Inter",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.radiofrance.fr/franceinter/podcasts/sous-les-radars/sous-les-radars-du-mercredi-16-decembre-2026-6101367",
       "published_at": "2026-12-16T17:44:56+00:00",
       "category": "Société",
@@ -5126,13 +5202,15 @@
       "category": "Médias & communication",
       "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « Vers une interdiction des réseaux sociaux aux moins de 15 ans dès le 1er avril ».",
       "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
         "L'Opinion",
         "Libération",
         "Sud Ouest",
         "20 Minutes"
       ],
-      "coverage_count": 4,
-      "mention_count": 4
+      "coverage_count": 6,
+      "mention_count": 6
     },
     {
       "id": "a515eddb7d7e",
@@ -5155,7 +5233,7 @@
       "title": "Au Yémen, les Houthis terrorisent la population : « les drones, c'est tous les jours »",
       "summary": "Les rebelles Houthis, maitres du détroit de Bab-el-Mandeb et du nord du Yemen, tentent désormais de s'emparer de Marib, région au centre du pays, riche en hydrocarbures. Dans le district de Raghwan, les combats se rapprochent des habitations.",
       "source": "France Inter",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.radiofrance.fr/franceinter/podcasts/le-reportage-d-un-jour-dans-le-monde/le-reportage-d-un-jour-dans-le-monde-du-mercredi-16-decembre-2026-2632511",
       "published_at": "2026-12-16T17:41:26+00:00",
       "category": "International",
@@ -5247,22 +5325,6 @@
       "mention_count": 1
     },
     {
-      "id": "0a9af0a4ada0",
-      "title": "Appels à manifester du 19 décembre : Laurent Nuñez met en garde contre un samedi «à haut risque»",
-      "summary": "Un appel à manifester des Gilets jaunes, accompagnés des lycéens et étudiants, est fortement redouté par les autorités pour des risques de violences similaires à ceux observés le 17 octobre dernier. Le ministre de l’Intérieur évoque une journée «à haut risque».",
-      "source": "Le Figaro",
-      "feed_rank": 20,
-      "url": "https://www.lefigaro.fr/politique/appels-a-manifester-du-19-decembre-laurent-nunez-pointe-un-samedi-a-haut-risque-20261216",
-      "published_at": "2026-12-16T17:35:24+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité met en jeu les attentes des jeunes, des familles et des équipes éducatives. Elle éclaire la communication des établissements : expliquer les décisions, s'adresser aux publics concernés avec le bon ton et ne pas réduire une expérience diverse à un seul récit. Sujet suivi : « Appels à manifester du 19 décembre : Laurent Nuñez met en garde contre un samedi «à haut risque» ».",
-      "coverage_sources": [
-        "Le Figaro"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "2f3a3f70c56e",
       "title": "Emploi, Céline Dion, paquebot… L’économie française en eaux troubles pour 2027",
       "summary": "Dans sa note de conjoncture publiée ce mercredi 16 décembre, l’Insee constate un petit rebond de la croissance en fin d’année. Mais alerte sur une «morosité tenace» dans les prochains mois.",
@@ -5293,7 +5355,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 1
+      "mention_count": 2
     },
     {
       "id": "3d5d027d9038",
@@ -5477,7 +5539,7 @@
       "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
       "summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position.",
       "source": "France 24",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
       "published_at": "2026-12-16T17:26:20+00:00",
       "category": "Culture",
@@ -5558,7 +5620,7 @@
       "title": "« Les codes sociaux ont changé »… Pourquoi les Français divorcent-ils de moins en moins ?",
       "summary": "<p>Les Français auraient-ils tous trouvé leur âme-sœur ? Dans son dernier rapport annuel sur la situation démographique de la France, l’institut national d’études démographiques (Ined) évoque une baisse de 9 % du nombre de divorces entre 2016 et 2024. En parallèle, le nombre de mariages a légèrement augmenté en 2023 et en 2024, mais reste bien inférieur…",
       "source": "20 Minutes",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.20minutes.fr/societe/4270451-20261216-codes-sociaux-change-pourquoi-francais-divorcent-moins-moins?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T17:24:43+00:00",
       "category": "Société",
@@ -5590,61 +5652,13 @@
       "title": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
       "summary": "🇷🇼 Kigali rejette la demande de Kinshasa d'un soutien officiel à une trêve dans l'est de la RDC. Le ministre rwandais des Affaires étrangères appelle les autorités congolaises à prendre leurs responsabilités, dénonçant leurs accusations répétées contre le Rwanda.",
       "source": "France 24",
-      "feed_rank": 17,
+      "feed_rank": 18,
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est",
       "published_at": "2026-12-16T17:23:35+00:00",
       "category": "Politique",
       "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est ».",
       "coverage_sources": [
         "France 24"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "45e2e47ff537",
-      "title": "Olivier Alexandre :\"Elizabeth Holmes est une professionnel de la conviction\"",
-      "summary": "Le documentaire, meilleur démarrage pour un documentaire depuis « Fahrenheit 9/11 » de Moore en 2004, sort en France le 30 décembre. Il suit Elizabeth Holmes, juste avant son emprisonnement pour fraude. Avec Olivier Alexandre, directeur adjoint du centre internet et société au CNRS.",
-      "source": "France Inter",
-      "feed_rank": 6,
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-d-un-jour-dans-le-monde/l-invite-d-un-jour-dans-le-monde-du-mercredi-16-decembre-2026-9650420",
-      "published_at": "2026-12-16T17:23:05+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Olivier Alexandre :\"Elizabeth Holmes est une professionnel de la conviction\" » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "France Inter"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "401709c26c79",
-      "title": "Israël : Casques bleus tués, frappe accidentelle, « regrets »… Que s’est-il passé dans le sud de la Syrie ?",
-      "summary": "<p>Une « erreur » qui a coûté la vie à quatre casques bleus, selon un nouveau bilan. L’armée israélienne a reconnu ce mercredi avoir touché une installation de l’ONU par un tir d’artillerie dans le <a href=\"https://www.20minutes.fr/monde/syrie/4163868-20250716-syrie-frappes-israeliennes-minorite-druze-pourquoi-enorme-regain-tensions\">sud de la Syrie</a>.…",
-      "source": "20 Minutes",
-      "feed_rank": 14,
-      "url": "https://www.20minutes.fr/monde/syrie/4270514-20261216-israel-casques-bleus-tues-frappe-accidentelle-regrets-passe-sud-syrie?at_medium=display&at_campaign=149",
-      "published_at": "2026-12-16T17:21:46+00:00",
-      "category": "International",
-      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Israël : Casques bleus tués, frappe accidentelle, « regrets »… Que s’est-il passé dans le sud de la Syrie ? ».",
-      "coverage_sources": [
-        "20 Minutes"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "5c631d2bc81b",
-      "title": "Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau",
-      "summary": "Le nucléaire devra davantage anticiper les tensions sur la ressource en eau. Dans un rapport publié le 16 décembre, le Haut-commissariat à la stratégie et au plan ( HCSP ) estime que le changement climatique ne rend pas impossible l'implantation de nouveaux réacteurs EPR2 en bord de rivière ; mais il appelle à une « exigence accrue d'anticipation,…",
-      "source": "Reporterre",
-      "feed_rank": 1,
-      "url": "https://reporterre.net/Les-futurs-reacteurs-nucleaires-EPR2-devront-mieux-anticiper-les-manques-d-eau",
-      "published_at": "2026-12-16T17:21:40+00:00",
-      "category": "Politique",
-      "communication_angle": "Cette évolution autour de l'énergie confronte innovation, coût, usages et impact écologique. Elle fournit un cas utile pour communiquer sur une transition sans simplifier les arbitrages, en présentant les bénéfices, les limites et les preuves disponibles. Sujet suivi : « Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau ».",
-      "coverage_sources": [
-        "Reporterre"
       ],
       "coverage_count": 1,
       "mention_count": 1
