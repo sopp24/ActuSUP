@@ -1,22 +1,27 @@
 {
-  "last_updated": "2026-12-16T23:40:38.749693+00:00",
-  "last_attempt": "2026-12-16T23:40:38.749693+00:00",
+  "last_updated": "2026-12-17T00:31:05.706020+00:00",
+  "last_attempt": "2026-12-17T00:31:05.706020+00:00",
   "timezone": "UTC; affichage en heure de Paris dans le navigateur",
   "article_count": 300,
-  "raw_article_count": 883,
-  "unique_story_count": 769,
+  "raw_article_count": 813,
+  "unique_story_count": 745,
   "sources_configured": 46,
   "sources_with_errors": [
+    "Franceinfo (TV)",
+    "France 24",
+    "RFI",
     "Actu.fr",
     "Les Échos",
+    "Ouest-France",
     "La Voix du Nord",
     "Le Point",
-    "L'Obs"
+    "L'Obs",
+    "France Info (Radio)"
   ],
-  "note": "Certains flux n’ont pas répondu lors de cette collecte : Actu.fr, Les Échos, La Voix du Nord, Le Point, L'Obs. La sélection peut donc être incomplète.",
-  "featured_window_start": "2026-11-16T23:40:38.749693+00:00",
-  "featured_window_end": "2026-12-16T23:40:38.749693+00:00",
-  "featured_pool_count": 882,
+  "note": "Certains flux n’ont pas répondu lors de cette collecte : Franceinfo (TV), France 24, RFI, Actu.fr, Les Échos, Ouest-France, La Voix du Nord, Le Point, L'Obs, France Info (Radio). La sélection peut donc être incomplète.",
+  "featured_window_start": "2026-11-17T00:31:05.706020+00:00",
+  "featured_window_end": "2026-12-17T00:31:05.706020+00:00",
+  "featured_pool_count": 812,
   "featured_story_count": 360,
   "featured_sources_count": 38,
   "featured_ranking_method": "importance sur 30 jours : médias distincts (pondérés) qui relaient la même histoire, persistance sur plusieurs jours, volume d'articles, présence en tête des flux, signaux éditoriaux, fraîcheur douce ; contenus de confort ou promotionnels écartés et diversité des sujets imposée",
@@ -59,7 +64,7 @@
       ],
       "coverage_count": 25,
       "mention_count": 150,
-      "importance_score": 31.243,
+      "importance_score": 31.218,
       "latest_coverage_at": "2026-12-16T09:31:54+00:00",
       "first_coverage_at": "2026-11-30T17:32:24+00:00",
       "active_days": 16,
@@ -106,7 +111,7 @@
       ],
       "coverage_count": 28,
       "mention_count": 120,
-      "importance_score": 29.167,
+      "importance_score": 29.144,
       "latest_coverage_at": "2026-12-16T12:49:18+00:00",
       "first_coverage_at": "2026-11-30T18:57:08+00:00",
       "active_days": 14,
@@ -146,7 +151,7 @@
       ],
       "coverage_count": 21,
       "mention_count": 60,
-      "importance_score": 27.898,
+      "importance_score": 27.875,
       "latest_coverage_at": "2026-12-16T21:19:45+00:00",
       "first_coverage_at": "2026-12-06T16:12:47+00:00",
       "active_days": 9,
@@ -183,7 +188,7 @@
       ],
       "coverage_count": 18,
       "mention_count": 79,
-      "importance_score": 27.84,
+      "importance_score": 27.817,
       "latest_coverage_at": "2026-12-16T16:57:59+00:00",
       "first_coverage_at": "2026-12-01T05:38:49+00:00",
       "active_days": 13,
@@ -221,7 +226,7 @@
       ],
       "coverage_count": 19,
       "mention_count": 53,
-      "importance_score": 26.657,
+      "importance_score": 26.636,
       "latest_coverage_at": "2026-12-16T10:20:07+00:00",
       "first_coverage_at": "2026-12-12T05:58:04+00:00",
       "active_days": 5,
@@ -262,7 +267,7 @@
       ],
       "coverage_count": 22,
       "mention_count": 97,
-      "importance_score": 30.025,
+      "importance_score": 30.001,
       "latest_coverage_at": "2026-12-16T21:23:19+00:00",
       "first_coverage_at": "2026-11-30T09:41:06+00:00",
       "active_days": 16,
@@ -305,7 +310,7 @@
       ],
       "coverage_count": 24,
       "mention_count": 75,
-      "importance_score": 27.566,
+      "importance_score": 27.544,
       "latest_coverage_at": "2026-12-16T17:41:21+00:00",
       "first_coverage_at": "2026-12-09T19:34:00+00:00",
       "active_days": 8,
@@ -341,7 +346,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 35,
-      "importance_score": 23.435,
+      "importance_score": 23.417,
       "latest_coverage_at": "2026-12-15T13:41:17+00:00",
       "first_coverage_at": "2026-12-03T18:16:33+00:00",
       "active_days": 11,
@@ -377,7 +382,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 29,
-      "importance_score": 22.553,
+      "importance_score": 22.535,
       "latest_coverage_at": "2026-12-16T10:00:00+00:00",
       "first_coverage_at": "2026-11-26T16:35:44+00:00",
       "active_days": 15,
@@ -410,7 +415,7 @@
       ],
       "coverage_count": 14,
       "mention_count": 17,
-      "importance_score": 22.234,
+      "importance_score": 22.216,
       "latest_coverage_at": "2026-12-16T10:32:36+00:00",
       "first_coverage_at": "2026-12-07T22:48:51+00:00",
       "active_days": 6,
@@ -455,7 +460,7 @@
       ],
       "coverage_count": 26,
       "mention_count": 107,
-      "importance_score": 29.441,
+      "importance_score": 29.417,
       "latest_coverage_at": "2026-12-16T23:06:26+00:00",
       "first_coverage_at": "2026-12-01T09:24:05+00:00",
       "active_days": 15,
@@ -491,7 +496,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 42,
-      "importance_score": 24.29,
+      "importance_score": 24.271,
       "latest_coverage_at": "2026-12-16T17:16:16+00:00",
       "first_coverage_at": "2026-12-12T23:53:39+00:00",
       "active_days": 4,
@@ -527,7 +532,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 44,
-      "importance_score": 26.444,
+      "importance_score": 26.423,
       "latest_coverage_at": "2026-12-16T17:13:55+00:00",
       "first_coverage_at": "2026-12-08T09:22:40+00:00",
       "active_days": 9,
@@ -569,7 +574,7 @@
       ],
       "coverage_count": 23,
       "mention_count": 102,
-      "importance_score": 28.694,
+      "importance_score": 28.671,
       "latest_coverage_at": "2026-12-16T17:27:22+00:00",
       "first_coverage_at": "2026-12-02T10:11:20+00:00",
       "active_days": 15,
@@ -610,7 +615,7 @@
       ],
       "coverage_count": 22,
       "mention_count": 37,
-      "importance_score": 20.937,
+      "importance_score": 20.926,
       "latest_coverage_at": "2026-12-06T06:44:55+00:00",
       "first_coverage_at": "2026-12-01T23:18:18+00:00",
       "active_days": 4,
@@ -646,7 +651,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 26,
-      "importance_score": 20.154,
+      "importance_score": 20.14,
       "latest_coverage_at": "2026-12-11T12:30:57+00:00",
       "first_coverage_at": "2026-12-07T07:49:03+00:00",
       "active_days": 2,
@@ -676,7 +681,7 @@
       ],
       "coverage_count": 11,
       "mention_count": 39,
-      "importance_score": 23.375,
+      "importance_score": 23.357,
       "latest_coverage_at": "2026-12-15T17:23:05+00:00",
       "first_coverage_at": "2026-12-01T20:22:13+00:00",
       "active_days": 14,
@@ -708,7 +713,7 @@
       ],
       "coverage_count": 13,
       "mention_count": 14,
-      "importance_score": 18.388,
+      "importance_score": 18.374,
       "latest_coverage_at": "2026-12-14T18:44:31+00:00",
       "first_coverage_at": "2026-12-14T15:23:24+00:00",
       "active_days": 1,
@@ -747,7 +752,7 @@
       ],
       "coverage_count": 20,
       "mention_count": 71,
-      "importance_score": 28.439,
+      "importance_score": 28.416,
       "latest_coverage_at": "2026-12-16T22:46:23+00:00",
       "first_coverage_at": "2026-12-01T06:02:03+00:00",
       "active_days": 15,
@@ -778,7 +783,7 @@
       ],
       "coverage_count": 12,
       "mention_count": 22,
-      "importance_score": 18.05,
+      "importance_score": 18.038,
       "latest_coverage_at": "2026-12-10T07:54:55+00:00",
       "first_coverage_at": "2026-12-06T22:20:33+00:00",
       "active_days": 4,
@@ -786,6 +791,76 @@
     }
   ],
   "articles": [
+    {
+      "id": "b5358a2a6802",
+      "title": "Les feux de forêt dans le monde ont entraîné une hausse record du carbone dans l’atmosphère",
+      "summary": "<p>La concentration de dioxyde de carbone (CO2) dans l’atmosphère a connu une hausse record en 2024 sous l’effet des nombreux mégafeux qui ont touché la planète, selon une étude publiée mercredi dans la revue <em>Science Advances</em>.</p><p>Les chercheurs attribuent principalement cette augmentation aux incendies survenus en Amérique du Sud tropicale,…",
+      "source": "20 Minutes",
+      "feed_rank": 6,
+      "url": "https://www.20minutes.fr/planete/4270567-20261217-feux-foret-monde-entraine-hausse-record-carbone-atmosphere?at_medium=display&at_campaign=149",
+      "published_at": "2026-12-17T00:19:44+00:00",
+      "category": "Environnement",
+      "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « Les feux de forêt dans le monde ont entraîné une hausse record du carbone dans l’atmosphère ».",
+      "coverage_sources": [
+        "Sud Ouest",
+        "20 Minutes",
+        "La Croix"
+      ],
+      "coverage_count": 3,
+      "mention_count": 3
+    },
+    {
+      "id": "5973d165d55c",
+      "title": "Union européenne : C’est officiel… L’Espagnol Pablo Hernandez de Cos va prendre la tête de la BCE",
+      "summary": "<p><a href=\"https://www.20minutes.fr/diaporama/diaporama-4270120-images-oiseaux-cours-eau-institutions-voila-quoi-vont-ressembler-futurs-billets-euros\">L’euro</a> va officiellement avoir un nouveau pilote. Et ce sera un Espagnol. Sans surprise, les dirigeants européens ont formellement nommé l’économiste Pablo Hernandez de Cos à la présidence de la…",
+      "source": "20 Minutes",
+      "feed_rank": 3,
+      "url": "https://www.20minutes.fr/monde/4270566-20261217-union-europeenne-officiel-espagnol-pablo-hernandez-cos-va-prendre-tete-bce?at_medium=display&at_campaign=149",
+      "published_at": "2026-12-17T00:16:29+00:00",
+      "category": "International",
+      "communication_angle": "Le contexte international change la manière dont un événement est interprété selon les pays et les publics. Les communicants doivent vérifier les faits, donner les repères utiles et tenir compte des sensibilités locales. Pour travailler ce cas, partez du sujet précis — « Union européenne : C’est officiel… L’Espagnol Pablo Hernandez de Cos va prendre la tête de la BCE » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Le Monde",
+        "France 24",
+        "Le Figaro",
+        "RFI",
+        "20 Minutes"
+      ],
+      "coverage_count": 5,
+      "mention_count": 4
+    },
+    {
+      "id": "b4600c9453f3",
+      "title": "Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard",
+      "summary": "Invitée de BFMTV mercredi soir, la candidate du RN prédit une alliance entre ses rivaux de Reconquête et de Nouvelle Énergie, qui partagent, selon elle, «un certain nombre de points communs».",
+      "source": "Le Figaro",
+      "feed_rank": 8,
+      "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-marine-le-pen-pense-qu-eric-zemmour-et-sarah-knafo-finiront-par-rejoindre-david-lisnard-20261216",
+      "published_at": "2026-12-17T00:10:36+00:00",
+      "category": "Politique",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard ».",
+      "coverage_sources": [
+        "Le Figaro"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "64e80674776b",
+      "title": "Marschall Truchot : hommage à Kolinka, \"Macron ne comprend rien\" - 16/12",
+      "summary": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.",
+      "source": "BFMTV",
+      "feed_rank": 2,
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-hommage-a-kolinka-macron-ne-comprend-rien-16-12_VN-202612160937.html",
+      "published_at": "2026-12-16T23:37:42+00:00",
+      "category": "Médias & communication",
+      "communication_angle": "Cette actualité touche à la diffusion des messages et à la confiance dans les canaux. Elle invite à penser transparence, responsabilité éditoriale et adéquation entre canal, message et public. Pour travailler ce cas, partez du sujet précis — « Marschall Truchot : hommage à Kolinka, \"Macron ne comprend rien\" - 16/12 » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "BFMTV"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
     {
       "id": "6b13195d68a1",
       "title": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
@@ -807,7 +882,7 @@
       "title": "François Hollande estime que les accusations d’antisémitisme visant Jean-Luc Mélenchon sont \"un élément qui continuera de faire qu'il ne peut pas être président de la République\"",
       "summary": "L'ancien président de la République, invité de BFMTV, a réagi aux récentes déclarations de Marine Tondelier. La patronne des Écologistes a estimé que Jean-Luc Mélenchon n'avait \"plus le droit à l'erreur\" après la révélation par Mediapart de messages antisémites ou complotistes relayés sur ses comptes Facebook, par \"erreur\" selon lui.",
       "source": "BFMTV",
-      "feed_rank": 1,
+      "feed_rank": 3,
       "url": "https://www.bfmtv.com/politique/parti-socialiste/francois-hollande-estime-que-les-accusations-d-antisemitisme-visant-jean-luc-melenchon-sont-un-element-qui-continuera-de-faire-qu-il-ne-peut-pas-etre-president-de-la-republique_AV-202612160921.html",
       "published_at": "2026-12-16T23:06:26+00:00",
       "category": "Politique",
@@ -823,7 +898,7 @@
       "title": "Le problème de la gauche, c'est de savoir \"comment elle va survivre à Jean-Luc Mélenchon\", affirme Prisca Thevenot, députée Ensemble pour la République des Hauts-de-Seine",
       "summary": "François Hollande, ancien président de la République, a assuré ce mercredi 16 décembre sur BFMTV \"ne pas être candidat à l'élection présidentielle aujourd'hui\" mais qu'à \"la fin du mois de janvier, nous verrons bien\".",
       "source": "BFMTV",
-      "feed_rank": 2,
+      "feed_rank": 4,
       "url": "https://www.bfmtv.com/politique/video-le-probleme-de-la-gauche-c-est-de-savoir-comment-elle-va-survivre-a-jean-luc-melenchon-affirme-prisca-thevenot-deputee-ensemble-pour-la-republique-des-hauts-de-seine_VN-202612160917.html",
       "published_at": "2026-12-16T23:03:38+00:00",
       "category": "Politique",
@@ -839,7 +914,7 @@
       "title": "Guerre en Ukraine: après le Conseil européen, l'UE se dit à nouveau \"prête à discuter avec la Russie\"",
       "summary": "Le président ukrainien Volodymyr Zelensky a participé ce mercredi 16 décembre à Bruxelles au Conseil européen à Bruxelles où les dirigeants ont abordé le soutien de l'UE à Kiev.",
       "source": "BFMTV",
-      "feed_rank": 3,
+      "feed_rank": 5,
       "url": "https://www.bfmtv.com/international/europe/ukraine/video-guerre-en-ukraine-apres-le-conseil-europeen-l-ue-se-dit-a-nouveau-prete-a-discuter-avec-la-russie_VN-202612160922.html",
       "published_at": "2026-12-16T23:03:30+00:00",
       "category": "International",
@@ -855,7 +930,7 @@
       "title": "Ménages, malades, chômeurs : tout le monde sera taxé - 16/12",
       "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
       "source": "BFMTV",
-      "feed_rank": 4,
+      "feed_rank": 6,
       "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-menages-malades-chomeurs-tout-le-monde-sera-taxe-16-12_VN-202612160929.html",
       "published_at": "2026-12-16T23:03:11+00:00",
       "category": "Économie",
@@ -871,7 +946,7 @@
       "title": "Présidentielle 2027: \"On pense que cette dynamique est capable, après une victoire éventuelle de David Lisnard, de porter une majorité à l'Assemblée nationale\", estime Hervé Novelli, coordinateur du projet de David Lisnard",
       "summary": "Hervé Novelli, coordinateur du projet de David Lisnard, était invité sur le plateau de BFMTV, ce mercredi 16 décembre.",
       "source": "BFMTV",
-      "feed_rank": 5,
+      "feed_rank": 7,
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-on-pense-que-cette-dynamique-est-capable-apres-une-victoire-eventuelle-de-david-lisnard-de-porter-une-majorite-a-l-assemblee-nationale-estime-herve-novelli-coordinateur-du-projet-de-david-lisnard_VN-202612160920.html",
       "published_at": "2026-12-16T23:02:41+00:00",
       "category": "Politique",
@@ -887,7 +962,7 @@
       "title": "\"Il va soutenir la candidature de Raphaël Glucksmann, je ne vois pas d'autre chemin\", assure Arthur Delaporte, député PS, à propos de François Hollande",
       "summary": "François Hollande, ancien président de la République, a assuré ce mercredi 16 décembre sur BFMTV \"ne pas être candidat à l'élection présidentielle aujourd'hui\" mais qu'à \"la fin du mois de janvier, nous verrons bien\".",
       "source": "BFMTV",
-      "feed_rank": 6,
+      "feed_rank": 8,
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-va-soutenir-la-candidature-de-raphael-glucksmann-je-ne-vois-pas-d-autre-chemin-assure-arthur-delaporte-depute-ps-a-propos-de-francois-hollande_VN-202612160919.html",
       "published_at": "2026-12-16T23:02:06+00:00",
       "category": "Politique",
@@ -935,7 +1010,7 @@
       "title": "Rejet de la QPC de Marine Le Pen: \"C'est ce qui permettra que Marine Le Pen soit définitivement innocentée\", assure Aleksandar Nikolic, porte-parole du RN",
       "summary": "La Cour de cassation déclare que les Questions prioritaires de constitutionnalité (QPC) posées par la défense dans l’affaire dite des eurodéputés du FN sont \"irrecevables\" ou ne sont pas “sérieuses”, comme il l’est nécessaire pour qu’elles soient transmises au Conseil constitutionnel. La procédure va donc suivre son cours devant la Cour de cassation.…",
       "source": "BFMTV",
-      "feed_rank": 8,
+      "feed_rank": 10,
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-rejet-de-la-qpc-de-marine-le-pen-c-est-ce-qui-permettra-que-marine-le-pen-soit-definitivement-innocentee-assure-aleksandar-nikolic-porte-parole-du-rn_VN-202612160911.html",
       "published_at": "2026-12-16T22:46:23+00:00",
       "category": "Politique",
@@ -951,7 +1026,7 @@
       "title": "Programme de David Lisnard: Natacha Polony, candidate à l'élection présidentielle, dénonce une \"troisième offre extrémiste\"",
       "summary": "Natacha Polony, candidate à la présidentielle, était l’invitée de BFMTV ce mercredi 16 décembre.",
       "source": "BFMTV",
-      "feed_rank": 9,
+      "feed_rank": 11,
       "url": "https://www.bfmtv.com/politique/video-programme-de-david-lisnard-natacha-polony-candidate-a-l-election-presidentielle-denonce-une-troisieme-offre-extremiste_VN-202612160906.html",
       "published_at": "2026-12-16T22:43:45+00:00",
       "category": "Politique",
@@ -967,7 +1042,7 @@
       "title": "Natacha Polony, candidate à l'élection présidentielle, veut supprimer le bac pour le remplacer par \"des certifications\" dans chaque matière",
       "summary": "Natacha Polony, candidate à la présidentielle, était l’invitée de BFMTV ce mercredi 16 décembre.",
       "source": "BFMTV",
-      "feed_rank": 10,
+      "feed_rank": 12,
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-l-election-presidentielle-veut-supprimer-le-bac-pour-le-remplacer-par-des-certifications-dans-chaque-matiere_VN-202612160908.html",
       "published_at": "2026-12-16T22:43:19+00:00",
       "category": "Politique",
@@ -1089,14 +1164,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "75297f10151f",
       "title": "PSG : “Safonov n’est pas dans les dix meilleurs gardiens d’Europe”, tranche Barnerat",
       "summary": "“Je le vois progresser, mais il n’est pas dans les dix meilleurs gardiens d’Europe. Loin de là.” Thierry Barnerat évalue le niveau de Matveï Safonov. Matveï Safonov fait-il partie de l’élite européenne à son poste ? Thierry Barnerat, spécialiste des gardiens de but et analyste de la performance personnelle de Thibaut Courtois, reconnaît les progrès du…",
       "source": "BFMTV",
-      "feed_rank": 13,
+      "feed_rank": 15,
       "url": "https://rmcsport.bfmtv.com/replay-emissions/after-foot/video-psg-safonov-n-est-pas-dans-les-dix-meilleurs-gardiens-d-europe-tranche-barnerat_VN-202612160903.html",
       "published_at": "2026-12-16T22:28:48+00:00",
       "category": "International",
@@ -1158,29 +1233,11 @@
       "mention_count": 1
     },
     {
-      "id": "56c7c4333c47",
-      "title": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
-      "summary": "Les dirigeants européens réunis en sommet lundi ont formellement nommé l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne en remplacement de Christine Lagarde. Ils ont aussi approuvé l'entrée au directoire de la BCE de la Française Laurence Boone et de l'Allemand Markus Brunnermeier.",
-      "source": "France 24",
-      "feed_rank": 3,
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
-      "published_at": "2026-12-16T22:15:45+00:00",
-      "category": "Économie",
-      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE ».",
-      "coverage_sources": [
-        "France 24",
-        "Le Figaro",
-        "RFI"
-      ],
-      "coverage_count": 3,
-      "mention_count": 3
-    },
-    {
       "id": "473a4a021bcc",
       "title": "Polony : \"Nous devons passer en économie de guerre\" - 16/12",
       "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
       "source": "BFMTV",
-      "feed_rank": 15,
+      "feed_rank": 17,
       "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-polony-nous-devons-passer-en-economie-de-guerre-16-12_VN-202612160897.html",
       "published_at": "2026-12-16T22:13:12+00:00",
       "category": "Économie",
@@ -1206,7 +1263,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "72345fe3ba22",
@@ -1229,7 +1286,7 @@
       "title": "19 décembre: pour Natacha Polony, candidate à l'élection présidentielle, il faut \"répondre à la demande du mouvement social, qui est légitime\", pour éviter d'éventuels débordements",
       "summary": "Natacha Polony, candidate à l'élection présidentielle, était invitée sur le plateau de BFMTV, ce mercredi 16 décembre.",
       "source": "BFMTV",
-      "feed_rank": 16,
+      "feed_rank": 18,
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-19-decembre-pour-natacha-polony-candidate-a-l-election-presidentielle-il-faut-repondre-a-la-demande-du-mouvement-social-qui-est-legitime-pour-eviter-d-eventuels-debordements_VN-202612160892.html",
       "published_at": "2026-12-16T22:02:27+00:00",
       "category": "Politique",
@@ -1245,7 +1302,7 @@
       "title": "Aude : Trois morts dans une collision avec une voiture à contresens sur l’A9",
       "summary": "<p>Un conducteur de 27 ans et deux personnes âgées de 57 et 65 ans ont trouvé la mort mercredi après-midi dans une collision frontale sur l’autoroute A9, dans l’<a href=\"https://www.20minutes.fr/faits_divers/4251803-20261006-aude-jeune-conducteur-flashe-239-km-h-route-limitee-110\">Aude</a>.</p><p>Selon un communiqué du procureur de Narbonne,…",
       "source": "20 Minutes",
-      "feed_rank": 6,
+      "feed_rank": 9,
       "url": "https://www.20minutes.fr/faits_divers/4270563-20261216-aude-trois-morts-collision-voiture-contresens-a9?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T22:00:23+00:00",
       "category": "Société",
@@ -1319,7 +1376,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "62bdc10315b6",
@@ -1342,7 +1399,7 @@
       "title": "\"Le problème que nous avons c'est que nous ne sommes pas passés en économie de guerre\", assure Natacha Polony, candidate à l'élection présidentielle",
       "summary": "Natacha Polony, candidate à la présidentielle, était l’invitée de BFMTV ce mercredi 16 décembre.",
       "source": "BFMTV",
-      "feed_rank": 18,
+      "feed_rank": 20,
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-probleme-que-nous-avons-c-est-que-nous-ne-sommes-pas-passes-en-economie-de-guerre-assure-natacha-polony-candidate-a-l-election-presidentielle_VN-202612160887.html",
       "published_at": "2026-12-16T21:54:27+00:00",
       "category": "Politique",
@@ -1358,7 +1415,7 @@
       "title": "L'avocate de Patrick Bruel invitée de BFM Grand soir - 22/45",
       "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
       "source": "BFMTV",
-      "feed_rank": 19,
+      "feed_rank": 21,
       "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-l-avocate-de-patrick-bruel-invitee-de-bfm-grand-soir-22-45_VN-202612160888.html",
       "published_at": "2026-12-16T21:54:14+00:00",
       "category": "Société",
@@ -1374,7 +1431,7 @@
       "title": "Patrick Bruel: son avocate affirme qu'il a \"un grand nombre d'éléments qui démontrent son innocence\"",
       "summary": "L'avocate de Patrick Bruel, Maître Fanny Colin, est l'invitée de BFM Grand Soir. La chambre de l'instruction de la cour d'appel de Versailles a infirmé ce mercredi 16 décembre l'ordonnance des juges d'instruction qui ont considéré comme \"prescrits\" les faits de viol datant de 2000 reprochés au chanteur Patrick Bruel.",
       "source": "BFMTV",
-      "feed_rank": 20,
+      "feed_rank": 22,
       "url": "https://www.bfmtv.com/police-justice/video-patrick-bruel-son-avocate-affirme-qu-il-a-un-grand-nombre-d-elements-qui-demontrent-son-innocence_VN-202612160886.html",
       "published_at": "2026-12-16T21:54:13+00:00",
       "category": "Culture",
@@ -1454,7 +1511,7 @@
       "title": "Affaire Patrick Bruel: \"Il n'y a pas de défaite ni de victoire\", assure son avocate à propos de la décision de justice de renvoyer le dossier aux juges d'instruction",
       "summary": "La plaignante, majeure au moment des faits, accuse le chanteur de 67 ans, de l'avoir agressée sexuellement en 2000 à Grenoble, soit 26 ans plus tôt. Estimant que les faits étaient prescrits, elle n'avait initialement pas déposé plainte, mais avait relaté l'agression qu'elle dit avoir subie dans une lettre adressée au parquet d'Ajaccio en 2019, en soutien…",
       "source": "BFMTV",
-      "feed_rank": 22,
+      "feed_rank": 24,
       "url": "https://www.bfmtv.com/police-justice/video-affaire-patrick-bruel-il-n-y-a-pas-de-defaite-ni-de-victoire-assure-son-avocate-a-propos-de-la-decision-de-justice-de-renvoyer-le-dossier-aux-juges-d-instruction_VN-202612160880.html",
       "published_at": "2026-12-16T21:41:43+00:00",
       "category": "Société",
@@ -1486,27 +1543,11 @@
       "title": "PSG 2-0 Mamelodi Sundowns : “La première partie de saison de Dembélé n’existe pas”, tranche Riolo",
       "summary": "“La première partie de saison de Dembélé n’existe pas” : Daniel Riolo s’interroge sur les performances de l’attaquant du PSG. Malgré la victoire du Paris Saint-Germain contre les Mamelodi Sundowns (2-0) en finale de la Coupe intercontinentale, le niveau d’Ousmane Dembélé continue de susciter des interrogations. Son influence et sa régularité ne semblent…",
       "source": "BFMTV",
-      "feed_rank": 23,
+      "feed_rank": 25,
       "url": "https://rmcsport.bfmtv.com/replay-emissions/after-foot/video-psg-2-0-mamelodi-sundowns-la-premiere-partie-de-saison-de-dembele-n-existe-pas-tranche-riolo_VN-202612160882.html",
       "published_at": "2026-12-16T21:40:36+00:00",
       "category": "Sport",
       "communication_angle": "Cette actualité génère des émotions et rassemble des communautés engagées. Elle invite à observer le récit médiatique, les partenaires associés et les effets possibles sur l'image des personnes ou organisations concernées. Pour travailler ce cas, partez du sujet précis — « PSG 2-0 Mamelodi Sundowns : “La première partie de saison de Dembélé n’existe pas”, tranche Riolo » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "BFMTV"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "cf7d63fdcba3",
-      "title": "\"Il faut savoir quitter la table quand le respect n’est plus servi\": l'étonnant message d'Abdoulaye Touré sur son départ du Havre",
-      "summary": "Parti du Havre l'été dernier après en avoir été le capitaine, Abdoulaye Touré a fini par prendre la parole ce mercredi sur Instagram.",
-      "source": "BFMTV",
-      "feed_rank": 24,
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/il-faut-savoir-quitter-la-table-quand-le-respect-n-est-plus-servi-l-etonnant-message-d-abdoulaye-toure-sur-son-depart-du-havre_AV-202612160877.html",
-      "published_at": "2026-12-16T21:40:25+00:00",
-      "category": "Médias & communication",
-      "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « \"Il faut savoir quitter la table quand le respect n’est plus servi\": l'étonnant message d'Abdoulaye Touré sur son départ du Havre ».",
       "coverage_sources": [
         "BFMTV"
       ],
@@ -1528,22 +1569,6 @@
       ],
       "coverage_count": 1,
       "mention_count": 2
-    },
-    {
-      "id": "93e936374e03",
-      "title": "L'un des plus gros narcotrafiquants français vient d'être relâché de prison par erreur",
-      "summary": "L'un des plus gros narcotrafiquants français vient d'être relâché de prison par erreur. Mouez Kattoursi était détenu dans une prison à Condé-sur-Sarthe, dans l'Orne, l'un des établissements les plus sécurisés du pays.",
-      "source": "BFMTV",
-      "feed_rank": 25,
-      "url": "https://www.bfmtv.com/police-justice/video-l-un-des-plus-gros-narcotrafiquants-francais-vient-d-etre-relache-de-prison-par-erreur_VN-202612160825.html",
-      "published_at": "2026-12-16T21:39:11+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « L'un des plus gros narcotrafiquants français vient d'être relâché de prison par erreur » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "BFMTV"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
     },
     {
       "id": "4214bf42a9de",
@@ -1626,23 +1651,6 @@
       "mention_count": 1
     },
     {
-      "id": "601e7998eaed",
-      "title": "Climat : les feux de forêt ont entraîné une hausse record du carbone atmosphérique",
-      "summary": "En 2024, année la plus chaude jamais enregistrée, les incendies de forêt ont atteint des niveaux d’émissions de CO2 sans précédent depuis les premiers relevés en 2000. Une étude parue mercredi 16 décembre alerte sur un cercle vicieux entre feux et réchauffement climatique.",
-      "source": "La Croix",
-      "feed_rank": 1,
-      "url": "https://www.la-croix.com/les-feux-de-foret-ont-entraine-une-hausse-record-du-carbone-atmospherique-en-2024-selon-une-etude-20261216",
-      "published_at": "2026-12-16T21:30:00+00:00",
-      "category": "Environnement",
-      "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « Climat : les feux de forêt ont entraîné une hausse record du carbone atmosphérique ».",
-      "coverage_sources": [
-        "Sud Ouest",
-        "La Croix"
-      ],
-      "coverage_count": 2,
-      "mention_count": 2
-    },
-    {
       "id": "776edfb9b218",
       "title": "REPLAY. Présidentielle 2027 : \"À la fin du mois de janvier, on verra\" François Hollande laisse planer le doute sur une éventuelle candidature",
       "summary": "Revivez l'actualité de la campagne de la présidentielle 2027 du mercredi 16 décembre 2026, sur ladepeche.fr",
@@ -1654,22 +1662,6 @@
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « REPLAY. Présidentielle 2027 : \"À la fin du mois de janvier, on verra\" François Hollande laisse planer le doute sur une éventuelle candidature ».",
       "coverage_sources": [
         "La Dépêche du Midi"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "b4600c9453f3",
-      "title": "Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard",
-      "summary": "Invitée de BFMTV mercredi soir, la candidate du RN prédit une alliance entre ses rivaux de Reconquête et de Nouvelle Énergie, qui partagent, selon elle, «un certain nombre de points communs».",
-      "source": "Le Figaro",
-      "feed_rank": 8,
-      "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-marine-le-pen-pense-qu-eric-zemmour-et-sarah-knafo-finiront-par-rejoindre-david-lisnard-20261216",
-      "published_at": "2026-12-16T21:27:17+00:00",
-      "category": "Politique",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard ».",
-      "coverage_sources": [
-        "Le Figaro"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -1701,12 +1693,10 @@
       "category": "Société",
       "communication_angle": "Sur un sujet de santé, la clarté et la prudence sont essentielles : un message imprécis peut créer de l'inquiétude ou de fausses attentes. Les communicants doivent s'appuyer sur des sources médicales fiables, expliquer les incertitudes et adapter le niveau de détail au public. Sujet suivi : « Grippe : l'épidémie sévit dans tout l'Hexagone, le Covid-19 progresse chez les personnes âgées ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "CNews"
       ],
-      "coverage_count": 3,
-      "mention_count": 3
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "0a63793b22ba",
@@ -1778,7 +1768,7 @@
         "Valeurs actuelles"
       ],
       "coverage_count": 9,
-      "mention_count": 9
+      "mention_count": 7
     },
     {
       "id": "817e81e97875",
@@ -1923,7 +1913,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "368f73a5dcf9",
@@ -2032,11 +2022,7 @@
       "category": "Politique",
       "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Procès RN : la Cour de cassation rejette la QPC soulevée par Marine Le Pen, son pourvoi examiné le 4 mars 2027 ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "Le Monde",
         "Le Figaro",
-        "RFI",
         "TF1 Info (TF1 / LCI)",
         "BFMTV",
         "CNews",
@@ -2051,8 +2037,8 @@
         "Midi Libre",
         "Public Sénat"
       ],
-      "coverage_count": 18,
-      "mention_count": 24
+      "coverage_count": 14,
+      "mention_count": 18
     },
     {
       "id": "25102faa04bd",
@@ -2085,7 +2071,7 @@
         "Ouest-France"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "1a0aab1047ca",
@@ -2102,7 +2088,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "b3f42e14141f",
@@ -2169,6 +2155,23 @@
       "mention_count": 1
     },
     {
+      "id": "b4b5373888d6",
+      "title": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+      "summary": "La chambre criminelle a estimé, mercredi, que les 11 questions prioritaires de constitutionnalité déposées par la candidate du RN à l’élection présidentielle de 2027 et les députés européens de son parti n’étaient pas « sérieuses » et n’avaient pas à être transmises au Conseil constitutionnel. Les pourvois sur sa condamnation en appel seront ainsi…",
+      "source": "Le Monde",
+      "feed_rank": 1,
+      "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+      "published_at": "2026-12-16T20:34:42+00:00",
+      "category": "Politique",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation ».",
+      "coverage_sources": [
+        "Le Monde",
+        "Midi Libre"
+      ],
+      "coverage_count": 2,
+      "mention_count": 2
+    },
+    {
       "id": "9bb20e66f604",
       "title": "Prochaine étape du feuilleton judiciaro-électoral de Marine Le Pen : le Conseil constitutionnel",
       "summary": "Les Sages auront à se prononcer mi-mars sur la validité de sa candidature. En revanche, ils n’auront pas à statuer sur des QPC que la Cour de cassation a jugé mercredi ni « nouvelles », ni « sérieuses »",
@@ -2196,6 +2199,22 @@
       "communication_angle": "Cette actualité touche à la diffusion des messages et à la confiance dans les canaux. Elle invite à penser transparence, responsabilité éditoriale et adéquation entre canal, message et public. Pour travailler ce cas, partez du sujet précis — « Cristiano Ronaldo se rapproche des 1 000 buts marqués en carrière après un nouveau doublé » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "Ouest-France"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "63219fcb54e8",
+      "title": "Marine Le Pen : Encore un revers judiciaire pour la candidate RN après la décision de la Cour de cassation",
+      "summary": "<p>C’est désormais une certitude : Marine Le Pen sera fixée sur son sort judiciaire pendant la campagne présidentielle et donc avant le premier tour de l&#x27;élection. Ce mercredi soir, la Cour de cassation a jugé que les questions prioritaires de constitutionnalité (QPC) formulées par la cheffe de file du RN et les autres personnalités politiques…",
+      "source": "20 Minutes",
+      "feed_rank": 4,
+      "url": "https://www.20minutes.fr/justice/4270472-20261216-marine-pen-encore-revers-judiciaire-candidate-rn-apres-decision-cour-cassation?at_medium=display&at_campaign=149",
+      "published_at": "2026-12-16T20:31:10+00:00",
+      "category": "Politique",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Marine Le Pen : Encore un revers judiciaire pour la candidate RN après la décision de la Cour de cassation ».",
+      "coverage_sources": [
+        "20 Minutes"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -2259,14 +2278,11 @@
       "category": "Politique",
       "communication_angle": "Un arbitrage budgétaire transforme des chiffres abstraits en choix qui touchent des publics précis. Les communicants institutionnels doivent rendre les conséquences compréhensibles, expliciter les compromis et anticiper les questions des bénéficiaires, contribuables ou partenaires. Sujet suivi : « Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3 ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "France 24",
         "Le Figaro",
         "Le Dauphiné Libéré"
       ],
-      "coverage_count": 5,
-      "mention_count": 5
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
       "id": "67f554eaa6c2",
@@ -2289,7 +2305,7 @@
       "title": "Un bébé naît dans l’avion entre Paris et la Guadeloupe, un énorme cadeau lui est promis",
       "summary": "<p>Un petit garçon a vu le jour au-dessus de l’Atlantique ce mercredi matin. Sa mère a accouché à bord d’un avion de la compagnie Air Caraïbes reliant Pointe-à-Pitre à Paris-Orly, révèle <em><a…",
       "source": "20 Minutes",
-      "feed_rank": 20,
+      "feed_rank": 22,
       "url": "https://www.20minutes.fr/societe/4270560-20261216-bebe-nait-avion-entre-paris-guadeloupe-enorme-cadeau-promis?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T20:25:47+00:00",
       "category": "Société",
@@ -2347,7 +2363,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "3cc4e9031f65",
@@ -2386,18 +2402,16 @@
       "title": "Mobilisation lycéenne : la région Ile-de-France suspend une aide à la ville de Saint-Denis",
       "summary": "La majorité de droite de la région suspend une subvention à la commune de Saint-Denis - Pierrefitte. Elle reproche au maire La France insoumise Bally Bagayoko des propos qui auraient semblé légitimer la violence lors du mouvement lycéen, ce dont il s’était défendu.",
       "source": "Le Monde",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.lemonde.fr/politique/article/2026/12/16/mobilisation-lyceenne-la-region-ile-de-france-suspend-une-aide-a-la-ville-de-saint-denis_6822277_823448.html",
       "published_at": "2026-12-16T20:18:24+00:00",
       "category": "Politique",
       "communication_angle": "Cette mobilisation révèle un écart possible entre le discours des organisations et l'expérience vécue par leurs publics. Elle demande d'écouter les revendications, de reconnaître les impacts concrets et d'éviter les formules toutes faites qui risquent d'envenimer le dialogue. Sujet suivi : « Mobilisation lycéenne : la région Ile-de-France suspend une aide à la ville de Saint-Denis ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "Le Monde"
       ],
-      "coverage_count": 3,
-      "mention_count": 3
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "e4fc5912fdab",
@@ -2446,7 +2460,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "7bdd7040cf34",
@@ -2731,19 +2745,14 @@
       "category": "Sport",
       "communication_angle": "Cette actualité génère des émotions et rassemble des communautés engagées. Elle invite à observer le récit médiatique, les partenaires associés et les effets possibles sur l'image des personnes ou organisations concernées. Pour travailler ce cas, partez du sujet précis — « Coupe intercontinentale 2026 : combien le PSG va-t-il toucher après sa victoire contre le Mamelodi Sundowns ? » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "Le Monde",
-        "France 24",
-        "RFI",
         "CNews",
         "Euronews",
         "Libération",
-        "Ouest-France",
         "Midi Libre"
       ],
-      "coverage_count": 10,
-      "mention_count": 12
+      "coverage_count": 5,
+      "mention_count": 6
     },
     {
       "id": "277c427db121",
@@ -2761,7 +2770,7 @@
         "Midi Libre"
       ],
       "coverage_count": 3,
-      "mention_count": 3
+      "mention_count": 2
     },
     {
       "id": "ac220b90f60c",
@@ -3164,6 +3173,22 @@
       "mention_count": 1
     },
     {
+      "id": "353fd348f76e",
+      "title": "Sole en baisse, maquereau en hausse… Que comprend l’accord sur les quotas de pêche trouvé par les pays de l’UE pour la saison 2027 ?",
+      "summary": "Après d’âpres négociations, les Vingt-Sept ont fini par s’entendre sur les stocks de poisson pêchables par pays et par région pour l’année à venir.",
+      "source": "Libération",
+      "feed_rank": 11,
+      "url": "https://www.liberation.fr/environnement/biodiversite/sole-en-baisse-maquereau-en-hausse-que-comprend-laccord-sur-les-quotas-de-peche-trouve-par-les-pays-de-lue-pour-la-saison-2027-20261216_AH7YLFEYRRERNASVGQIAOUNFFQ/",
+      "published_at": "2026-12-16T19:17:23+00:00",
+      "category": "Société",
+      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Sole en baisse, maquereau en hausse… Que comprend l’accord sur les quotas de pêche trouvé par les pays de l’UE pour la saison 2027 ? ».",
+      "coverage_sources": [
+        "Libération"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "88aa3e9cd3af",
       "title": "Sécurité sociale : pourquoi il est urgent de repenser notre modèle de santé",
       "summary": "TRIBUNE. Face au creusement des déficits et aux inégalités d’accès aux soins, les ajustements budgétaires ne suffisent plus. Jean-Charles Samuelian, cofondateur et directeur général de l’assureur santé Alan, plaide pour une réforme fondée sur la prévention et une meilleure coordination des acteurs.",
@@ -3233,7 +3258,7 @@
       "title": "Soupçons de fuites vers le RN : après son éviction, le haut fonctionnaire Hugues Moutouh rebondit dans le secteur privé",
       "summary": "Démis de ses fonctions de préfet du Loiret et de la région Centre-Val de Loire, le 25 novembre, Hugues Moutouh annonce rejoindre une société de conseil qu’il a lui-même créée et où il a exercé avant d’occuper plusieurs postes dans la préfectorale.",
       "source": "Le Monde",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.lemonde.fr/politique/article/2026/12/16/soupcons-de-fuites-vers-le-rn-apres-son-eviction-le-haut-fonctionnaire-hugues-moutouh-rebondit-dans-le-secteur-prive_6822269_823448.html",
       "published_at": "2026-12-16T19:10:11+00:00",
       "category": "Politique",
@@ -3501,22 +3526,6 @@
       "mention_count": 1
     },
     {
-      "id": "ee31eafeb815",
-      "title": "« Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches",
-      "summary": "Alors que la guerre dure depuis près de cinq ans et que le nombre de décès augmente fatalement, les Ukrainiens prennent l’habitude de rédiger des mots, destinés à leur famille et à leurs amis, au cas où ils ne reviendraient pas du front. Des missives, souvent cachées, pour exprimer leurs sentiments, mais aussi organiser leurs obsèques selon leurs souhaits.",
-      "source": "Le Monde",
-      "feed_rank": 5,
-      "url": "https://www.lemonde.fr/international/article/2026/12/16/salut-si-vous-lisez-ces-lignes-je-ne-suis-plus-en-ukraine-des-militaires-redigent-des-lettres-posthumes-pour-dire-adieu-a-leurs-proches_6822267_3210.html",
-      "published_at": "2026-12-16T19:00:11+00:00",
-      "category": "International",
-      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « « Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches ».",
-      "coverage_sources": [
-        "Le Monde"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "02239c5dc1d4",
       "title": "« Elle a intérêt à gagner ! » : Manava, fille d'Arthur et de Mareva Galanter, et Miss France en devenir ?",
       "summary": "Parce qu'il partage la vie d'une ancienne Miss France depuis maintenant quatorze ans, Arthur suit avec un intérêt particulier le concours de beauté. Sa fille Manava, qu'il partage avec Mareva Galanter, pourra-t-elle tenter sa chance un jour ?",
@@ -3544,6 +3553,22 @@
       "communication_angle": "Le sport associe performance, émotion collective et exposition médiatique. Cette actualité permet d'analyser la réputation d'un athlète ou d'un club, la communication des sponsors et la nécessité de réagir vite sans commenter à chaud des informations non vérifiées. Sujet suivi : « Kate et William à la Une de Paris Match du 16 décembre 2026 (N°4051) ».",
       "coverage_sources": [
         "Paris Match"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "ee31eafeb815",
+      "title": "« Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches",
+      "summary": "Alors que la guerre dure depuis près de cinq ans et que le nombre de décès augmente fatalement, les Ukrainiens prennent l’habitude de rédiger des mots, destinés à leur famille et à leurs amis, au cas où ils ne reviendraient pas du front. Des missives, souvent cachées, pour exprimer leurs sentiments, mais aussi organiser leurs obsèques selon leurs souhaits.",
+      "source": "Le Monde",
+      "feed_rank": 5,
+      "url": "https://www.lemonde.fr/international/article/2026/12/16/salut-si-vous-lisez-ces-lignes-je-ne-suis-plus-en-ukraine-des-militaires-redigent-des-lettres-posthumes-pour-dire-adieu-a-leurs-proches_6822267_3210.html",
+      "published_at": "2026-12-16T19:00:05+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « « Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches ».",
+      "coverage_sources": [
+        "Le Monde"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -3665,7 +3690,7 @@
       "title": "C’est quoi cet accord de libre-échange conclu entre l’UE et l’Inde ?",
       "summary": "<p>Face à la concurrence chinoise et aux droits de douane imposés par Donald Trump, l’Union européenne et l’Inde misent sur le développement de leurs échanges commerciaux. Après vingt ans de négociations, Bruxelles et New Delhi ont signé mercredi un accord qui prévoit la création d’une zone de libre-échange regroupant deux milliards de…",
       "source": "20 Minutes",
-      "feed_rank": 23,
+      "feed_rank": 25,
       "url": "https://www.20minutes.fr/monde/4270555-20261216-quoi-accord-libre-echange-conclu-entre-ue-inde?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T18:48:10+00:00",
       "category": "International",
@@ -3937,7 +3962,7 @@
       "title": "Toulouse : Quatre collégiens mis en examen pour l’intrusion dans un lycée et un début d’incendie",
       "summary": "<p>L’établissement avait pris feu mais l’incendie avait été limité au local de la vie scolaire. Le 5 novembre, tôt, une trentaine de personnes masquées et vêtues de noir, armées pour certaines de mortiers d’artifice <a…",
       "source": "20 Minutes",
-      "feed_rank": 21,
+      "feed_rank": 23,
       "url": "https://www.20minutes.fr/justice/4270554-20261216-toulouse-quatre-collegiens-mis-examen-intrusion-lycee-debut-incendie?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T18:42:10+00:00",
       "category": "Environnement",
@@ -4011,7 +4036,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "49f8783129d9",
@@ -4340,7 +4365,7 @@
       "title": "Pierre Palmade brise le silence et veut « demander pardon publiquement aux victimes »",
       "summary": "<p>Pour la première fois depuis son procès en novembre 2024, Pierre Palmade a pris la parole dans un entretien accordé à Mireille Dumas et diffusé ce mercredi sur Franceinfo. L’humoriste de 58 ans y évoque le sentiment de « culpabilité » qui l’habite toujours près de quatre ans après l’accident qu’il a provoqué en région parisienne. Le comédien confie «…",
       "source": "20 Minutes",
-      "feed_rank": 8,
+      "feed_rank": 11,
       "url": "https://www.20minutes.fr/societe/4270551-20261216-pierre-palmade-brise-silence-veut-demander-pardon-publiquement-victimes?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T18:17:38+00:00",
       "category": "Société",
@@ -4495,7 +4520,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "28e7bc7d53a3",
@@ -4800,7 +4825,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "8eb1a02bf60f",
@@ -5095,21 +5120,19 @@
       "title": "Vers une interdiction des réseaux sociaux aux moins de 15 ans dès le 1er avril",
       "summary": "<p>L’interdiction des réseaux sociaux aux moins de 15 ans pourrait entrer en vigueur en France dès le 1er avril 2027, a annoncé l’Elysée mercredi. Les adolescents de 13 et 14 ans pourraient toutefois bénéficier d’une dérogation avec l’accord de leurs parents. Aucune exception ne serait accordée aux moins de 13 ans.</p><p>Le projet de loi sera présenté…",
       "source": "20 Minutes",
-      "feed_rank": 12,
+      "feed_rank": 15,
       "url": "https://www.20minutes.fr/societe/4270549-20261216-vers-interdiction-reseaux-sociaux-moins-15-ans-1er-avril?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T17:43:51+00:00",
       "category": "Médias & communication",
       "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « Vers une interdiction des réseaux sociaux aux moins de 15 ans dès le 1er avril ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "L'Opinion",
         "Libération",
         "Sud Ouest",
         "20 Minutes"
       ],
-      "coverage_count": 6,
-      "mention_count": 6
+      "coverage_count": 4,
+      "mention_count": 4
     },
     {
       "id": "a515eddb7d7e",
@@ -5270,7 +5293,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "3d5d027d9038",
@@ -5431,7 +5454,7 @@
         "Sud Ouest"
       ],
       "coverage_count": 2,
-      "mention_count": 3
+      "mention_count": 4
     },
     {
       "id": "1fd433fea6a5",
@@ -5535,7 +5558,7 @@
       "title": "« Les codes sociaux ont changé »… Pourquoi les Français divorcent-ils de moins en moins ?",
       "summary": "<p>Les Français auraient-ils tous trouvé leur âme-sœur ? Dans son dernier rapport annuel sur la situation démographique de la France, l’institut national d’études démographiques (Ined) évoque une baisse de 9 % du nombre de divorces entre 2016 et 2024. En parallèle, le nombre de mariages a légèrement augmenté en 2023 et en 2024, mais reste bien inférieur…",
       "source": "20 Minutes",
-      "feed_rank": 2,
+      "feed_rank": 8,
       "url": "https://www.20minutes.fr/societe/4270451-20261216-codes-sociaux-change-pourquoi-francais-divorcent-moins-moins?at_medium=display&at_campaign=149",
       "published_at": "2026-12-16T17:24:43+00:00",
       "category": "Société",
@@ -5595,6 +5618,22 @@
       "mention_count": 1
     },
     {
+      "id": "401709c26c79",
+      "title": "Israël : Casques bleus tués, frappe accidentelle, « regrets »… Que s’est-il passé dans le sud de la Syrie ?",
+      "summary": "<p>Une « erreur » qui a coûté la vie à quatre casques bleus, selon un nouveau bilan. L’armée israélienne a reconnu ce mercredi avoir touché une installation de l’ONU par un tir d’artillerie dans le <a href=\"https://www.20minutes.fr/monde/syrie/4163868-20250716-syrie-frappes-israeliennes-minorite-druze-pourquoi-enorme-regain-tensions\">sud de la Syrie</a>.…",
+      "source": "20 Minutes",
+      "feed_rank": 14,
+      "url": "https://www.20minutes.fr/monde/syrie/4270514-20261216-israel-casques-bleus-tues-frappe-accidentelle-regrets-passe-sud-syrie?at_medium=display&at_campaign=149",
+      "published_at": "2026-12-16T17:21:46+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Israël : Casques bleus tués, frappe accidentelle, « regrets »… Que s’est-il passé dans le sud de la Syrie ? ».",
+      "coverage_sources": [
+        "20 Minutes"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "5c631d2bc81b",
       "title": "Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau",
       "summary": "Le nucléaire devra davantage anticiper les tensions sur la ressource en eau. Dans un rapport publié le 16 décembre, le Haut-commissariat à la stratégie et au plan ( HCSP ) estime que le changement climatique ne rend pas impossible l'implantation de nouveaux réacteurs EPR2 en bord de rivière ; mais il appelle à une « exigence accrue d'anticipation,…",
@@ -5606,56 +5645,6 @@
       "communication_angle": "Cette évolution autour de l'énergie confronte innovation, coût, usages et impact écologique. Elle fournit un cas utile pour communiquer sur une transition sans simplifier les arbitrages, en présentant les bénéfices, les limites et les preuves disponibles. Sujet suivi : « Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau ».",
       "coverage_sources": [
         "Reporterre"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "f5831eeccbde",
-      "title": "Hommage à Ginette Kolinka : la normalisation du RN à marche forcée ?",
-      "summary": "Malgré la volonté de la famille de Ginette Kolinka, le RN assistera à l'hommage national rendu à la rescapée d'Auschwitz. Que cherche le parti de Marine Le Pen ? Quinze ans après son arrivée à sa tête, la dédiabolisation se heurte-t-elle toujours à la question de l'antisémitisme ?",
-      "source": "France Culture",
-      "feed_rank": 3,
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/hommage-a-ginette-kolinka-l-impossible-normalisation-du-rn-9261549",
-      "published_at": "2026-12-16T17:20:00+00:00",
-      "category": "Politique",
-      "communication_angle": "Cette décision ou prise de position influe sur le débat public. Le communicant doit identifier les publics touchés, séparer annonce et mesure effective et anticiper les questions qui pourraient émerger. Pour travailler ce cas, partez du sujet précis — « Hommage à Ginette Kolinka : la normalisation du RN à marche forcée ? » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "France Culture",
-        "Sud Ouest",
-        "La Croix"
-      ],
-      "coverage_count": 3,
-      "mention_count": 3
-    },
-    {
-      "id": "ef8f2ffad1f1",
-      "title": "Ebola en RDC : la mode comme outil de sensibilisation",
-      "summary": "🇨🇩 À Goma, la Kivu Fashion Week célèbre la mode sous le signe de la paix et du patrimoine. Pour sa 5e édition, l'événement met aussi en lumière la sensibilisation à la lutte contre Ebola.",
-      "source": "France 24",
-      "feed_rank": 18,
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation",
-      "published_at": "2026-12-16T17:19:54+00:00",
-      "category": "Société",
-      "communication_angle": "Un sujet littéraire est aussi une histoire de prescription et de conversation culturelle. Il permet d'étudier comment critiques, prix, libraires et communautés contribuent à la visibilité d'une œuvre, sans réduire sa valeur au seul nombre de ventes. Sujet suivi : « Ebola en RDC : la mode comme outil de sensibilisation ».",
-      "coverage_sources": [
-        "France 24"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "daca94d618b0",
-      "title": "« Moi-même, je ne me pardonne pas » : trois ans après la violente collision qu’il a provoquée, Pierre Palmade sort du silence",
-      "summary": "Trois ans après le grave accident de la route qu’il a provoqué sous l’empire de stupéfiants, l’humoriste a exprimé publiquement sa « culpabilité » après avoir notamment purgé une partie de sa peine au",
-      "source": "Sud Ouest",
-      "feed_rank": 18,
-      "url": "https://www.sudouest.fr/faits-divers/moi-meme-je-ne-me-pardonne-pas-trois-ans-apres-la-violente-collision-qu-il-a-provoquee-pierre-palmade-sort-du-silence-31945090.php",
-      "published_at": "2026-12-16T17:19:52+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « « Moi-même, je ne me pardonne pas » : trois ans après la violente collision qu’il a provoquée, Pierre Palmade sort du silence » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Sud Ouest"
       ],
       "coverage_count": 1,
       "mention_count": 1
