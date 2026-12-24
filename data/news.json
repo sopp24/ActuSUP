@@ -1,23 +1,28 @@
 {
-  "last_updated": "2026-12-24T22:47:33.485074+00:00",
-  "last_attempt": "2026-12-24T22:47:33.485074+00:00",
+  "last_updated": "2026-12-24T23:41:39.295925+00:00",
+  "last_attempt": "2026-12-24T23:41:39.295925+00:00",
   "timezone": "UTC; affichage en heure de Paris dans le navigateur",
   "article_count": 300,
-  "raw_article_count": 856,
-  "unique_story_count": 724,
+  "raw_article_count": 792,
+  "unique_story_count": 712,
   "sources_configured": 46,
   "sources_with_errors": [
+    "Franceinfo (TV)",
+    "France 24",
+    "RFI",
     "Actu.fr",
     "Les Échos",
+    "Ouest-France",
     "La Voix du Nord",
     "Le Point",
     "L'Obs",
+    "France Info (Radio)",
     "Reporterre"
   ],
-  "note": "Certains flux n’ont pas répondu lors de cette collecte : Actu.fr, Les Échos, La Voix du Nord, Le Point, L'Obs, Reporterre. La sélection peut donc être incomplète.",
-  "featured_window_start": "2026-11-24T22:47:33.485074+00:00",
-  "featured_window_end": "2026-12-24T22:47:33.485074+00:00",
-  "featured_pool_count": 855,
+  "note": "Certains flux n’ont pas répondu lors de cette collecte : Franceinfo (TV), France 24, RFI, Actu.fr, Les Échos, Ouest-France, La Voix du Nord, Le Point, L'Obs, France Info (Radio), Reporterre. La sélection peut donc être incomplète.",
+  "featured_window_start": "2026-11-24T23:41:39.295925+00:00",
+  "featured_window_end": "2026-12-24T23:41:39.295925+00:00",
+  "featured_pool_count": 791,
   "featured_story_count": 360,
   "featured_sources_count": 38,
   "featured_ranking_method": "importance sur 30 jours : médias distincts (pondérés) qui relaient la même histoire, persistance sur plusieurs jours, volume d'articles, présence en tête des flux, signaux éditoriaux, fraîcheur douce ; contenus de confort ou promotionnels écartés et diversité des sujets imposée",
@@ -60,7 +65,7 @@
       ],
       "coverage_count": 25,
       "mention_count": 169,
-      "importance_score": 31.268,
+      "importance_score": 31.242,
       "latest_coverage_at": "2026-12-23T05:36:20+00:00",
       "first_coverage_at": "2026-11-30T17:32:24+00:00",
       "active_days": 23,
@@ -98,7 +103,7 @@
       ],
       "coverage_count": 19,
       "mention_count": 105,
-      "importance_score": 29.346,
+      "importance_score": 29.321,
       "latest_coverage_at": "2026-12-24T16:12:16+00:00",
       "first_coverage_at": "2026-12-01T05:38:49+00:00",
       "active_days": 18,
@@ -138,7 +143,7 @@
       ],
       "coverage_count": 21,
       "mention_count": 67,
-      "importance_score": 28.682,
+      "importance_score": 28.658,
       "latest_coverage_at": "2026-12-23T17:05:00+00:00",
       "first_coverage_at": "2026-12-12T05:58:04+00:00",
       "active_days": 11,
@@ -181,7 +186,7 @@
       ],
       "coverage_count": 24,
       "mention_count": 42,
-      "importance_score": 26.631,
+      "importance_score": 26.608,
       "latest_coverage_at": "2026-12-24T11:39:23+00:00",
       "first_coverage_at": "2026-11-26T16:35:44+00:00",
       "active_days": 21,
@@ -227,7 +232,7 @@
       ],
       "coverage_count": 27,
       "mention_count": 147,
-      "importance_score": 30.875,
+      "importance_score": 30.849,
       "latest_coverage_at": "2026-12-24T16:49:59+00:00",
       "first_coverage_at": "2026-12-01T09:24:05+00:00",
       "active_days": 20,
@@ -274,7 +279,7 @@
       ],
       "coverage_count": 28,
       "mention_count": 122,
-      "importance_score": 25.58,
+      "importance_score": 25.563,
       "latest_coverage_at": "2026-12-17T17:11:32+00:00",
       "first_coverage_at": "2026-11-30T18:57:08+00:00",
       "active_days": 15,
@@ -314,7 +319,7 @@
       ],
       "coverage_count": 21,
       "mention_count": 70,
-      "importance_score": 24.862,
+      "importance_score": 24.845,
       "latest_coverage_at": "2026-12-18T07:25:35+00:00",
       "first_coverage_at": "2026-12-06T16:12:47+00:00",
       "active_days": 11,
@@ -351,7 +356,7 @@
       ],
       "coverage_count": 18,
       "mention_count": 71,
-      "importance_score": 27.581,
+      "importance_score": 27.558,
       "latest_coverage_at": "2026-12-24T11:01:09+00:00",
       "first_coverage_at": "2026-12-01T20:22:13+00:00",
       "active_days": 19,
@@ -387,7 +392,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 22,
-      "importance_score": 23.591,
+      "importance_score": 23.572,
       "latest_coverage_at": "2026-12-22T11:33:17+00:00",
       "first_coverage_at": "2026-12-07T22:48:51+00:00",
       "active_days": 10,
@@ -430,7 +435,7 @@
       ],
       "coverage_count": 24,
       "mention_count": 72,
-      "importance_score": 26.458,
+      "importance_score": 26.436,
       "latest_coverage_at": "2026-12-24T17:02:30+00:00",
       "first_coverage_at": "2026-12-23T01:51:26+00:00",
       "active_days": 2,
@@ -475,7 +480,7 @@
       ],
       "coverage_count": 26,
       "mention_count": 132,
-      "importance_score": 30.506,
+      "importance_score": 30.479,
       "latest_coverage_at": "2026-12-24T12:11:53+00:00",
       "first_coverage_at": "2026-12-02T10:11:20+00:00",
       "active_days": 23,
@@ -512,7 +517,7 @@
       ],
       "coverage_count": 18,
       "mention_count": 38,
-      "importance_score": 21.305,
+      "importance_score": 21.291,
       "latest_coverage_at": "2026-12-17T16:41:22+00:00",
       "first_coverage_at": "2026-12-03T18:16:33+00:00",
       "active_days": 12,
@@ -555,7 +560,7 @@
       ],
       "coverage_count": 24,
       "mention_count": 97,
-      "importance_score": 24.373,
+      "importance_score": 24.356,
       "latest_coverage_at": "2026-12-17T20:00:00+00:00",
       "first_coverage_at": "2026-12-09T19:34:00+00:00",
       "active_days": 9,
@@ -589,7 +594,7 @@
       ],
       "coverage_count": 15,
       "mention_count": 26,
-      "importance_score": 20.946,
+      "importance_score": 20.931,
       "latest_coverage_at": "2026-12-20T05:47:00+00:00",
       "first_coverage_at": "2026-12-19T08:57:08+00:00",
       "active_days": 2,
@@ -624,7 +629,7 @@
       ],
       "coverage_count": 16,
       "mention_count": 29,
-      "importance_score": 23.39,
+      "importance_score": 23.37,
       "latest_coverage_at": "2026-12-24T15:14:29+00:00",
       "first_coverage_at": "2026-12-21T12:57:56+00:00",
       "active_days": 4,
@@ -666,7 +671,7 @@
       ],
       "coverage_count": 23,
       "mention_count": 113,
-      "importance_score": 29.931,
+      "importance_score": 29.907,
       "latest_coverage_at": "2026-12-23T06:45:16+00:00",
       "first_coverage_at": "2026-11-30T09:41:06+00:00",
       "active_days": 21,
@@ -694,7 +699,7 @@
       ],
       "coverage_count": 9,
       "mention_count": 13,
-      "importance_score": 20.826,
+      "importance_score": 20.808,
       "latest_coverage_at": "2026-12-24T09:40:54+00:00",
       "first_coverage_at": "2026-12-19T06:15:50+00:00",
       "active_days": 4,
@@ -732,7 +737,7 @@
       ],
       "coverage_count": 19,
       "mention_count": 42,
-      "importance_score": 23.884,
+      "importance_score": 23.864,
       "latest_coverage_at": "2026-12-23T18:56:05+00:00",
       "first_coverage_at": "2026-12-18T08:38:47+00:00",
       "active_days": 4,
@@ -770,7 +775,7 @@
       ],
       "coverage_count": 19,
       "mention_count": 24,
-      "importance_score": 23.747,
+      "importance_score": 23.727,
       "latest_coverage_at": "2026-12-23T11:28:52+00:00",
       "first_coverage_at": "2026-12-22T10:12:08+00:00",
       "active_days": 2,
@@ -801,7 +806,7 @@
       ],
       "coverage_count": 12,
       "mention_count": 32,
-      "importance_score": 20.349,
+      "importance_score": 20.333,
       "latest_coverage_at": "2026-12-22T08:52:07+00:00",
       "first_coverage_at": "2026-12-18T15:30:04+00:00",
       "active_days": 4,
@@ -809,6 +814,119 @@
     }
   ],
   "articles": [
+    {
+      "id": "849872bb32ef",
+      "title": "« À l’insu de tous » : Léon XIV raconte la nuit de Noël",
+      "summary": "Dans son homélie de la nuit de Noël, jeudi 24 décembre à Saint-Pierre, le pape a voyagé dans l’histoire, de la Jérusalem d’Isaïe à l’année 1964, pour rappeler aux hommes qu’ils ne sont « plus seuls ».",
+      "source": "La Croix",
+      "feed_rank": 1,
+      "url": "https://www.la-croix.com/religion/a-l-insu-de-tous-leon-xiv-raconte-la-nuit-de-noel-20261224",
+      "published_at": "2026-12-24T23:30:36+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « « À l’insu de tous » : Léon XIV raconte la nuit de Noël » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "La Croix"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "5f6beebc40b7",
+      "title": "Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo)",
+      "summary": "Le combattant franco-camerounais Cédric Doumbè a battu Jake Paul, son adversaire américain, ce jeudi 24 décembre à Dubaï, en lui assénant un impressionnant KO. La définition de gagner avec la manière. Cédric Doumbè, combattant franco-camerounais de MMA (arts martiaux mixtes) a corrigé l'Américain Jake Paul, en boxe anglaise, dans un combat très attendu…",
+      "source": "CNews",
+      "feed_rank": 1,
+      "url": "https://www.cnews.fr/sport/2026-12-25/boxe-cedric-doumbe-met-ko-jake-paul-et-remporte-son-combat-video-1978408",
+      "published_at": "2026-12-24T23:17:32+00:00",
+      "category": "Médias & communication",
+      "communication_angle": "Cette actualité touche à la diffusion des messages et à la confiance dans les canaux. Elle invite à penser transparence, responsabilité éditoriale et adéquation entre canal, message et public. Pour travailler ce cas, partez du sujet précis — « Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo) » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "CNews"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "9e2f51d6360a",
+      "title": "Surprise à Dubaï : Cédric Doumbé éteint Jake Paul par KO",
+      "summary": "D'un crochet du gauche fulgurant, l'ancien champion de kickboxing Cédric Doumbé a renvoyé l'influenceur boxeur Jake Paul à ses chères études, jeudi à Dubaï.",
+      "source": "Paris Match",
+      "feed_rank": 1,
+      "url": "https://www.parismatch.com/surprise-dubai-cedric-doumbe-eteint-jake-paul-par-ko-6AMb1t9fNe8MkJmHaaREBK",
+      "published_at": "2026-12-24T23:14:31+00:00",
+      "category": "Médias & communication",
+      "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « Surprise à Dubaï : Cédric Doumbé éteint Jake Paul par KO ».",
+      "coverage_sources": [
+        "Paris Match"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "1f10dd5b2a18",
+      "title": "Religion. Léon XIV appelle à « la paix de Noël » sur toute la terre, de Bethléem à l'Ukraine",
+      "summary": "Léon XIV a prié jeudi soir pour « la paix de Noël », tandis que Bethléem retrouvait un peu d'affluence et que la trêve tenait globalement en Ukraine.",
+      "source": "Le Dauphiné Libéré",
+      "feed_rank": 11,
+      "url": "https://www.ledauphine.com/societe/2026/12/25/leon-xiv-appelle-a-la-paix-de-noel-sur-toute-la-terre-de-bethleem-a-l-ukraine",
+      "published_at": "2026-12-24T23:14:00+00:00",
+      "category": "International",
+      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Religion. Léon XIV appelle à « la paix de Noël » sur toute la terre, de Bethléem à l'Ukraine ».",
+      "coverage_sources": [
+        "Le Dauphiné Libéré"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "e3150c1182bc",
+      "title": "Le Père Noël autorisé par la préfecture de police à survoler Paris ce soir !",
+      "summary": "Le Père Noël est officiellement autorisé à survoler Paris dans la nuit de jeudi 24 à vendredi 25 décembre, selon un arrêté humoristique publié par la préfecture de police. Ce document parodique accorde à son traîneau immatriculé \"DUPA 2026\" et tiré par neuf rennes une dérogation exceptionnelle entre 23h et 5h du matin. Le texte précise que les haltes sur…",
+      "source": "BFMTV",
+      "feed_rank": 1,
+      "url": "https://www.bfmtv.com/societe/insolite/video-le-pere-noel-autorise-par-la-prefecture-de-police-a-survoler-paris-ce-soir_VN-202612240561.html",
+      "published_at": "2026-12-24T23:12:29+00:00",
+      "category": "Société",
+      "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « Le Père Noël autorisé par la préfecture de police à survoler Paris ce soir ! ».",
+      "coverage_sources": [
+        "BFMTV",
+        "CNews"
+      ],
+      "coverage_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "ffe8ec0a2e6c",
+      "title": "Finlande : un engin volant venu de Russie abattu - 24/12",
+      "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
+      "source": "BFMTV",
+      "feed_rank": 2,
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-finlande-un-engin-volant-venu-de-russie-abattu-24-12_VN-202612240559.html",
+      "published_at": "2026-12-24T23:07:11+00:00",
+      "category": "International",
+      "communication_angle": "Le contexte international change la manière dont un événement est interprété selon les pays et les publics. Les communicants doivent vérifier les faits, donner les repères utiles et tenir compte des sensibilités locales. Pour travailler ce cas, partez du sujet précis — « Finlande : un engin volant venu de Russie abattu - 24/12 » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "BFMTV"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "aeffb9e8073e",
+      "title": "Explosion en Serbie: une enquête du New York Times relance la thèse de l'implication russe dans l'explosion",
+      "summary": "Le bilan de l’explosion survenue dans une usine d’explosifs près de Belgrade dans la nuit du 11 au 12 décembre s’est alourdi à au moins 20 morts. Alors que le New York Times a révélé que, d’après le renseignement américain, ce sont les services secrets russes qui seraient à l’origine de l’explosion, la Russie a démenti fermement.",
+      "source": "BFMTV",
+      "feed_rank": 5,
+      "url": "https://www.bfmtv.com/international/asie/russie/video-explosion-en-serbie-une-enquete-du-new-york-times-relance-la-these-de-l-implication-russe-dans-l-explosion_VN-202612240554.html",
+      "published_at": "2026-12-24T22:57:56+00:00",
+      "category": "Société",
+      "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « Explosion en Serbie: une enquête du New York Times relance la thèse de l'implication russe dans l'explosion ».",
+      "coverage_sources": [
+        "BFMTV"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
     {
       "id": "40c75525d6a2",
       "title": "En RDC, des patients et des soignants fuient les combats dans le Sud-Kivu, selon Médecin sans frontières",
@@ -844,6 +962,27 @@
       "mention_count": 3
     },
     {
+      "id": "2d635de734e5",
+      "title": "L'accès au site de télépaiement des contraventions suspendu en raison d'une cyberattaque suspectée",
+      "summary": "L'accès au site de télépaiement des contraventions est suspendu ce jeudi soir, après une suspicion de cyberattaque. Une coïncidence qui prête à sourire. En ce jeudi 24 décembre, veille de Noël, le service de télépaiement des contraventions (Antai) a été momentanément suspendu, à la suite d'une suspicion de cyberattaque, a appris jeudi l'AFP auprès du…",
+      "source": "CNews",
+      "feed_rank": 2,
+      "url": "https://www.cnews.fr/france/2026-12-24/lacces-au-site-de-telepaiement-des-contraventions-suspendu-en-raison-dune",
+      "published_at": "2026-12-24T22:36:39+00:00",
+      "category": "Sciences & tech",
+      "communication_angle": "Au-delà de l'incident technique, une cyberattaque devient un test de confiance. La communication doit expliquer ce qui est établi, ce qui est encore vérifié, qui est concerné et quelles mesures sont prises, avec des mises à jour régulières plutôt que des assurances prématurées. Sujet suivi : « L'accès au site de télépaiement des contraventions suspendu en raison d'une cyberattaque suspectée ».",
+      "coverage_sources": [
+        "Le Figaro",
+        "TF1 Info (TF1 / LCI)",
+        "BFMTV",
+        "CNews",
+        "Sud Ouest",
+        "20 Minutes"
+      ],
+      "coverage_count": 6,
+      "mention_count": 6
+    },
+    {
       "id": "42f07d8dcd28",
       "title": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
       "summary": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que l’accord était « respecté par les deux parties » malgré quelques «…",
@@ -854,23 +993,17 @@
       "category": "International",
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "Le Monde",
-        "RFI",
-        "Euronews",
-        "France Culture",
-        "Libération"
+        "Le Monde"
       ],
-      "coverage_count": 7,
-      "mention_count": 8
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "de521f58bcd4",
       "title": "\"Nous allons bien\": le récit de quatre soldats ukrainiens coupés du monde pendant 320 jours",
       "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".",
       "source": "BFMTV",
-      "feed_rank": 2,
+      "feed_rank": 8,
       "url": "https://www.bfmtv.com/international/asie/russie/video-nous-allons-bien-le-recit-de-quatre-soldats-ukrainiens-coupes-du-monde-pendant-320-jours_VN-202612240550.html",
       "published_at": "2026-12-24T22:34:53+00:00",
       "category": "International",
@@ -886,7 +1019,7 @@
       "title": "Sapin sucré et chants traditionnels : les célébrations de Noël à travers le monde",
       "summary": "Les célébrations de Noël ont commencé ce jeudi soir. Leur coup d'envoi a été donné à Bethléem où, selon la tradition, Jésus est né. En Ukraine, le réveillon s'est ouvert alors que Moscou et Kiev ont conclu une trêve de 48 heures.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.tf1info.fr/international/en-images-sapin-sucre-et-chants-traditionnels-les-celebrations-de-noel-a-travers-le-monde-24-et-25-decembre-2026-2484713.html",
       "published_at": "2026-12-24T22:32:26+00:00",
       "category": "International",
@@ -902,22 +1035,19 @@
       "title": "Deux personnes meurent noyées près de Lorient",
       "summary": "Un jeune homme de 25 ans qui se promenait avec sa famille sur la plage des Kaolins à Ploemeur, s'est jeté à l'eau pour porter secours à une femme d'une quarantaine d'années qui a été happée par une vague. Les deux personnes sont mortes, après d'importants moyens mis en place pour les secourir.",
       "source": "BFMTV",
-      "feed_rank": 3,
+      "feed_rank": 9,
       "url": "https://rmc.bfmtv.com/actualites/police-justice/faits-divers/deux-personnes-meurent-noyees-pres-de-lorient_AD-202612240549.html",
       "published_at": "2026-12-24T22:31:46+00:00",
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Deux personnes meurent noyées près de Lorient » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "Le Figaro",
         "BFMTV",
         "RMC",
-        "Sud Ouest",
-        "Le Dauphiné Libéré"
+        "Sud Ouest"
       ],
-      "coverage_count": 7,
-      "mention_count": 7
+      "coverage_count": 4,
+      "mention_count": 4
     },
     {
       "id": "bbc0e43d730b",
@@ -930,17 +1060,20 @@
       "category": "International",
       "communication_angle": "Le contexte international change la manière dont un événement est interprété selon les pays et les publics. Les communicants doivent vérifier les faits, donner les repères utiles et tenir compte des sensibilités locales. Pour travailler ce cas, partez du sujet précis — « Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "Le Figaro"
+        "France Info (Radio)",
+        "Franceinfo (TV)",
+        "Le Figaro",
+        "BFMTV"
       ],
-      "coverage_count": 1,
-      "mention_count": 1
+      "coverage_count": 4,
+      "mention_count": 3
     },
     {
       "id": "ce2244190a1a",
       "title": "Trêve temporaire entre la Russie et l'Ukraine: \"Pour l'instant ça tient, mais pas dans toutes les villes\", observe Marianne Babich, conseillère en communication franco-ukrainienne",
       "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".",
       "source": "BFMTV",
-      "feed_rank": 5,
+      "feed_rank": 11,
       "url": "https://www.bfmtv.com/international/asie/russie/video-treve-temporaire-entre-la-russie-et-l-ukraine-pour-l-instant-ca-tient-mais-pas-dans-toutes-les-villes-observe-marianne-babich-conseillere-en-communication-franco-ukrainienne_VN-202612240546.html",
       "published_at": "2026-12-24T22:21:00+00:00",
       "category": "International",
@@ -949,14 +1082,14 @@
         "BFMTV"
       ],
       "coverage_count": 1,
-      "mention_count": 3
+      "mention_count": 4
     },
     {
       "id": "e5f6e1a76ab7",
       "title": "\"On va essayer de fêter Noël du mieux qu'on peut\" : un réveillon au travail pour les pompiers, les soignants et les forces de l'ordre",
       "summary": "Pendant que les familles se retrouvent pour Noël, les secours et les forces de l'ordre restent mobilisés. Une équipe du 20H de TF1 est allée à leur rencontre.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.tf1info.fr/societe/video-on-va-essayer-de-feter-noel-du-mieux-qu-on-peut-un-reveillon-au-travail-pour-les-pompiers-les-soignants-et-les-forces-de-l-ordre-2484686.html",
       "published_at": "2026-12-24T22:18:05+00:00",
       "category": "Société",
@@ -972,48 +1105,40 @@
       "title": "Venezuela : 34.800 morts lors du double séisme survenu en juin, selon une étude probabiliste",
       "summary": "Alors que le bilan initial du double séisme du 24 juin dénombrait 6.500 morts au Venezuela, une étude privée révèle qu'il s'élève en réalité à près de 35.000 morts. Un bilan humain catastrophique. Le double séisme du 24 juin au Venezuela a fait quelque 35.000 morts selon une étude du consultant privé Anova, alors que le bilan officiel faisait état de…",
       "source": "CNews",
-      "feed_rank": 1,
+      "feed_rank": 3,
       "url": "https://www.cnews.fr/monde/2026-12-24/venezuela-34800-morts-lors-du-double-seisme-survenu-en-juin-selon-une-etude",
       "published_at": "2026-12-24T22:02:49+00:00",
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Venezuela : 34.800 morts lors du double séisme survenu en juin, selon une étude probabiliste » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "CNews",
         "Sud Ouest"
       ],
-      "coverage_count": 4,
-      "mention_count": 4
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
-      "id": "0d740746e5c8",
-      "title": "Cyberattaque : Le service de paiement en ligne des contraventions suspendu",
-      "summary": "<p>Les automobilistes qui souhaitent régler leurs contraventions vont devoir se passer du paiement en ligne. Le ministère de l’Intérieur a confirmé ce jeudi la suspension temporaire du service de télépaiement de l’Antai en raison d’une suspicion de cyberattaque.</p><p>En attendant son rétablissement, les usagers peuvent notamment régler leurs <a…",
-      "source": "20 Minutes",
-      "feed_rank": 3,
-      "url": "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu?at_medium=display&at_campaign=149",
-      "published_at": "2026-12-24T21:54:20+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "Au-delà de l'incident technique, une cyberattaque devient un test de confiance. La communication doit expliquer ce qui est établi, ce qui est encore vérifié, qui est concerné et quelles mesures sont prises, avec des mises à jour régulières plutôt que des assurances prématurées. Sujet suivi : « Cyberattaque : Le service de paiement en ligne des contraventions suspendu ».",
+      "id": "160713585cdc",
+      "title": "Morbihan. Drame sur une plage près de Lorient : deux morts, dont un jeune homme parti au secours d'une promeneuse",
+      "summary": "Une femme emportée par une vague sur une plage de Ploemeur et un promeneur de 25 ans qui s'était jeté à l'eau pour la secourir sont morts jeudi.",
+      "source": "Le Dauphiné Libéré",
+      "feed_rank": 2,
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/drame-sur-une-plage-pres-de-lorient-deux-morts-dont-un-jeune-homme-parti-au-secours-d-une-promeneuse",
+      "published_at": "2026-12-24T21:59:00+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Morbihan. Drame sur une plage près de Lorient : deux morts, dont un jeune homme parti au secours d'une promeneuse » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "Le Figaro",
-        "TF1 Info (TF1 / LCI)",
-        "BFMTV",
-        "Sud Ouest",
-        "20 Minutes"
+        "Le Dauphiné Libéré"
       ],
-      "coverage_count": 7,
-      "mention_count": 7
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "9a6138ab4567",
       "title": "5.700 vols touchés, des milliers de foyers sans électricité... Une impressionnante tempête frappe les États-Unis à Noël",
       "summary": "Une importante tempête hivernale frappe actuellement les États-Unis, perturbant les festivités de fin d'année.",
       "source": "BFMTV",
-      "feed_rank": 7,
+      "feed_rank": 13,
       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/5-700-vols-touches-des-milliers-de-foyers-sans-electricite-une-impressionnante-tempete-frappe-les-etats-unis-a-noel_AV-202612240543.html",
       "published_at": "2026-12-24T21:54:20+00:00",
       "category": "International",
@@ -1045,7 +1170,7 @@
       "title": "Morbihan : une femme et un jeune promeneur qui tentait de la sauver meurent noyés",
       "summary": "La femme se promenait seule avec son chien sur la plage des Kaolins lorsqu'elle a été happée par une vague. Le jeune homme de 25 ans, lui, s'est jeté à l'eau pour lui porter secours. La marée était haute et le coefficient important.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.tf1info.fr/justice-faits-divers/morbihan-une-femme-meurt-et-un-jeune-promeneur-qui-tentait-de-la-sauver-meurent-noyes-2484712.html",
       "published_at": "2026-12-24T21:46:13+00:00",
       "category": "Société",
@@ -1061,7 +1186,7 @@
       "title": "Pyrénées : sur la trace des ours",
       "summary": "Dans les Pyrénées, l'ours reprend sa place. Mais c’'est un prédateur difficile à observer que son recensement est un jeu de piste. On en compte maintenant 130 dans tout le massif. C'est une bonne nouvelle pour la biodiversité, mais certains éleveurs et bergers ne le voient pas du même œil. Près de 350 ours dans ces montagnes, ce sont les prévisions du…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.tf1info.fr/environnement-ecologie/videos/video-pyrenees-sur-la-trace-des-ours-28947-2484711.html",
       "published_at": "2026-12-24T21:35:11+00:00",
       "category": "Politique",
@@ -1088,24 +1213,23 @@
         "RFI"
       ],
       "coverage_count": 3,
-      "mention_count": 3
+      "mention_count": 1
     },
     {
       "id": "9a51205c9788",
       "title": "Une évolution favorable: alerte cyclonique levée face à l'approche de la dépression Zita en Polynésie française",
       "summary": "À l'approche de la dépression Zita, attendue dans la nuit du jeudi 24 au vendredi 25 décembre sur les îles du Vent, en Polynésie française, les alertes cycloniques ont été levées. L'évolution de la situation est jugée favorable par les services de l'État.",
       "source": "BFMTV",
-      "feed_rank": 8,
+      "feed_rank": 14,
       "url": "https://www.bfmtv.com/outre-mer/une-evolution-favorable-alerte-cyclonique-levee-face-a-l-approche-de-la-depression-zita-en-polynesie-francaise_AN-202612240540.html",
       "published_at": "2026-12-24T21:32:50+00:00",
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Une évolution favorable: alerte cyclonique levée face à l'approche de la dépression Zita en Polynésie française » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "BFMTV",
-        "Ouest-France"
+        "BFMTV"
       ],
-      "coverage_count": 2,
-      "mention_count": 2
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "36510b93ab8a",
@@ -1122,14 +1246,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "f3628983c755",
       "title": "Une météo douce pour Noël avant le retour de la pluie : les prévisions pour la fin de la semaine",
       "summary": "Météo-France prévoit un temps calme et sec pour ce vendredi 25 décembre. Les maximales dépasseront les deux chiffres, avec jusqu'à 23 degrés attendus dans le Roussillon. La pluie et la neige feront leur retour dès samedi soir.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.tf1info.fr/meteo/meteo-france-une-meteo-douce-pour-noel-avant-le-retour-de-la-pluie-les-previsions-pour-la-fin-de-la-semaine-2484700.html",
       "published_at": "2026-12-24T21:28:32+00:00",
       "category": "Environnement",
@@ -1145,7 +1269,7 @@
       "title": "Paralysé par la grève, l'Opéra de Paris n'assurera pas ses spectacles des 24 et 25 décembre",
       "summary": "Une partie du personnel de l'Opéra national de Paris est en grève lundi pour des revendications salariales, occasionnant une perturbation des représentations pour la neuvième journée en quatre semaines.",
       "source": "BFMTV",
-      "feed_rank": 9,
+      "feed_rank": 15,
       "url": "https://www.bfmtv.com/culture/spectacles-expositions/paralyse-par-la-greve-l-opera-de-paris-n-assurera-pas-ses-spectacles-des-24-et-25-decembre_AD-202612240537.html",
       "published_at": "2026-12-24T21:26:04+00:00",
       "category": "Société",
@@ -1177,7 +1301,7 @@
       "title": "Père Noël : partout dans le monde, on voit rouge !",
       "summary": "Il a attendu ce moment toute l'année. D'après certaines informations, le père Noël a enfin décollé à bord de son traîneau et a entamé sa grande tournée. Si il a parfois l'esprit décalé, avec des activités en bord de mer ou des défilés en tracteur à la montagne, c'est sur les réseaux sociaux qu'il est le plus créatif cette année, à grand renfort…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 7,
+      "feed_rank": 8,
       "url": "https://www.tf1info.fr/culture/videos/video-pere-noel-partout-dans-le-monde-on-voit-rouge-25012-2484709.html",
       "published_at": "2026-12-24T21:25:11+00:00",
       "category": "International",
@@ -1189,11 +1313,27 @@
       "mention_count": 1
     },
     {
+      "id": "fef1125d6e7e",
+      "title": "Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux",
+      "summary": "Un homme de 33 ans, soupçonné d’avoir agressé des enfants en proférant des insultes racistes à Lisieux le 15 décembre, a été placé en détention provisoire. Le suspect est également mis en cause dans deux autres affaires à caractère raciste.",
+      "source": "Le Figaro",
+      "feed_rank": 5,
+      "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+      "published_at": "2026-12-24T21:21:01+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Le Figaro"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "4cca1f933f59",
       "title": "Naissance d'un requin-pyjama : c'est une première en France !",
       "summary": "Elle s'appelle Lindi. Une femelle requin-pyjama est née au Seaquarium du Grau-du-Roi, dans le Gard. Cet événement est une première dans l'Hexagone. Telle une sage-femme, un vétérinaire s'est assuré que le bébé se développait bien pendant huit mois. En attendant qu'elle grossisse, les visiteurs admirent déjà ses parents, originaires d'Afrique du Sud et…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.tf1info.fr/sciences-et-innovation/videos/video-naissance-d-un-requin-pyjama-c-est-une-premiere-en-france-48044-2484707.html",
       "published_at": "2026-12-24T21:20:16+00:00",
       "category": "Société",
@@ -1209,7 +1349,7 @@
       "title": "Foie gras : origine France pas garantie",
       "summary": "Le traditionnel foie gras fait partie des menus des fêtes de fin d'année. C'est une spécialité française. Mais êtes-vous certains de son origine ? Foie gras de toutes les saveurs au terroir bien mis en avant, les rayons des supermarchés débordent, France, Sud-Ouest, Gers ou même Gascogne. Produit en Hongrie, en Bulgarie ou même provenance inconnue,…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.tf1info.fr/conso/videos/video-foie-gras-origine-france-pas-garantie-39751-2484705.html",
       "published_at": "2026-12-24T21:10:16+00:00",
       "category": "Société",
@@ -1225,7 +1365,7 @@
       "title": "Noël 2026 : quels sont les marchés de Noël franciliens qui resteront ouverts après le 24 décembre ?",
       "summary": "Après Noël, la magie s'estompe peu à peu au fil des jours. Mais pour prolonger le plaisir encore un peu, plusieurs marchés de Noël resteront ouverts en Île-de-France. Le réveillon du 24 décembre, le repas du 25, les cadeaux, c'est ce qui fait, en grande partie, la magie de Noël. Mais pour certains, la nostalgie s'installe. Alors pour la gérer au mieux et…",
       "source": "CNews",
-      "feed_rank": 2,
+      "feed_rank": 4,
       "url": "https://www.cnews.fr/france/2026-12-24/noel-2026-quels-sont-les-marches-de-noel-franciliens-qui-resteront-ouverts-apres",
       "published_at": "2026-12-24T21:09:05+00:00",
       "category": "Économie",
@@ -1257,7 +1397,7 @@
       "title": "Litchi : le petit fruit qui a conquis nos tables",
       "summary": "Le litchi est devenu une star de Noël depuis une trentaine d’années. Les Français consomment entre 15 000 et 20 000 tonnes de ce petit fruit tropical, principalement pendant les fêtes de fin d’année. Cette saison, la production est en baisse, notamment en raison des conditions météorologiques pour la marchandise en provenance de La Réunion. Résultat :…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.tf1info.fr/conso/videos/video-litchi-le-petit-fruit-qui-a-conquis-nos-tables-94172-2484702.html",
       "published_at": "2026-12-24T21:05:11+00:00",
       "category": "Économie",
@@ -1299,14 +1439,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "4cdef68e7428",
       "title": "Écologique, économique, naturel, ce produit issu de plantes et de racines est un puissant allié naturel pour nettoyer votre maison",
       "summary": "Produit bien connu de nos aïeux, il a été oublié avec le temps. Le sel d'oseille est issu de plantes et de racines et possède de multiples utilisations. Il vous aide à nettoyer votre maison sans substances nocives pour l'environnement.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 12,
+      "feed_rank": 13,
       "url": "https://www.tf1info.fr/conso/sel-d-oseille-ce-produit-issu-de-plantes-et-de-racines-est-un-puissant-allie-naturel-pour-nettoyer-votre-maison-2268048.html",
       "published_at": "2026-12-24T21:00:54+00:00",
       "category": "Environnement",
@@ -1322,7 +1462,7 @@
       "title": "À chaque événement son agent de sécurité",
       "summary": "Les agents de sécurité privée ont fait leur apparition dans des lieux plus insolites. La France compte 300 000 agents, plus que les effectifs de la police et de la gendarmerie nationales réunis. Fête associative ou entrée des églises, leur présence rassure. Ils ne peuvent appréhender une personne que si le délit est puni de prison. Plus que les arts…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 13,
+      "feed_rank": 14,
       "url": "https://www.tf1info.fr/societe/videos/video-a-chaque-evenement-son-agent-de-securite-51412-2484699.html",
       "published_at": "2026-12-24T21:00:17+00:00",
       "category": "Société",
@@ -1338,7 +1478,7 @@
       "title": "Près de 20 °C dans le Sud : des températures d'avril à Noël !",
       "summary": "Il a fait beau ce jeudi 24 décembre dans le sud du pays. À Perpignan, le mercure a dépassé les 20 °C. À Sète, dans l'Hérault, 19 °C ont été affichés aujourd'hui, soit 5 °C au-dessus de la moyenne, ce qui contraste curieusement avec les guirlandes, les sapins décorés et autres bonnets du père Noël. D'autres viennent à confondre décembre et juillet. Paris…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.tf1info.fr/meteo/videos/video-pres-de-20-c-dans-le-sud-des-temperatures-d-avril-a-noel-2426-2484695.html",
       "published_at": "2026-12-24T20:50:17+00:00",
       "category": "Société",
@@ -1354,7 +1494,7 @@
       "title": "Barbelés, clôtures : des pièges dangereux en forêt",
       "summary": "À Toulouse, il y a quelques semaines, un mineur a perdu la vie en heurtant une chaîne qui lui barrait la route lors d'une sortie en quad. Depuis 2004, on recense 81 victimes de pièges tendus en pleine forêt, dont douze mortelles, toutes à moto ou en quad. Il est difficile d'identifier les auteurs. Certains obstacles sont installés délibérément pour…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.tf1info.fr/societe/videos/video-barbeles-clotures-des-pieges-dangereux-en-foret-9012-2484697.html",
       "published_at": "2026-12-24T20:50:16+00:00",
       "category": "Environnement",
@@ -1402,7 +1542,7 @@
       "title": "Changement des dates de la présidentielle: LFI évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euross",
       "summary": "Après le changement des dates de l'élection présidentielle, La France insoumise évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euros, indique une source du parti à BFMTV, confirmant une information de FranceInfo.",
       "source": "BFMTV",
-      "feed_rank": 11,
+      "feed_rank": 17,
       "url": "https://www.bfmtv.com/politique/la-france-insoumise/changement-des-dates-de-la-presidentielle-lfi-evalue-le-surcout-pour-sa-campagne-entre-1-4-million-et-2-millions-d-euross_AV-202612240528.html",
       "published_at": "2026-12-24T20:32:55+00:00",
       "category": "Politique",
@@ -1434,7 +1574,7 @@
       "title": "1 000 euros distribués pour chaque nouveau bébé !",
       "summary": "Mille euros pour l'arrivée d'un bébé, c'est ce que propose le maire de Dieuze, en Moselle, pour relancer la natalité dans sa commune. En quinze ans, la ville a perdu près d'un millier d'habitants. Et avec une population qui vieillit, 868 habitants ont plus de 65 ans. Cette prime à la naissance sera versée en trois fois, sous forme de bons d'achat : 200…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.tf1info.fr/initiatives-positives/videos/video-1-000-euros-distribues-pour-chaque-nouveau-bebe-92135-2484690.html",
       "published_at": "2026-12-24T20:30:17+00:00",
       "category": "Économie",
@@ -1446,11 +1586,27 @@
       "mention_count": 1
     },
     {
+      "id": "e14a6a5a5b09",
+      "title": "💶 Virements bancaires suspendus : prenez vos précautions !",
+      "summary": "Comme chaque année, les virements bancaires seront impossibles les 25 décembre et 1ᵉʳ janvier. Noël et le jour de l'An tombant un vendredi, le système de règlement des paiements sera ainsi fermé durant trois jours consécutifs, deux semaines de suite.",
+      "source": "TF1 Info (TF1 / LCI)",
+      "feed_rank": 18,
+      "url": "https://www.tf1info.fr/conso/videos/video-virements-bancaires-suspendus-prenez-vos-precautions-59253-2484692.html",
+      "published_at": "2026-12-24T20:30:08+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « 💶 Virements bancaires suspendus : prenez vos précautions ! » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "TF1 Info (TF1 / LCI)"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "07444e987586",
       "title": "États d'urgence, vols annulés, routes fermées… Une tempête hivernale s'abat sur les États-Unis et perturbe les fêtes de fin d'année",
       "summary": "Une puissante tempête traverse le nord des États-Unis.Près de 400 vols ont déjà été annulés à cette période de forte affluence.Plus de 120 000 foyers ont été privés d'électricité sur le territoire.",
       "source": "BFMTV",
-      "feed_rank": 12,
+      "feed_rank": 18,
       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-d-urgence-vols-annules-routes-fermees-une-tempete-hivernale-s-abat-sur-les-etats-unis-et-perturbe-les-fetes-de-fin-d-annee_VN-202612240524.html",
       "published_at": "2026-12-24T20:20:16+00:00",
       "category": "International",
@@ -1466,7 +1622,7 @@
       "title": "Guerre en Ukraine : pourquoi les décorations de Noël de Moscou, estimées à plus de 6 millions d'euros, font polémique",
       "summary": "Les décorations de Noël plongent la capitale russe de Moscou dans un univers féérique, bien loin de la réalité géopolitique du pays. Une situation qui interpelle de nombreux internautes. En pleine guerre contre l'Ukraine, la Russie ne s'est pas empêchée de dépenser une fortune pour s'offrir de magnifiques décorations de Noël à Moscou. 545,3 millions de…",
       "source": "CNews",
-      "feed_rank": 3,
+      "feed_rank": 5,
       "url": "https://www.cnews.fr/monde/2026-12-24/guerre-en-ukraine-pourquoi-les-decorations-de-noel-de-moscou-estimees-plus-de-6",
       "published_at": "2026-12-24T20:16:34+00:00",
       "category": "International",
@@ -1482,7 +1638,7 @@
       "title": "Guerre en Ukraine. Trêve de Noël : le cessez-le-feu globalement respecté, Moscou refuse de le prolonger",
       "summary": "Moscou et Kiev se rejettent des violations, mais la trêve de 48 heures tient dans l'ensemble. Le Kremlin n'envisage pas de la prolonger, malgré l'appel de Kiev.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/24/treve-de-noel-le-cessez-le-feu-globalement-respecte-moscou-refuse-de-le-prolonger",
       "published_at": "2026-12-24T20:16:00+00:00",
       "category": "International",
@@ -1498,7 +1654,7 @@
       "title": "Bébés défenestrés à Pantin : des dizaines de personnes réunies pour rendre hommage aux jumelles de 3 mois",
       "summary": "Des dizaines de personnes se sont rassemblées jeudi soir à Pantin, au lendemain de la défenestration de jumelles de trois mois. L'une des petites filles est décédée tandis que sa sœur reste hospitalisée en soins intensifs. Une aide psychologique a été mise en place par la ville.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 18,
+      "feed_rank": 19,
       "url": "https://www.tf1info.fr/justice-faits-divers/bebes-defenestres-a-pantin-des-dizaines-de-personnes-reunies-pour-rendre-hommage-aux-jumelles-de-3-mois-2484669.html",
       "published_at": "2026-12-24T20:15:50+00:00",
       "category": "Société",
@@ -1514,7 +1670,7 @@
       "title": "Même ce soir, ils seront au travail",
       "summary": "Ce jeudi 24 décembre au soir, vous n'êtes pas tous auprès de vos proches. Certains travaillent, et nous adressons une pensée à tous les Français qui veilleront sur nous durant ce réveillon. C'est le cas, par exemple, des pompiers de Paris, toujours prêts à intervenir, ou des équipes du CHRU de Nancy, qui font face à une charge accrue de patients. Dehors,…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 19,
+      "feed_rank": 20,
       "url": "https://www.tf1info.fr/societe/videos/video-meme-ce-soir-ils-seront-au-travail-92036-2484687.html",
       "published_at": "2026-12-24T20:15:16+00:00",
       "category": "Société",
@@ -1546,7 +1702,7 @@
       "title": "Dates de l'élection présidentielle modifiées: \"Pour les commerçants, d'avoir une tension comme ça, ça va être difficile\", explique Thierry Marx, ancien président de l'UMIH",
       "summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour.",
       "source": "BFMTV",
-      "feed_rank": 14,
+      "feed_rank": 20,
       "url": "https://www.bfmtv.com/societe/video-dates-de-l-election-presidentielle-modifiees-pour-les-commercants-d-avoir-une-tension-comme-ca-ca-va-etre-difficile-explique-thierry-marx-ancien-president-de-l-umih_VN-202612240517.html",
       "published_at": "2026-12-24T20:10:56+00:00",
       "category": "Politique",
@@ -1594,26 +1750,20 @@
       "title": "Cuba : Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire",
       "summary": "\"On ne sait pas, mais au cours des prochaines semaines on déterminera cela\", a déclaré le président américain. Des propos qui semblent écarter la perspective d'une intervention contre l'île avant la fin de l'année. Donald Trump a plusieurs fois évoqué la possibilité de \"prendre\" Cuba, que son gouvernement considère comme une menace pour la sécurité des…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 20,
+      "feed_rank": 21,
       "url": "https://www.tf1info.fr/international/cuba-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-2484680.html",
       "published_at": "2026-12-24T20:07:35+00:00",
       "category": "Politique",
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Cuba : Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "Le Monde",
-        "France 24",
         "TF1 Info (TF1 / LCI)",
-        "BFMTV",
-        "Ouest-France",
         "Sud Ouest",
         "20 Minutes",
-        "Le Dauphiné Libéré",
-        "Midi Libre"
+        "Le Dauphiné Libéré"
       ],
-      "coverage_count": 11,
-      "mention_count": 11
+      "coverage_count": 5,
+      "mention_count": 5
     },
     {
       "id": "2d62fd58d348",
@@ -1636,7 +1786,7 @@
       "title": "Derniers préparatifs : c'est parti pour le réveillon !",
       "summary": "Partout en France aujourd'hui, c'est l'affluence record chez les commerçants. Cet après-midi, à quelques heures du passage du Père Noël, il était encore temps de remplir la hotte. L'une de nos équipes a accompagné les retardataires. Les clients sont également très nombreux à franchir la porte des salons de coiffure. Préparés depuis plusieurs semaines ou…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 21,
+      "feed_rank": 22,
       "url": "https://www.tf1info.fr/conso/videos/video-derniers-preparatifs-c-est-parti-pour-le-reveillon-64095-2484683.html",
       "published_at": "2026-12-24T20:05:12+00:00",
       "category": "Société",
@@ -1648,28 +1798,11 @@
       "mention_count": 1
     },
     {
-      "id": "c843544abb29",
-      "title": "Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs",
-      "summary": "Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité, où, selon la tradition, Jésus est né.",
-      "source": "Franceinfo (TV)",
-      "feed_rank": 6,
-      "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]",
-      "published_at": "2026-12-24T20:03:39+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)"
-      ],
-      "coverage_count": 2,
-      "mention_count": 2
-    },
-    {
       "id": "09feaa0a0266",
       "title": "Météo du 24 décembre 2026 : Prévisions météo à 21h01",
       "summary": "Météo du jeudi 24 décembre 2026 à 21h01 sur TF1 présentée par Tatiana Silva ou Evelyne Dheliat. Consultez sans plus attendre les prévisions météorologiques du jeudi 24 décembre 2026 à 21h01 et découvrez les températures du jour, du lendemain et des prochains jours en France métropolitaine et en Corse.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 22,
+      "feed_rank": 23,
       "url": "https://www.tf1info.fr/replay-tf1/videos/video-meteo-du-24-decembre-2026-previsions-meteo-a-21h01-2484684.html",
       "published_at": "2026-12-24T20:03:35+00:00",
       "category": "Société",
@@ -1697,11 +1830,27 @@
       "mention_count": 1
     },
     {
+      "id": "635b7e4d1675",
+      "title": "20H Misrachi du jeudi 24 décembre 2026",
+      "summary": "Au sommaire : La politique sous le sapin, les candidats présentent leurs vœux. Bébés défenestrés à Pantin : l'une des fillettes décédée. Ukraine : début de 48 h de trêve, l'arrêt des combats peut-il tenir ?",
+      "source": "TF1 Info (TF1 / LCI)",
+      "feed_rank": 24,
+      "url": "https://www.tf1info.fr/replay-lci/videos/video-20h-misrachi-du-jeudi-24-decembre-2026-2484715.html",
+      "published_at": "2026-12-24T20:02:10+00:00",
+      "category": "Politique",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « 20H Misrachi du jeudi 24 décembre 2026 ».",
+      "coverage_sources": [
+        "TF1 Info (TF1 / LCI)"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "ca660a5bdbd4",
       "title": "24H du jeudi 24 décembre 2026",
       "summary": "Au sommaire : Trêve rompue en Ukraine, accusations mutuelles. Un engin volant abattu au-dessus de la Finlande. Défense : la France peut perdre son autonomie ?",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 23,
+      "feed_rank": 25,
       "url": "https://www.tf1info.fr/replay-lci/videos/video-24h-du-jeudi-24-decembre-2026-2484693.html",
       "published_at": "2026-12-24T20:02:08+00:00",
       "category": "International",
@@ -1729,6 +1878,22 @@
       "mention_count": 1
     },
     {
+      "id": "0a9ee9db72f0",
+      "title": "Une guerre américaine contre Cuba ? Donald Trump annonce réfléchir à une intervention militaire contre l’île dans les \"prochaines semaines\"",
+      "summary": "Donald Trump a affirmé jeudi qu’il déciderait \"au cours des prochaines semaines\" d’une éventuelle intervention militaire américaine contre Cuba. Washington accentue sa pression sur l’île avec un quasi-blocus pétrolier...",
+      "source": "Midi Libre",
+      "feed_rank": 1,
+      "url": "https://www.midilibre.fr/2026/12/24/une-guerre-americaine-contre-cuba-donald-trump-annonce-reflechir-a-une-intervention-militaire-contre-lile-dans-les-prochaines-semaines-13719159.php",
+      "published_at": "2026-12-24T20:01:02+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Une guerre américaine contre Cuba ? Donald Trump annonce réfléchir à une intervention militaire contre l’île dans les \"prochaines semaines\" ».",
+      "coverage_sources": [
+        "Midi Libre"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "cc87e40ad89b",
       "title": "Inde, Pakistan, Chine : le calvaire silencieux des chrétiens d’Asie",
       "summary": "Risquer la peine de mort pour un prétendu blasphème, être emprisonné pour avoir diffusé la Bible ou se voir interdire d’enterrer ses proches selon les rites de sa religion. Telle est la réalité à laquelle sont confrontés de nombreux chrétiens en Asie. Au Pakistan , il aura fallu quatre années de détention à Ishtiaq Saleem, un chrétien de 34 ans menacé de…",
@@ -1745,43 +1910,11 @@
       "mention_count": 1
     },
     {
-      "id": "f25f07dbe064",
-      "title": "Virements bancaires suspendus : prenez vos précautions !",
-      "summary": "Attention, si vous comptez envoyer de l'argent à vos proches pour Noël ou tout simplement payer votre loyer, les virements interbancaires classiques seront suspendus dès le 25 décembre. La raison est simple. Les agents de la Banque centrale européenne, qui supervisent le transfert de sommes d'argent très importantes, sont en congé. La reprise est prévue…",
-      "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 24,
-      "url": "https://www.tf1info.fr/conso-argent/videos/video-virements-bancaires-suspendus-prenez-vos-precautions-41116-2484677.html",
-      "published_at": "2026-12-24T20:00:20+00:00",
-      "category": "Économie",
-      "communication_angle": "Cette évolution peut modifier les comportements d'achat ou les décisions des organisations. Elle invite à réévaluer les messages sur le prix, la valeur et les conséquences concrètes pour les publics concernés. Pour travailler ce cas, partez du sujet précis — « Virements bancaires suspendus : prenez vos précautions ! » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "TF1 Info (TF1 / LCI)"
-      ],
-      "coverage_count": 1,
-      "mention_count": 2
-    },
-    {
-      "id": "5d68bfa6db1c",
-      "title": "Quatre mois après la tornade : un Noël en chantier",
-      "summary": "Il y a quatre mois, une tornade dévastait le village de Pomas, dans l’Aude. Près de 300 habitations ont été touchées. À ce jour, 80 d’entre elles sont toujours inhabitables. Les sinistrés refusent de se laisser abattre et célébreront Noël malgré tout. La magie de cette fête ne leur rendra pas leur maison. Mais cette parenthèse festive est, pour beaucoup,…",
-      "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 25,
-      "url": "https://www.tf1info.fr/societe/videos/video-quatre-mois-apres-la-tornade-un-noel-en-chantier-11081-2484679.html",
-      "published_at": "2026-12-24T20:00:19+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Quatre mois après la tornade : un Noël en chantier » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "TF1 Info (TF1 / LCI)"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "37cebfbcb63c",
       "title": "Etats-Unis : Trump fait adopter une loi menaçant les appellations européennes protégées",
       "summary": "<p>Sous quels noms les producteurs américains pourront-ils commercialiser leurs fromages à l’étranger ? La question oppose Washington à l’Union européenne et revient au premier plan avec la nouvelle loi agricole américaine promulguée mercredi par Donald Trump. En France, Stéphane Layani, patron du marché de gros de Rungis, considéré comme le «…",
       "source": "20 Minutes",
-      "feed_rank": 12,
+      "feed_rank": 6,
       "url": "https://www.20minutes.fr/monde/etats-unis/4272055-20261224-etats-unis-trump-fait-adopter-loi-menacant-appellations-europeennes-protegees?at_medium=display&at_campaign=149",
       "published_at": "2026-12-24T20:00:04+00:00",
       "category": "International",
@@ -1797,7 +1930,7 @@
       "title": "\"Très joli Noël à tous\": fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
       "summary": "Marine Le Pen, Gabriel Attal, Fabien Roussel ... Fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
       "source": "BFMTV",
-      "feed_rank": 16,
+      "feed_rank": 22,
       "url": "https://www.bfmtv.com/politique/video-tres-joli-noel-a-tous-fideles-a-la-tradition-annuelle-les-candidats-partagent-leurs-messages-video-pour-les-fetes_VN-202612240511.html",
       "published_at": "2026-12-24T19:59:00+00:00",
       "category": "Politique",
@@ -1823,14 +1956,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "3ec02c2e0777",
       "title": "\"Il y a beaucoup trop de charges qui pèsent sur les entreprises\", déclare Thierry Marx, ancien président de l'UMIH",
       "summary": "Thierry Marx, chef cuisinier français, ancien président de l'UMIH, était l'invité de BFMTV ce jeudi 24 décembre",
       "source": "BFMTV",
-      "feed_rank": 17,
+      "feed_rank": 23,
       "url": "https://www.bfmtv.com/economie/entreprises/video-il-y-a-beaucoup-trop-de-charges-qui-pesent-sur-les-entreprises-declare-thierry-marx-ancien-president-de-l-umih_VN-202612240510.html",
       "published_at": "2026-12-24T19:51:57+00:00",
       "category": "Économie",
@@ -1862,7 +1995,7 @@
       "title": "Allemagne: le nouveau gouvernement d'extrême droite de la région Saxe-Anhalt compte des ministres liés à des organisations néonazies",
       "summary": "En Allemagne, le nouveau ministre-président d'extrême droite de la région de Saxe-Anhalt, Ulrich Siegmund, a nommé dans son gouvernement des hommes ayant appartenu à des organisations néonazies ou ayant eu des liens avec des organisations néonazies.",
       "source": "BFMTV",
-      "feed_rank": 18,
+      "feed_rank": 24,
       "url": "https://www.bfmtv.com/international/europe/allemagne/allemagne-le-nouveau-gouvernement-d-extreme-droite-de-la-region-saxe-anhalt-compte-des-ministres-lies-a-des-organisations-neonazies_AN-202612240509.html",
       "published_at": "2026-12-24T19:48:30+00:00",
       "category": "Politique",
@@ -1938,44 +2071,24 @@
       "mention_count": 1
     },
     {
-      "id": "7b366a6b653c",
-      "title": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
-      "summary": "Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute sur un possible veto à cette loi, adoptée lundi par le Congrès.",
-      "source": "Le Monde",
-      "feed_rank": 14,
-      "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
-      "published_at": "2026-12-24T19:23:56+00:00",
-      "category": "Politique",
-      "communication_angle": "L'évolution juridique peut modifier les pratiques des entreprises, des médias ou des institutions. Les communicants doivent traduire les règles en consignes compréhensibles, distinguer ce qui est déjà applicable de ce qui reste proposé, et éviter les annonces prématurées. Sujet suivi : « Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques ».",
-      "coverage_sources": [
-        "Le Monde"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "10faa8dc9343",
       "title": "Le BHV Marais et le BHV Parly 2 fermeront définitivement leurs portes ce dimanche 27 décembre",
       "summary": "Le BHV Marais, à Paris, et le BHV Parly 2, au Chesnay-Rocquencourt (Yvelines), fermeront définitivement leurs portes dimanche 27 décembre au soir. Rue de Rivoli, c’est la fin de 170 ans d’histoire. Le Bazar de l’Hôtel de Ville aura rouvert le temps d’un dernier Noël. Le 5 décembre, après près d’un mois de fermeture pour des questions d’assurance et des…",
       "source": "CNews",
-      "feed_rank": 4,
+      "feed_rank": 6,
       "url": "https://www.cnews.fr/france/2026-12-24/le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-leurs-portes-ce-dimanche",
       "published_at": "2026-12-24T19:23:46+00:00",
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Le BHV Marais et le BHV Parly 2 fermeront définitivement leurs portes ce dimanche 27 décembre » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "Le Monde",
         "Le Figaro",
-        "BFMTV",
         "CNews",
-        "Ouest-France",
         "Sud Ouest",
         "Le Dauphiné Libéré"
       ],
-      "coverage_count": 9,
-      "mention_count": 9
+      "coverage_count": 5,
+      "mention_count": 5
     },
     {
       "id": "3f439e00eda2",
@@ -1998,7 +2111,7 @@
       "title": "Les États-Unis s'apprêtent-ils à intervenir à Cuba ? Laurence Haïm, journaliste spécialiste des États-Unis, nous éclaire",
       "summary": "Les États-Unis mènent depuis mardi 22 décembre des exercices militaires près de Cuba. Ces manœuvres interviennent sur fond de tensions et de spéculations sur une éventuelle intervention américaine sur l’île.",
       "source": "BFMTV",
-      "feed_rank": 19,
+      "feed_rank": 25,
       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-les-etats-unis-s-appretent-ils-a-intervenir-a-cuba-laurence-haim-journaliste-specialiste-des-etats-unis-nous-eclaire_VN-202612240502.html",
       "published_at": "2026-12-24T19:19:41+00:00",
       "category": "International",
@@ -2090,22 +2203,6 @@
       "mention_count": 1
     },
     {
-      "id": "eb2d9d9112ff",
-      "title": "Le loup d'Intermarché: \"Des éleveurs m'ont dit qu'ils n'étaient pas du tout contents de voir des publicités comme ça\", raconte Frédéric Gontard, président de la Fédération ovine de la Drôme",
-      "summary": "L'enseigne de la grande distribution a publié la suite de son conte de Noël avec le loup, un an après l'énorme succès de son court-métrage d'animation. Toutefois, ce \"deuxième volet\" est loin de faire l'unanimité chez certains agriculteurs.",
-      "source": "BFMTV",
-      "feed_rank": 22,
-      "url": "https://www.bfmtv.com/societe/video-le-loup-d-intermarche-des-eleveurs-m-ont-dit-qu-ils-n-etaient-pas-du-tout-contents-de-voir-des-publicites-comme-ca-raconte-frederic-gontard-president-de-la-federation-ovine-de-la-drome_VN-202612240495.html",
-      "published_at": "2026-12-24T19:03:52+00:00",
-      "category": "Médias & communication",
-      "communication_angle": "Ce sujet interroge l'efficacité et l'acceptabilité des prises de parole de marque. Un communicant peut en tirer des enseignements sur le ciblage, la création, la cohérence entre promesse et preuves, ainsi que sur le risque de réaction négative du public. Sujet suivi : « Le loup d'Intermarché: \"Des éleveurs m'ont dit qu'ils n'étaient pas du tout contents de voir des publicités comme ça\", raconte Frédéric Gontard, prési ».",
-      "coverage_sources": [
-        "BFMTV"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "40a649e46c88",
       "title": "En 2026, tout semblait brûler. Et pourtant, discrètement, le vivant a commencé à renaître de ses cendres",
       "summary": "Des rivières qui se vident aux flammes qui se rapprochent, 2026 a mis nos fragilités à nu. Pourtant, des sentiers des Pyrénées à la haute mer, des signes montrent qu’une autre histoire s’écrit : celle d’un vivant qui retrouve son chemin.",
@@ -2154,22 +2251,6 @@
       "mention_count": 1
     },
     {
-      "id": "25e9a53cb7b0",
-      "title": "Scaleway muscle son offre pour imposer son cloud",
-      "summary": "Aude Durand, directrice générale déléguée du groupe Iliad (maison mère de Free), était l'invitée de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Elle s'est penchée sur l'intérêt de l'événement AI Pulse, la position de l'Europe dans la course à l'IA, et l'offre de Scaleway sur les services Cloud, sur BFM Business.",
-      "source": "BFMTV",
-      "feed_rank": 23,
-      "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-scaleway-muscle-son-offre-pour-imposer-son-cloud_VN-202612240538.html",
-      "published_at": "2026-12-24T19:00:00+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "Cette actualité liée à l'IA pose une question très concrète aux communicants : comment gagner en rapidité sans sacrifier l'exactitude, la transparence ni le ton de marque ? Elle invite à définir ce qui peut être automatisé et ce qui doit rester validé par un humain. Sujet suivi : « Scaleway muscle son offre pour imposer son cloud ».",
-      "coverage_sources": [
-        "BFMTV"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "f242763ddbcf",
       "title": "Quand vous leur parlez de santé, les IA diagnostiquent ce que vous voulez entendre, quitte à vous mettre en danger",
       "summary": "Une étude publiée ce jeudi 24 décembre dans «Science» démontre que ChatGPT, Gemini, Claude, Deepseek et autres grands modèles de langage privilégient la satisfaction de leur interlocuteur au détriment des conseils de santé avisés. Au point même d’encourager des comportements à risque.",
@@ -2202,22 +2283,6 @@
       "mention_count": 1
     },
     {
-      "id": "8f658401b25b",
-      "title": "Jean Ponce (Enhance Lab) : Enhance Lab, l'IA pour améliorer la qualité des images - 24/12",
-      "summary": "Jean Ponce, cofondateur et PDG de Enhance Lab, était l'invité de François Sorel dans Tech & Co, la quotidienne, ce jeudi 24 décembre. Il s'est penché sur ses recherches dans l'amélioration de la qualité des images, et sur l'activité d'Enhance Lab dans ce domaine, sur BFM Business. Retrouvez l'émission du lundi au jeudi et réécoutez la en podcast.",
-      "source": "BFMTV",
-      "feed_rank": 24,
-      "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-jean-ponce-enhance-lab-enhance-lab-l-ia-pour-ameliorer-la-qualite-des-images-24-12_VN-202612240494.html",
-      "published_at": "2026-12-24T18:59:22+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "Cette actualité liée à l'IA pose une question très concrète aux communicants : comment gagner en rapidité sans sacrifier l'exactitude, la transparence ni le ton de marque ? Elle invite à définir ce qui peut être automatisé et ce qui doit rester validé par un humain. Sujet suivi : « Jean Ponce (Enhance Lab) : Enhance Lab, l'IA pour améliorer la qualité des images - 24/12 ».",
-      "coverage_sources": [
-        "BFMTV"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "2c2aa5f12617",
       "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
       "summary": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agents administratifs du ministère de l’intérieur.",
@@ -2244,12 +2309,11 @@
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Venezuela : 34.800 personnes seraient mortes lors des séismes de juin selon une étude, bien plus que le bilan officiel » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "RFI",
         "20 Minutes",
         "Le Dauphiné Libéré"
       ],
-      "coverage_count": 3,
-      "mention_count": 3
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
       "id": "8d1c3cb481a4",
@@ -2266,7 +2330,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "6a06ec38f2c0",
@@ -2289,18 +2353,17 @@
       "title": "Guerre en Ukraine : entrée en vigueur de la trêve… Le bilan du jeudi 24 décembre",
       "summary": "Une trêve de 48 heures est entrée en vigueur entre la Russie et l’Ukraine, négociée sous l’égide des États-Unis. Zelensky a appelé à l’étendre « sans interruption » jusqu’à la date du Noël orthodoxe, le 7 janvier. Retrouvez l’actualité de la guerre en Ukraine du jeudi 24 décembre.",
       "source": "La Croix",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224",
       "published_at": "2026-12-24T18:48:54+00:00",
       "category": "International",
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Guerre en Ukraine : entrée en vigueur de la trêve… Le bilan du jeudi 24 décembre ».",
       "coverage_sources": [
-        "France 24",
         "La Croix",
         "Paris Match"
       ],
-      "coverage_count": 3,
-      "mention_count": 3
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
       "id": "177138607d0e",
@@ -2436,7 +2499,7 @@
       "title": "Grenoble : un chauffard, auteur d'un refus d'obtempérer, blessé par des tirs",
       "summary": "Un automobiliste a été interpellé ce jeudi 24 décembre à Grenoble (Isère), à l’issue d’une course-poursuite au cours de laquelle des policiers ont ouvert le feu. Blessé à un bras, le conducteur a été hospitalisé. Deux enquêtes ont été ouvertes, dont l’une confiée à l’IGPN. Un homme a été interpellé ce jeudi 24 décembre à Grenoble ( Isère), à la suite…",
       "source": "CNews",
-      "feed_rank": 5,
+      "feed_rank": 7,
       "url": "https://www.cnews.fr/faits-divers/2026-12-24/grenoble-un-chauffard-auteur-dun-refus-dobtemperer-blesse-par-des-tirs",
       "published_at": "2026-12-24T18:25:00+00:00",
       "category": "Société",
@@ -2468,7 +2531,7 @@
       "title": "Violences sexuelles dans le périscolaire à Paris : un animateur, poursuivi pour viol sur mineur, remis en liberté sous bracelet électronique",
       "summary": "Un animateur poursuivi pour viol sur mineur a été remis en liberté dans l'affaire des violences sexuelles dans le périscolaire à Paris. Il est assigné à résidence sous bracelet électronique. Nouveau rebondissement dans l'affaire des violences sexuelles dans le périscolaire à Paris. La chambre d'instruction a rendu ce jeudi son délibéré dans le dossier…",
       "source": "CNews",
-      "feed_rank": 6,
+      "feed_rank": 8,
       "url": "https://www.cnews.fr/france/2026-12-24/violences-sexuelles-dans-le-periscolaire-paris-un-animateur-poursuivi-pour-viol",
       "published_at": "2026-12-24T18:24:09+00:00",
       "category": "Société",
@@ -2476,11 +2539,10 @@
       "coverage_sources": [
         "Le Monde",
         "TF1 Info (TF1 / LCI)",
-        "CNews",
-        "Le Dauphiné Libéré"
+        "CNews"
       ],
-      "coverage_count": 4,
-      "mention_count": 4
+      "coverage_count": 3,
+      "mention_count": 3
     },
     {
       "id": "78386351f203",
@@ -2775,7 +2837,7 @@
       "title": "Économie. Plesio (ex-Casino) signe l'accord sur sa dette et passe sous le contrôle quasi total de Daniel Kretinsky",
       "summary": "Le groupe a signé jeudi un accord pour alléger sa dette de 1,14 milliard. Daniel Kretinsky détiendra plus de 90 % du capital et vise une sortie de Bourse.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.ledauphine.com/economie/2026/12/24/plesio-(ex-casino)-signe-l-accord-sur-sa-dette-et-passe-sous-le-controle-quasi-total-de-daniel-kretinsky",
       "published_at": "2026-12-24T18:00:00+00:00",
       "category": "Économie",
@@ -2813,14 +2875,13 @@
       "category": "Sciences & tech",
       "communication_angle": "La difficulté ici est de rendre un résultat complexe accessible sans le sur-vendre. Un communicant doit distinguer une piste de recherche d'une application confirmée, expliquer ce qui a réellement été démontré et citer l'équipe ou la publication à l'origine du résultat. Sujet suivi : « ISS : Deux astronautes jouent les plombiers de l’espace à Noël ».",
       "coverage_sources": [
-        "France 24",
         "BFMTV",
         "Sud Ouest",
         "20 Minutes",
         "Le Dauphiné Libéré"
       ],
-      "coverage_count": 5,
-      "mention_count": 5
+      "coverage_count": 4,
+      "mention_count": 4
     },
     {
       "id": "096bbba6244c",
@@ -2843,7 +2904,7 @@
       "title": "Suisse : il commande un smartphone à 1.600 euros et découvre une bouteille en plastique dans son colis",
       "summary": "En Suisse, un homme qui pensait s'offrir un smartphone Samsung à 1.600 euros a découvert dans son colis une bouteille en plastique. Une très mauvaise surprise. Un Zurichois de 30 ans qui avait commandé un smartphone Samsung est tombé des nues en découvrant dans son colis une banale bouteille en plastique au lieu de l'article valant 1.600 euros. Selon le…",
       "source": "CNews",
-      "feed_rank": 7,
+      "feed_rank": 9,
       "url": "https://www.cnews.fr/monde/2026-12-24/suisse-il-commande-un-smartphone-1600-euros-et-decouvre-une-bouteille-en-plastique",
       "published_at": "2026-12-24T17:48:48+00:00",
       "category": "Économie",
@@ -2901,7 +2962,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "ea3acf6be961",
@@ -2950,14 +3011,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "e6408d177d26",
       "title": "Qui était la très influente Amalia van Solms, dont le prénom a inspiré celui de la princesse Catharina-Amalia des Pays-Bas ?",
       "summary": "WHO’S WHO ROYAL – Lors de la révélation du double prénom de Catharina-Amalia, première fille du prince héritier Willem-Alexander et de la princesse Maxima, la presse a souligné que le second faisait référence à Amalia van Solms. Qui était cette comtesse allemande, devenue princesse d’Orange ?",
       "source": "Paris Match",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.parismatch.com/qui-etait-tres-influente-amalia-van-solms-dont-prenom-inspire-celui-princesse-catharina-amalia-pays-bas-7fnHDG5oG8jqiMVJaovtT6",
       "published_at": "2026-12-24T17:35:46+00:00",
       "category": "Société",
@@ -2973,7 +3034,7 @@
       "title": "Loulou, sa mère et son chien devant le sapin : la photo souvenir de Line Renaud pour le réveillon de Noël",
       "summary": "À quelques heures du réveillon de Noël, la chanteuse française de 98 ans Line Renaud s'est replongée dans ses souvenirs en dévoilant une photo d'il y a presque trente ans sur son compte Instagram.",
       "source": "Paris Match",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.parismatch.com/loulou-sa-mere-son-chien-devant-sapin-photo-souvenir-line-renaud-pour-reveillon-noel-5bPYQrSgELSrGF9ccckgS7",
       "published_at": "2026-12-24T17:35:22+00:00",
       "category": "Médias & communication",
@@ -3053,7 +3114,7 @@
       "title": "Télévision. Retour de la saga Harry Potter : « C'est devenu un modèle de vie suivi avec croyance et ferveur »",
       "summary": "Pour le Dr. César Pierre Castagné, psychiatre et auteur de La Face cachée de Harry Potter (éditions Albin Michel), la saga est « un vrai labyrinthe où on peut se perdre mentalement ».",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.ledauphine.com/culture-loisirs/2026/12/24/retour-de-la-saga-harry-potter-c-est-devenue-un-modele-de-vie-suivi-avec-croyance-et-ferveur",
       "published_at": "2026-12-24T17:30:00+00:00",
       "category": "Culture",
@@ -3069,29 +3130,13 @@
       "title": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
       "summary": "Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.",
       "source": "Le Monde",
-      "feed_rank": 13,
+      "feed_rank": 12,
       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
       "published_at": "2026-12-24T17:29:44+00:00",
       "category": "International",
       "communication_angle": "Le contexte international change la manière dont un événement est interprété selon les pays et les publics. Les communicants doivent vérifier les faits, donner les repères utiles et tenir compte des sensibilités locales. Pour travailler ce cas, partez du sujet précis — « Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "Le Monde"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "e35bbe6e9000",
-      "title": "La préfecture de police a publié un arrêté autorisant le Père Noël à survoler Paris en traîneau",
-      "summary": "Le Père Noël prépare sa tournée pour gâter les petits et les grands. Pour faciliter son parcours, la préfecture de police de Paris a officiellement décidé de l'autoriser à survoler la capitale. Ouvrez grands vos yeux. Pour que les cadeaux puissent gâter petits et grands, la préfecture de police de Paris a décidé de faciliter la circulation du Père Noël…",
-      "source": "CNews",
-      "feed_rank": 8,
-      "url": "https://www.cnews.fr/france/2026-12-24/la-prefecture-de-police-publie-un-arrete-autorisant-le-pere-noel-survoler-paris",
-      "published_at": "2026-12-24T17:27:37+00:00",
-      "category": "Société",
-      "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « La préfecture de police a publié un arrêté autorisant le Père Noël à survoler Paris en traîneau ».",
-      "coverage_sources": [
-        "CNews"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -3143,7 +3188,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "93e03cbb0ff8",
@@ -3166,7 +3211,7 @@
       "title": "Calvados : Agression raciste contre trois enfants à Lisieux, l’affaire prend une dimension nationale",
       "summary": "<p>Mardi 15 décembre, à la sortie de l’école, trois frères de 5, 11 et 16 ans auraient été visés par un automobiliste à Lisieux (Calvados). Selon le récit de la famille <a…",
       "source": "20 Minutes",
-      "feed_rank": 6,
+      "feed_rank": 12,
       "url": "https://www.20minutes.fr/faits_divers/4272047-20261224-calvados-agression-raciste-contre-trois-enfants-lisieux-affaire-prend-dimension-nationale?at_medium=display&at_campaign=149",
       "published_at": "2026-12-24T17:22:36+00:00",
       "category": "Société",
@@ -3182,7 +3227,7 @@
       "title": "UFC : l’étrange message de l’Américain Sean Strickland sur son combat contre le Français Nassourdine Imavov",
       "summary": "L’Américain Sean Strickland, qui va défendre son titre le Français Nassourdine Imavov lors de l’UFC 337, a posté une vidéo dans laquelle il explique ne pas être très motivé. Un message étonnant. Champion des poids moyens, Sean Strickland va disputer sa première défense contre Nassourdine Imavov lors de l'UFC 337 le 20 février prochain. Ce sera une chance…",
       "source": "CNews",
-      "feed_rank": 9,
+      "feed_rank": 11,
       "url": "https://www.cnews.fr/sport/2026-12-24/ufc-letrange-message-de-lamericain-sean-strickland-sur-son-combat-contre-le",
       "published_at": "2026-12-24T17:21:52+00:00",
       "category": "International",
@@ -3208,7 +3253,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "71025df5ae18",
@@ -3249,7 +3294,7 @@
         "Midi Libre"
       ],
       "coverage_count": 10,
-      "mention_count": 10
+      "mention_count": 8
     },
     {
       "id": "4aca88de08a9",
@@ -3288,7 +3333,7 @@
       "title": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
       "summary": "Moins d'une vingtaine de comptes sur 15 000 ont été touchés, selon Beauvau. La DGSI enquête sur une attaque pouvant servir « une puissance étrangère ».",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 17,
+      "feed_rank": 18,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
       "published_at": "2026-12-24T17:14:00+00:00",
       "category": "Sciences & tech",
@@ -3336,7 +3381,7 @@
       "title": "Présidentielle 2027 : parrainages, candidatures… Le nouveau calendrier de l’élection",
       "summary": "Le changement des dates de l’élection présidentielle, annoncées mercredi 23 décembre, entraîne une modification du calendrier électoral. Contrôle du temps de parole, remise des parrainages, inscriptions sur les listes électorales… Voici les dates à retenir.",
       "source": "La Croix",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.la-croix.com/politique/presidentielle-2027-parrainages-candidatures-le-nouveau-calendrier-de-l-election-20261224",
       "published_at": "2026-12-24T17:10:21+00:00",
       "category": "Politique",
@@ -3426,7 +3471,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "b96b414c293b",
@@ -3465,7 +3510,7 @@
       "title": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
       "summary": "Le candidat Les Républicains à l’élection présidentielle 2027 veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution pour permettre dans l’espace public des « initiatives culturelles, artistiques ou festives » qui présentent un « caractère traditionnel », telles que les crèches de Noël. Ce faisant, son programme présidentiel…",
       "source": "La Croix",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
       "published_at": "2026-12-24T17:00:32+00:00",
       "category": "Politique",
@@ -3481,7 +3526,7 @@
       "title": "Le père Noël, portrait d'un inconnu si illustre",
       "summary": "Tout le monde le reconnaît sans jamais l’avoir vu. Mais qui êtes-vous, monsieur Noël ? Avant de devenir une icône planétaire, le bonhomme a connu une biographie mouvementée, faite de miracles chrétiens, de folklore et de coups de génie publicitaires....",
       "source": "Paris Match",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.parismatch.com/pere-noel-portrait-dun-inconnu-si-illustre-4ubNMmVH75fyRIbiZk35IO",
       "published_at": "2026-12-24T17:00:18+00:00",
       "category": "Médias & communication",
@@ -3525,11 +3570,29 @@
       "mention_count": 1
     },
     {
+      "id": "f365347eb4f8",
+      "title": "Une fragile trêve entre la Russie et l'Ukraine, entrée en vigueur pour Noël",
+      "summary": "La trêve temporaire entre la Russie et l'Ukraine semble tenir à quelques heures de Noël. Reportage au début de ce journal à Kherson sur la ligne de front, où les enfants se réunissent malgré tout pour le réveillon et tentent d'oublier, pendant quelques heures, le bruit des armes.",
+      "source": "France Culture",
+      "feed_rank": 4,
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-18h/la-fragilite-de-la-treve-entre-la-russie-et-l-ukraine-entree-en-vigueur-cette-nuit-a-minuit-jusqu-a-demain-soi-7969357",
+      "published_at": "2026-12-24T17:00:00+00:00",
+      "category": "International",
+      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « Une fragile trêve entre la Russie et l'Ukraine, entrée en vigueur pour Noël ».",
+      "coverage_sources": [
+        "BFMTV",
+        "Euronews",
+        "France Culture"
+      ],
+      "coverage_count": 3,
+      "mention_count": 4
+    },
+    {
       "id": "3ddf68548dc0",
       "title": "Décryptage. Malaise, boycott, « béquille morale » : la transphobie de J. K. Rowling, ombre pesante sur l’univers d’Harry Potter",
       "summary": "Depuis la fin des années 2010, l’autrice d’Harry Potter est devenue une ardente militante contre les droits des personnes transgenres. De quoi créer des tensions autant chez les fans que chez les comédiens de la série.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 19,
+      "feed_rank": 20,
       "url": "https://www.ledauphine.com/culture-loisirs/2026/12/24/malaise-boycott-bequille-morale-la-transphobie-de-j-k-rowling-ombre-pesante-sur-l-univers-d-harry-potter",
       "published_at": "2026-12-24T17:00:00+00:00",
       "category": "Culture",
@@ -3609,7 +3672,7 @@
       "title": "Au Pakistan, la répression et les disparitions d’opposants s’accentuent",
       "summary": "Alors que 2026 a été l’année de la normalisation pour Islamabad sur la scène internationale, la mainmise de l’armée sur la société pakistanaise s’est encore accentuée. Le PTI, principal parti d’opposition, en est la cible principale : nombre de ses dirigeants et simples militants sont en prison.",
       "source": "La Croix",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.la-croix.com/international/au-pakistan-la-repression-et-la-disparition-d-opposants-saccentuent-20261224",
       "published_at": "2026-12-24T16:57:24+00:00",
       "category": "Société",
@@ -3685,6 +3748,22 @@
       "mention_count": 1
     },
     {
+      "id": "b550509f76a7",
+      "title": "Début d’une trêve de Noël fragile entre l’Ukraine et la Russie, des violations évoquées de part et d’autre",
+      "summary": "Trois cessez-le-feu de 48 heures chacun sont prévus entre Moscou et Kyiv pendant les fêtes catholiques et orthodoxes. Moscou et Kyiv s’accusent déjà mutuellement d’avoir violé l’accord, malgré une situation «calme» dans l’ensemble.",
+      "source": "Libération",
+      "feed_rank": 6,
+      "url": "https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/",
+      "published_at": "2026-12-24T16:44:13+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Début d’une trêve de Noël fragile entre l’Ukraine et la Russie, des violations évoquées de part et d’autre ».",
+      "coverage_sources": [
+        "Libération"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "1cd2188a2f48",
       "title": "Cadeau de Noël reçu en double ou qui déplaît : comment se faire rembourser ?",
       "summary": "Un pull à la mauvaise taille, un livre reçu en double ou un objet qui ne correspond pas à vos goûts… Tous les cadeaux de Noël ne font pas mouche. Achats en magasin ou sur Internet, délais de rétractation, échanges et remboursements : voici ce que dit la loi.",
@@ -3753,7 +3832,7 @@
       "title": "Gaspard Gantzer : « Et si, en 2027, nous re-scellions le pacte républicain ? »",
       "summary": "Il y a cent cinquante ans, une crise provoquait l’affirmation de l’idée républicaine. À la veille de l’élection présidentielle de 2027, Gaspard Gantzer juge vital de sauver ce pacte, inscrit dans le préambule de la Constitution de 1946, mais aussi de lui redonner vie.",
       "source": "La Croix",
-      "feed_rank": 7,
+      "feed_rank": 8,
       "url": "https://www.la-croix.com/a-vif/gaspard-gantzer-et-si-en-2027-nous-re-scellions-le-pacte-republicain-20261224",
       "published_at": "2026-12-24T16:36:40+00:00",
       "category": "Politique",
@@ -3801,7 +3880,7 @@
       "title": "Nancy : un homme, soupçonné de squatter le hall d’un immeuble, poignardé à mort par un résident",
       "summary": "Près de Nancy, le résident d’un immeuble s’en est pris à deux hommes qui faisaient du bruit dans le hall du bâtiment et les a poignardés. L’une des victimes a succombé à ses blessures. C’est un règlement de comptes qui a profondément choqué. Un des habitants a été interpellé après avoir agressé au couteau deux hommes qui squattaient apparemment le hall…",
       "source": "CNews",
-      "feed_rank": 11,
+      "feed_rank": 13,
       "url": "https://www.cnews.fr/france/2026-12-24/nancy-un-homme-soupconne-de-squatter-le-hall-dun-immeuble-poignarde-mort-par-un",
       "published_at": "2026-12-24T16:35:13+00:00",
       "category": "Société",
@@ -3881,7 +3960,7 @@
       "title": "« Emily in Paris », saison 6, sur Netflix : cap sur Mykonos pour une conclusion sans audace de l’aventure",
       "summary": "Le showrunneur Darren Star propulse son héroïne dans les Cyclades pour une dernière saison aux atours de spot publicitaire, dont nous n’avons pu voir que les deux premiers épisodes.",
       "source": "Le Monde",
-      "feed_rank": 15,
+      "feed_rank": 14,
       "url": "https://www.lemonde.fr/culture/article/2026/12/24/emily-in-paris-saison-6-sur-netflix-cap-sur-mykonos-pour-une-conclusion-sans-audace-de-l-aventure_6825112_3246.html",
       "published_at": "2026-12-24T16:30:00+00:00",
       "category": "Médias & communication",
@@ -3913,7 +3992,7 @@
       "title": "Taylor Sheridan a remboursé le cours de théâtre de Jennifer Lawrence à 17 ans pour une raison étonnante",
       "summary": "Autrefois professeur de théâtre à Los Angeles, Taylor Sheridan a révélé avoir refusé l’argent de la mère de Jennifer Lawrence à l’issue de son premier cours, pour une raison étonnante. Un talent évident. Invité du podcast « Shawn Ryan Show», Taylor Sheridan a livré une anecdote étonnante à propos de sa première rencontre avec Jennifer Lawrence, à…",
       "source": "CNews",
-      "feed_rank": 12,
+      "feed_rank": 14,
       "url": "https://www.cnews.fr/people/2026-12-24/taylor-sheridan-rembourse-le-cours-de-theatre-de-jennifer-lawrence-17-ans-pour",
       "published_at": "2026-12-24T16:27:09+00:00",
       "category": "Culture",
@@ -3945,7 +4024,7 @@
       "title": "Le portail des amendes ANTAI piraté, plus de 2,7 millions de contraventions françaises divulguées",
       "summary": "De nombreuses données personnelles de citoyens français ont été exposées en ligne après une cyberattaque, dont des historiques de paiement et des coordonnées bancaires.",
       "source": "Paris Match",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.parismatch.com/portail-amendes-antai-pirate-plus-27-millions-contraventions-francaises-divulguees-7mIOifNJcFILCBiuCWIIPW",
       "published_at": "2026-12-24T16:24:58+00:00",
       "category": "Sciences & tech",
@@ -3989,6 +4068,22 @@
       "mention_count": 1
     },
     {
+      "id": "418481eb5c29",
+      "title": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
+      "summary": "« Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe », a plaisanté l’un de leurs collègues avant leur sortie dans le vide spatial, jeudi. La NASA juge que la panne, qui touche un système essentiel, ne remet pas en cause la sécurité des sept membres d’équipage.",
+      "source": "Le Monde",
+      "feed_rank": 16,
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html",
+      "published_at": "2026-12-24T16:22:23+00:00",
+      "category": "Sciences & tech",
+      "communication_angle": "La difficulté ici est de rendre un résultat complexe accessible sans le sur-vendre. Un communicant doit distinguer une piste de recherche d'une application confirmée, expliquer ce qui a réellement été démontré et citer l'équipe ou la publication à l'origine du résultat. Sujet suivi : « ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations ».",
+      "coverage_sources": [
+        "Le Monde"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "e5aa4699cee2",
       "title": "Une fissure à l’entrée de la copropriété fait fuir les acheteurs : Manon, jeune maman d’un nouveau-né, n’arrive pas à vendre son appartement pour déménager",
       "summary": "À Beaumont-sur-Oise (Val-d’Oise), Manon Albier peine à vendre son appartement, une fissure à l’entrée de la copropriété faisant fuir les acheteurs. Devenue mère le 10 décembre, elle cherche désormais un logement avec...",
@@ -4025,7 +4120,7 @@
       "title": "A qui le Père Noël doit-il son célèbre costume ?",
       "summary": "La firme Coca-Cola a-t-elle réellement donné au Père Noël son célèbre costume ? Une idée reçue qui revient chaque année à l'approche des fêtes. Pourtant, l'histoire de cette tenue est plus ancienne. À quelques heures de Noel, retour sur ses véritables origines. Et si le Père Noël ne devait rien à Coca-Cola ? Une barbe blanche, un ventre rebondi, un grand…",
       "source": "CNews",
-      "feed_rank": 13,
+      "feed_rank": 15,
       "url": "https://www.cnews.fr/lifestyle/2026-12-24/qui-le-pere-noel-doit-il-son-celebre-costume-1978272",
       "published_at": "2026-12-24T16:18:19+00:00",
       "category": "Médias & communication",
@@ -4121,7 +4216,7 @@
       "title": "Espagne : l’utilisation des langues « co-officielles » au Congrès remise en question",
       "summary": "À peine élue à la tête du Parlement espagnol, mercredi 23 décembre 2026, Cayetana Alvarez de Toledo a annoncé vouloir mettre en place une réforme contre l’utilisation des langues co-officielles au sein de l’hémicycle.",
       "source": "La Croix",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.la-croix.com/international/espagne-l-utilisation-des-langues-co-officielles-au-congres-remise-en-question-20261224",
       "published_at": "2026-12-24T16:12:46+00:00",
       "category": "Politique",
@@ -4361,7 +4456,7 @@
       "title": "Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort",
       "summary": "Le chanteur très populaire, mort à Gizeh à 72 ans, était l’une des voix qui a pressenti le mouvement de colère de la révolution égyptienne de 2011. Sa musique a réussi a réconcilié les cultures du Moyen-Orient, du continent africain et de la Méditerranée.",
       "source": "Le Monde",
-      "feed_rank": 16,
+      "feed_rank": 13,
       "url": "https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html",
       "published_at": "2026-12-24T16:00:22+00:00",
       "category": "Culture",
@@ -4458,7 +4553,7 @@
       "title": "André Malraux, une vie romanesque",
       "summary": "Il aura tout connu ou presque : aventurier hors la loi, écrivain consacré, héros de guerre, ministre visionnaire. De l’Indochine au Panthéon, cet autodidacte s’est forgé un destin à la mesure du XXe siècle et une légende dont il fut parfois l’auteur… André Malraux s’est éteint il y a 50 ans.",
       "source": "Paris Match",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.parismatch.com/andre-malraux-vie-romanesque-6kWCye9QnvtOmrjQpztVdF",
       "published_at": "2026-12-24T15:57:12+00:00",
       "category": "Politique",
@@ -4474,11 +4569,27 @@
       "title": "À J-1 de ses débuts dans « Emily in Paris », le drôle de cauchemar d'Alexis Michalik",
       "summary": "Dans les colonnes du magazine « Le Parisien », Alexis Michalik s'est confié jeudi sur le mauvais rêve venu troubler son esprit, à la veille de son premier jour de tournage.",
       "source": "Paris Match",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.parismatch.com/j-1-ses-debuts-dans-emily-in-paris-drole-cauchemar-dalexis-michalik-1eRSAG0qlYRHAhZlaBs7cL",
       "published_at": "2026-12-24T15:55:36+00:00",
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « À J-1 de ses débuts dans « Emily in Paris », le drôle de cauchemar d'Alexis Michalik » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Paris Match"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "c2ef0abefa76",
+      "title": "Meryl Streep et Forest Whitaker rendent des hommages poignants à Clint Eastwood",
+      "summary": "La mort de Clint Eastwood, à 96 ans, continue de provoquer une émotion planétaire. Deux de ses acteurs et pas des moindres, se souviennent du réalisateur : Forest Whitaker et Meryl Streep.",
+      "source": "Paris Match",
+      "feed_rank": 8,
+      "url": "https://www.parismatch.com/meryl-streep-forest-whitaker-rendent-hommages-poignants-clint-eastwood-6lkIZLSvPfpe8pTjpPOO76",
+      "published_at": "2026-12-24T15:54:34+00:00",
+      "category": "Société",
+      "communication_angle": "Cette actualité culturelle montre comment une œuvre se construit une place dans l'attention collective. Les communicants peuvent observer le rôle de la bande-annonce, du bouche-à-oreille, des communautés de fans et du calendrier de sortie dans la visibilité d'un lancement. Sujet suivi : « Meryl Streep et Forest Whitaker rendent des hommages poignants à Clint Eastwood ».",
       "coverage_sources": [
         "Paris Match"
       ],
@@ -4500,22 +4611,6 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
-    },
-    {
-      "id": "c2ef0abefa76",
-      "title": "Meryl Streep et Forest Whitaker rendent des hommages poignants à Clint Eastwood",
-      "summary": "La mort de Clint Eastwood, à 96 ans, continue de provoquer une émotion planétaire. Deux de ses acteurs et pas des moindres, se souviennent du réalisateur : Forest Whitaker et Meryl Streep.",
-      "source": "Paris Match",
-      "feed_rank": 7,
-      "url": "https://www.parismatch.com/meryl-streep-forest-whitaker-rendent-hommages-poignants-clint-eastwood-6lkIZLSvPfpe8pTjpPOO76",
-      "published_at": "2026-12-24T15:54:34+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité culturelle montre comment une œuvre se construit une place dans l'attention collective. Les communicants peuvent observer le rôle de la bande-annonce, du bouche-à-oreille, des communautés de fans et du calendrier de sortie dans la visibilité d'un lancement. Sujet suivi : « Meryl Streep et Forest Whitaker rendent des hommages poignants à Clint Eastwood ».",
-      "coverage_sources": [
-        "Paris Match"
-      ],
-      "coverage_count": 1,
       "mention_count": 1
     },
     {
@@ -4683,7 +4778,7 @@
       "title": "Thaïlande : l'hommage grandiose à la reine mère Sirikit",
       "summary": "Stéphane Bern a assisté aux funérailles majestueuses de la reine mère Sirikit.",
       "source": "Paris Match",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.parismatch.com/thailande-lhommage-grandiose-reine-mere-sirikit-1ihpxAH8SfFXkMf1McPib5",
       "published_at": "2026-12-24T15:37:54+00:00",
       "category": "Société",
@@ -4699,7 +4794,7 @@
       "title": "Judo : le premier combattant africain champion du monde est décédé à 48 ans",
       "summary": "Anis Lounifi, premier combattant africain à remporter un titre de champion du monde de judo, est décédé, ce jeudi, en Belgique. Il avait 48 ans. Il a marqué l’histoire du judo. Le combattant tunisien Anis Lounifi est décédé, ce jeudi, à Bruxelles (Belgique) à l’âge de 48 ans. Si les circonstances de son décès n’ont pas été révélées, il aurait succombé à…",
       "source": "CNews",
-      "feed_rank": 14,
+      "feed_rank": 16,
       "url": "https://www.cnews.fr/sport/2026-12-24/judo-le-premier-combattant-africain-champion-du-monde-est-decede-48-ans-1978264",
       "published_at": "2026-12-24T15:29:19+00:00",
       "category": "Sport",
@@ -4715,7 +4810,7 @@
       "title": "Victime du syndrome du «bébé secoué», il décide de saisir la justice et obtient 15,8 millions d’euros de préjudice",
       "summary": "Souffrant du syndrome du «bébé secoué», un homme de 22 ans s’est vu attribuer des dommages-intérêts de plus de 15 millions d’euros après avoir fait appel à la justice. Ce jeune homme de 22 ans aura finalement eu gain de cause. Le 26 novembre dernier, un homme atteint du « syndrome du bébé secoué» a reçu 15,8 millions d’euros de dommages-intérêts après…",
       "source": "CNews",
-      "feed_rank": 15,
+      "feed_rank": 17,
       "url": "https://www.cnews.fr/france/2026-12-24/victime-du-syndrome-du-bebe-secoue-il-decide-de-saisir-la-justice-et-obtient-158",
       "published_at": "2026-12-24T15:27:44+00:00",
       "category": "Société",
@@ -4859,7 +4954,7 @@
       "title": "« À Noël, un chrétien qui ignore tout du judaïsme passe à côté du Christ »",
       "summary": "À Noël, les chrétiens célèbrent Dieu qui se fait homme. Mais ont-ils suffisamment conscience que le Verbe s’est fait chair juive ? Loin d’être une simple donnée historique, la judéité de Jésus engage la compréhension des Évangiles, affirme le père Alexandre Comte, délégué national pour les relations avec le judaïsme à la CEF.",
       "source": "La Croix",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.la-croix.com/religion/a-noel-un-chretien-qui-ignore-tout-du-judaisme-passe-a-cote-du-christ-20261224",
       "published_at": "2026-12-24T15:13:26+00:00",
       "category": "Société",
@@ -4917,7 +5012,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "4194dcf98daa",
@@ -4998,7 +5093,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "56e10b3616a4",
@@ -5021,7 +5116,7 @@
       "title": "Harry Potter : une série était-elle vraiment nécessaire ? Le réalisateur répond",
       "summary": "Le réalisateur Mark Mylod n’a pas manqué de réagir aux interrogations de nombreux fans d’Harry Potter sur leur volonté réelle de regarder la série attendue sur HBO Max, et leur suggère de regarder au moins un épisode. Se laisser tenter. La série « Harry Potter» est sans nul doute l’événement télévisuel de cette fin d’année 2026, mais nombreux sont les…",
       "source": "CNews",
-      "feed_rank": 16,
+      "feed_rank": 18,
       "url": "https://www.cnews.fr/divertissement/2026-12-24/harry-potter-une-serie-etait-elle-vraiment-necessaire-le-realisateur",
       "published_at": "2026-12-24T15:01:50+00:00",
       "category": "Culture",
@@ -5069,7 +5164,7 @@
       "title": "Robe Rouje, sac croco Barbie et tailleur McCartney : les 5 meilleurs looks de Charlotte Casiraghi en 2026",
       "summary": "Elle reste peut-être une fidèle de Chanel, mais il arrive de voir Charlotte Casiraghi dans des tenues d'autres marques. En 2026, la Monégasque s'est notamment essayée aux créations de la marque parisienne Rouje, ou encore aux pièces vegan Stella McCartney.",
       "source": "Paris Match",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.parismatch.com/robe-rouje-sac-croco-barbie-tailleur-mccartney-5-meilleurs-looks-charlotte-casiraghi-en-2026-19SGDbFbkKGp1ktolzLYtl",
       "published_at": "2026-12-24T15:00:15+00:00",
       "category": "Médias & communication",
@@ -5107,12 +5202,11 @@
       "category": "International",
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Guerre en Ukraine : la première trêve de Noël tient malgré des violations de Kiev et Moscou ».",
       "coverage_sources": [
-        "France 24",
         "L'Humanité",
         "Midi Libre"
       ],
-      "coverage_count": 3,
-      "mention_count": 4
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
       "id": "aff8264fb9ab",
@@ -5295,7 +5389,7 @@
       "title": "« Je développe un agent IA, restez à l'écoute... » : Serena Williams surprend ses fans en se lançant dans l'Intelligence Artificielle",
       "summary": "À 45 ans, la légende du tennis ne raccroche pas complètement sa raquette et se lance dans la tech. Objectif : propulser son fonds d'investissement grâce à l'intelligence artificielle.",
       "source": "Paris Match",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.parismatch.com/je-developpe-agent-ia-restez-lecoute-serena-williams-surprend-ses-fans-se-lance-dans-lintelligence-artificielle-7CofFFN3EmI0yEUmQis0lM",
       "published_at": "2026-12-24T14:50:52+00:00",
       "category": "Sciences & tech",
@@ -5311,7 +5405,7 @@
       "title": "Fête de la Sainte Famille : « L’enfant, lui, grandissait et se fortifiait » – année B",
       "summary": "À peine né, Jésus entame le chemin d’humanité qui le conduira de la crèche à la croix. Il passe par le temple de Jérusalem, maison de son Père et lieu de ses futurs tourments. Mgr Benoît Rivière, évêque d’Autun, voit dans cet événement l’invincible humilité qui caractérisera sa vie.",
       "source": "La Croix",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.la-croix.com/religion/fete-de-la-sainte-famille-l-enfant-lui-grandissait-et-se-fortifiait-annee-b-20261224",
       "published_at": "2026-12-24T14:50:06+00:00",
       "category": "Société",
@@ -5359,7 +5453,7 @@
       "title": "Belgique : un crucifix et plusieurs statues de la Vierge vandalisés à l'approche de Noël",
       "summary": "En Belgique, à l’orée de Noël, un crucifix et plusieurs statues mariales ont été retrouvés vandalisés, selon Cathobel, le portail de l’Église de Belgique. Actes antichrétiens ou vandalisme gratuit ?",
       "source": "La Croix",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.la-croix.com/religion/belgique-un-crucifix-et-plusieurs-statues-de-la-vierge-vandalises-a-l-approche-de-noel-20261224",
       "published_at": "2026-12-24T14:45:14+00:00",
       "category": "Société",
@@ -5503,7 +5597,7 @@
       "title": "Cyclisme : un coureur australien arrêté pour conduite en état d’ivresse",
       "summary": "Le coureur australien Jarrad Drizners a été arrêté en état d’ivresse, en début de semaine, en Andorre avec un taux de 2,80g/l d’alcool dans le sang. Il a été contrôlé au volant de sa voiture. Jarrad Drizners a été arrêté par la police en état d’ivresse, en début de semaine, lors d’un contrôle de routine en Andorre, où il réside, a rapporté le média…",
       "source": "CNews",
-      "feed_rank": 17,
+      "feed_rank": 19,
       "url": "https://www.cnews.fr/sport/2026-12-24/cyclisme-un-coureur-australien-arrete-pour-conduite-en-etat-divresse-1978247",
       "published_at": "2026-12-24T14:30:22+00:00",
       "category": "Médias & communication",
@@ -5575,122 +5669,6 @@
       "communication_angle": "Cette mobilisation révèle un écart possible entre le discours des organisations et l'expérience vécue par leurs publics. Elle demande d'écouter les revendications, de reconnaître les impacts concrets et d'éviter les formules toutes faites qui risquent d'envenimer le dialogue. Sujet suivi : « C’est l’armée israélienne qui le dit : Tel Aviv viole ses engagements en matière d’aide humanitaire à Gaza ».",
       "coverage_sources": [
         "L'Humanité"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "bac35c28a388",
-      "title": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires",
-      "summary": "🇸🇳 À Dakar, des collaborateurs du COJOJ réclament leurs salaires de novembre impayés. Ils demandent aussi leurs indemnités de fin de contrat et attendent également le paiement de leurs congés non pris.",
-      "source": "France 24",
-      "feed_rank": 16,
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-joj-dakar-2026-des-employ%C3%A9s-du-cojoj-manifestent-pour-r%C3%A9clamer-leurs-salaires",
-      "published_at": "2026-12-24T14:28:21+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "France 24"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "c707f2cdd194",
-      "title": "Au moins 27 morts dans le nord-ouest du Pakistan après un attentat-suicide, dans un contexte de guerre ouverte avec l’Afghanistan",
-      "summary": "Dans le contexte de guerre ouverte entre le Pakistan et l'Afghanistan, un attentat-suicide a eu lieu, jeudi 24 décembre, dans la province de Khyber Pakhtunkhwa, au nord-ouest du Pakistan. 27 morts et 37 blessés ont été recensés, a annoncé à l'AFP un porte-parole du gouvernement provincial, alors qu'aucun groupe armé ne revendique pour l'heure cet attentat.",
-      "source": "L'Humanité",
-      "feed_rank": 5,
-      "url": "https://www.humanite.fr/monde/afghanistan/au-moins-27-morts-dans-le-nord-ouest-du-pakistan-apres-un-attentat-suicide-dans-un-contexte-de-guerre-ouverte-avec-lafghanistan",
-      "published_at": "2026-12-24T14:28:00+00:00",
-      "category": "International",
-      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Au moins 27 morts dans le nord-ouest du Pakistan après un attentat-suicide, dans un contexte de guerre ouverte avec l’Afghanistan ».",
-      "coverage_sources": [
-        "RFI",
-        "Courrier International",
-        "Euronews",
-        "Libération",
-        "L'Humanité"
-      ],
-      "coverage_count": 5,
-      "mention_count": 5
-    },
-    {
-      "id": "245852361c6c",
-      "title": "MMA : une star de l’UFC confie avoir consulté un neurologue pour des «lésions cérébrales irréversibles»",
-      "summary": "Ancienne gloire de l’UFC, Dustin Poirier s’est confié sur son état de santé mentale après sa carrière en MMA, ce mercredi, dans un podcast. Des mots très forts. Dustin Poirier, ex-champion intérimaire des poids légers de l’UFC, a évoqué sans détour ses problèmes de santé, au micro du podcast «RIDEOUT : The Other Side of Hard». Celui qui est désormais à…",
-      "source": "CNews",
-      "feed_rank": 18,
-      "url": "https://www.cnews.fr/sport/2026-12-24/mma-une-star-de-lufc-confie-avoir-consulte-un-neurologue-pour-des-lesions",
-      "published_at": "2026-12-24T14:28:00+00:00",
-      "category": "Société",
-      "communication_angle": "Sur un sujet de santé, la clarté et la prudence sont essentielles : un message imprécis peut créer de l'inquiétude ou de fausses attentes. Les communicants doivent s'appuyer sur des sources médicales fiables, expliquer les incertitudes et adapter le niveau de détail au public. Sujet suivi : « MMA : une star de l’UFC confie avoir consulté un neurologue pour des «lésions cérébrales irréversibles» ».",
-      "coverage_sources": [
-        "CNews"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "4969bec9f3d3",
-      "title": "La détresse des palestiniens à Gaza submergés par les intempéries",
-      "summary": "Des centaines de milliers de déplacés palestiniens éprouvent un hiver infernal avec très peu d'aide humanitaire.",
-      "source": "France 24",
-      "feed_rank": 18,
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-d%C3%A9tresse-des-palestiniens-%C3%A0-gaza-submerg%C3%A9s-par-les-intemp%C3%A9ries",
-      "published_at": "2026-12-24T14:19:40+00:00",
-      "category": "International",
-      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « La détresse des palestiniens à Gaza submergés par les intempéries ».",
-      "coverage_sources": [
-        "France 24"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "70d06e68d40f",
-      "title": "SpaceX reconnait avoir limité les capacités de Starlink en Ukraine et mis en danger les civils face aux attaques russes",
-      "summary": "Elon Musk avait jeté la pierre sur l’administration Trump pour expliquer les ralentissements de son système de satellites en Ukraine, qui avaient empêché une contre-attaque efficace face à la Russie en octobre. Ce mercredi 23 décembre, SpaceX a fait, à demi-mot, son mea-culpa.",
-      "source": "Libération",
-      "feed_rank": 17,
-      "url": "https://www.liberation.fr/international/spacex-reconnait-avoir-limite-les-capacites-de-starlink-en-ukraine-et-mis-en-danger-les-civils-face-aux-attaques-russes-20261224_OLYFSYSFYJHC5EGQIWHV7KZC6I/",
-      "published_at": "2026-12-24T14:19:36+00:00",
-      "category": "International",
-      "communication_angle": "Cet événement international peut déplacer les alliances, les sensibilités et les perceptions d'un pays ou d'une organisation. En communication, il faut adapter les références au contexte local, surveiller les réactions des différentes parties et ne pas plaquer une lecture nationale unique. Sujet suivi : « SpaceX reconnait avoir limité les capacités de Starlink en Ukraine et mis en danger les civils face aux attaques russes ».",
-      "coverage_sources": [
-        "Libération"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "4d616708dcaf",
-      "title": "Grèce et Chypre : les villages de Noël attirent les visiteurs pour les fêtes",
-      "summary": "Du Moulin des Lutins à Trikala et de l'Oniroupoli de Drama jusqu'au Champ de Mars à Athènes et aux neuf villages de Noël officiels de Chypre, les deux pays revêtent leurs habits de fête.",
-      "source": "Euronews",
-      "feed_rank": 14,
-      "url": "https://fr.euronews.com/2026/12/24/grece-et-chypre-les-villages-de-noel-attirent-les-visiteurs-pour-les-fetes",
-      "published_at": "2026-12-24T14:18:35+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Grèce et Chypre : les villages de Noël attirent les visiteurs pour les fêtes » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Euronews"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "0b3dce0b6632",
-      "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
-      "summary": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de performance. Le directeur général d'OpenAI souhaite également soumettre leurs activités de recherche à des inspections fédérales.",
-      "source": "Le Monde Informatique",
-      "feed_rank": 4,
-      "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
-      "published_at": "2026-12-24T14:17:25+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "Cette actualité liée à l'IA pose une question très concrète aux communicants : comment gagner en rapidité sans sacrifier l'exactitude, la transparence ni le ton de marque ? Elle invite à définir ce qui peut être automatisé et ce qui doit rester validé par un humain. Sujet suivi : « Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées ».",
-      "coverage_sources": [
-        "Le Monde Informatique"
       ],
       "coverage_count": 1,
       "mention_count": 1
