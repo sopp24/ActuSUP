@@ -1,23 +1,28 @@
 {
-  "last_updated": "2026-12-26T19:35:41.551974+00:00",
-  "last_attempt": "2026-12-26T19:35:41.551974+00:00",
+  "last_updated": "2026-12-26T19:51:07.791247+00:00",
+  "last_attempt": "2026-12-26T19:51:07.791247+00:00",
   "timezone": "UTC; affichage en heure de Paris dans le navigateur",
   "article_count": 300,
-  "raw_article_count": 857,
-  "unique_story_count": 712,
+  "raw_article_count": 789,
+  "unique_story_count": 698,
   "sources_configured": 46,
   "sources_with_errors": [
+    "Franceinfo (TV)",
+    "France 24",
+    "RFI",
     "Actu.fr",
     "Les Échos",
+    "Ouest-France",
     "La Voix du Nord",
     "Le Point",
     "L'Obs",
+    "France Info (Radio)",
     "Reporterre"
   ],
-  "note": "Certains flux n’ont pas répondu lors de cette collecte : Actu.fr, Les Échos, La Voix du Nord, Le Point, L'Obs, Reporterre. La sélection peut donc être incomplète.",
-  "featured_window_start": "2026-11-26T19:35:41.551974+00:00",
-  "featured_window_end": "2026-12-26T19:35:41.551974+00:00",
-  "featured_pool_count": 855,
+  "note": "Certains flux n’ont pas répondu lors de cette collecte : Franceinfo (TV), France 24, RFI, Actu.fr, Les Échos, Ouest-France, La Voix du Nord, Le Point, L'Obs, France Info (Radio), Reporterre. La sélection peut donc être incomplète.",
+  "featured_window_start": "2026-11-26T19:51:07.791247+00:00",
+  "featured_window_end": "2026-12-26T19:51:07.791247+00:00",
+  "featured_pool_count": 787,
   "featured_story_count": 360,
   "featured_sources_count": 38,
   "featured_ranking_method": "importance sur 30 jours : médias distincts (pondérés) qui relaient la même histoire, persistance sur plusieurs jours, volume d'articles, présence en tête des flux, signaux éditoriaux, fraîcheur douce ; contenus de confort ou promotionnels écartés et diversité des sujets imposée",
@@ -60,7 +65,7 @@
       ],
       "coverage_count": 25,
       "mention_count": 174,
-      "importance_score": 32.593,
+      "importance_score": 32.585,
       "latest_coverage_at": "2026-12-26T17:00:00+00:00",
       "first_coverage_at": "2026-11-30T17:32:24+00:00",
       "active_days": 25,
@@ -99,7 +104,7 @@
       ],
       "coverage_count": 20,
       "mention_count": 117,
-      "importance_score": 30.164,
+      "importance_score": 30.156,
       "latest_coverage_at": "2026-12-26T16:22:30+00:00",
       "first_coverage_at": "2026-12-01T05:38:49+00:00",
       "active_days": 20,
@@ -139,7 +144,7 @@
       ],
       "coverage_count": 21,
       "mention_count": 69,
-      "importance_score": 28.735,
+      "importance_score": 28.728,
       "latest_coverage_at": "2026-12-25T08:36:04+00:00",
       "first_coverage_at": "2026-12-12T05:58:04+00:00",
       "active_days": 12,
@@ -182,7 +187,7 @@
       ],
       "coverage_count": 24,
       "mention_count": 75,
-      "importance_score": 26.755,
+      "importance_score": 26.748,
       "latest_coverage_at": "2026-12-25T21:02:33+00:00",
       "first_coverage_at": "2026-12-23T01:51:26+00:00",
       "active_days": 3,
@@ -228,7 +233,7 @@
       ],
       "coverage_count": 27,
       "mention_count": 151,
-      "importance_score": 30.851,
+      "importance_score": 30.843,
       "latest_coverage_at": "2026-12-26T05:01:48+00:00",
       "first_coverage_at": "2026-12-01T09:24:05+00:00",
       "active_days": 22,
@@ -275,7 +280,7 @@
       ],
       "coverage_count": 28,
       "mention_count": 122,
-      "importance_score": 24.782,
+      "importance_score": 24.778,
       "latest_coverage_at": "2026-12-17T17:11:32+00:00",
       "first_coverage_at": "2026-11-30T18:57:08+00:00",
       "active_days": 15,
@@ -310,7 +315,7 @@
       ],
       "coverage_count": 16,
       "mention_count": 38,
-      "importance_score": 24.193,
+      "importance_score": 24.187,
       "latest_coverage_at": "2026-12-26T13:58:24+00:00",
       "first_coverage_at": "2026-12-24T07:13:36+00:00",
       "active_days": 3,
@@ -347,7 +352,7 @@
       ],
       "coverage_count": 18,
       "mention_count": 75,
-      "importance_score": 27.904,
+      "importance_score": 27.897,
       "latest_coverage_at": "2026-12-26T16:00:51+00:00",
       "first_coverage_at": "2026-12-01T20:22:13+00:00",
       "active_days": 20,
@@ -379,7 +384,7 @@
       ],
       "coverage_count": 13,
       "mention_count": 24,
-      "importance_score": 23.776,
+      "importance_score": 23.77,
       "latest_coverage_at": "2026-12-26T17:12:13+00:00",
       "first_coverage_at": "2026-12-19T06:15:50+00:00",
       "active_days": 5,
@@ -415,7 +420,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 22,
-      "importance_score": 22.708,
+      "importance_score": 22.703,
       "latest_coverage_at": "2026-12-22T11:33:17+00:00",
       "first_coverage_at": "2026-12-07T22:48:51+00:00",
       "active_days": 10,
@@ -460,7 +465,7 @@
       ],
       "coverage_count": 26,
       "mention_count": 133,
-      "importance_score": 30.504,
+      "importance_score": 30.497,
       "latest_coverage_at": "2026-12-26T05:45:01+00:00",
       "first_coverage_at": "2026-12-02T10:11:20+00:00",
       "active_days": 24,
@@ -503,7 +508,7 @@
       ],
       "coverage_count": 24,
       "mention_count": 43,
-      "importance_score": 26.132,
+      "importance_score": 26.126,
       "latest_coverage_at": "2026-12-25T06:30:00+00:00",
       "first_coverage_at": "2026-11-26T16:35:44+00:00",
       "active_days": 22,
@@ -539,7 +544,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 42,
-      "importance_score": 24.185,
+      "importance_score": 24.179,
       "latest_coverage_at": "2026-12-25T19:00:00+00:00",
       "first_coverage_at": "2026-12-13T11:55:41+00:00",
       "active_days": 9,
@@ -576,7 +581,7 @@
       ],
       "coverage_count": 18,
       "mention_count": 38,
-      "importance_score": 20.641,
+      "importance_score": 20.638,
       "latest_coverage_at": "2026-12-17T16:41:22+00:00",
       "first_coverage_at": "2026-12-03T18:16:33+00:00",
       "active_days": 12,
@@ -611,7 +616,7 @@
       ],
       "coverage_count": 16,
       "mention_count": 29,
-      "importance_score": 22.444,
+      "importance_score": 22.439,
       "latest_coverage_at": "2026-12-24T15:14:29+00:00",
       "first_coverage_at": "2026-12-21T12:57:56+00:00",
       "active_days": 4,
@@ -645,7 +650,7 @@
       ],
       "coverage_count": 15,
       "mention_count": 23,
-      "importance_score": 21.778,
+      "importance_score": 21.773,
       "latest_coverage_at": "2026-12-26T15:00:00+00:00",
       "first_coverage_at": "2026-12-25T11:51:00+00:00",
       "active_days": 2,
@@ -681,7 +686,7 @@
       ],
       "coverage_count": 17,
       "mention_count": 39,
-      "importance_score": 25.004,
+      "importance_score": 24.998,
       "latest_coverage_at": "2026-12-26T17:31:07+00:00",
       "first_coverage_at": "2026-12-19T19:57:48+00:00",
       "active_days": 8,
@@ -723,7 +728,7 @@
       ],
       "coverage_count": 23,
       "mention_count": 113,
-      "importance_score": 28.777,
+      "importance_score": 28.771,
       "latest_coverage_at": "2026-12-23T06:45:16+00:00",
       "first_coverage_at": "2026-11-30T09:41:06+00:00",
       "active_days": 21,
@@ -763,7 +768,7 @@
       ],
       "coverage_count": 21,
       "mention_count": 70,
-      "importance_score": 24.068,
+      "importance_score": 24.064,
       "latest_coverage_at": "2026-12-18T07:25:35+00:00",
       "first_coverage_at": "2026-12-06T16:12:47+00:00",
       "active_days": 11,
@@ -797,7 +802,7 @@
       ],
       "coverage_count": 15,
       "mention_count": 26,
-      "importance_score": 20.225,
+      "importance_score": 20.221,
       "latest_coverage_at": "2026-12-20T05:47:00+00:00",
       "first_coverage_at": "2026-12-19T08:57:08+00:00",
       "active_days": 2,
@@ -805,6 +810,104 @@
     }
   ],
   "articles": [
+    {
+      "id": "ddd8b873dc4f",
+      "title": "Société. « C'est une honte » : cette retraitée s'indigne de son colis de Noël offert par sa mairie et relance le débat autour de ces cadeaux aux seniors",
+      "summary": "Entre accusations d'ingratitude, tensions intergénérationnelles et restrictions budgétaires, les cadeaux de fin d'année offerts par les municipalités aux personnes âgées suscitent une vague de critiques sur les réseaux sociaux.",
+      "source": "Le Dauphiné Libéré",
+      "feed_rank": 1,
+      "url": "https://www.ledauphine.com/societe/2026/12/26/colis-de-noel-des-seniors-entre-retraites-mecontents-et-jeunes-exasperes-une-tradition-municipale-sous-tension",
+      "published_at": "2026-12-26T19:40:00+00:00",
+      "category": "Société",
+      "communication_angle": "L'actualité touche aux canaux par lesquels les publics découvrent et commentent les messages. Elle invite à revoir le choix des plateformes, les règles de modération et les indicateurs d'engagement, sans confondre visibilité algorithmique et adhésion réelle. Sujet suivi : « Société. « C'est une honte » : cette retraitée s'indigne de son colis de Noël offert par sa mairie et relance le débat autour de ces cadeaux aux senio ».",
+      "coverage_sources": [
+        "Le Dauphiné Libéré"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "d1b90d249d7a",
+      "title": "Tensions entre les États-Unis et Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+      "summary": "Plusieurs médias ont rapporté que la Maison-Blanche et l’armée américaine élaboraient des plans en vue d’une potentielle intervention de Washington sur l’île",
+      "source": "Sud Ouest",
+      "feed_rank": 1,
+      "url": "https://www.sudouest.fr/international/etats-unis/tensions-entre-les-etats-unis-et-cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride-32037340.php",
+      "published_at": "2026-12-26T19:39:46+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Tensions entre les États-Unis et Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride ».",
+      "coverage_sources": [
+        "Sud Ouest",
+        "Le Dauphiné Libéré"
+      ],
+      "coverage_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "b2cc318c0c34",
+      "title": "Guerre en Ukraine: lors de la trêve de Noël, les Ukrainiens et les Russes se sont mutuellement reproché des milliers de violations",
+      "summary": "Le président ukrainien Volodymyr Zelensky a averti samedi que la Russie se préparait à mener de nouvelles frappes \"massives\" avant la nouvelle année, appelant à une \"désescalade\" et à privilégier la diplomatie.",
+      "source": "BFMTV",
+      "feed_rank": 1,
+      "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-lors-de-la-treve-de-noel-les-ukrainiens-et-les-russes-se-sont-mutuellement-reproche-des-milliers-de-violations_VN-202612260226.html",
+      "published_at": "2026-12-26T19:38:36+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Guerre en Ukraine: lors de la trêve de Noël, les Ukrainiens et les Russes se sont mutuellement reproché des milliers de violations ».",
+      "coverage_sources": [
+        "BFMTV"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "ce86276d8219",
+      "title": "Pas de retour à la normale sur le RER B au sud de Paris en début de semaine prochaine",
+      "summary": "La reprise du trafic sur la portion de la ligne entre Antony et Le Guichet interviendra à une date encore incertaine. La faute aux dégâts causés par un incendie en gare de Massy Palaiseau, le 19 décembre.",
+      "source": "Libération",
+      "feed_rank": 2,
+      "url": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/",
+      "published_at": "2026-12-26T19:34:46+00:00",
+      "category": "Environnement",
+      "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « Pas de retour à la normale sur le RER B au sud de Paris en début de semaine prochaine ».",
+      "coverage_sources": [
+        "Libération"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "5c15ec7356bf",
+      "title": "Le lanceur d’alerte Cédric Gouagout, qui dénonçait les poussières cancérogènes dans une carrière d’Imerys, est mort",
+      "summary": "<p>Après avoir travaillé dans une carrière bretonne exploitée par Imerys, il se disait « victime » du géant français des minéraux. Le lanceur d’alerte Cédric Gouagout, atteint d’une maladie respiratoire, est mort ce vendredi 25 décembre, a appris l’AFP auprès de ses proches samedi, confirmant une information du <em><a…",
+      "source": "20 Minutes",
+      "feed_rank": 2,
+      "url": "https://www.20minutes.fr/sante/4272162-20261226-lanceur-alerte-cedric-gouagout-denoncait-poussieres-cancerogenes-carriere-imerys-mort?at_medium=display&at_campaign=149",
+      "published_at": "2026-12-26T19:32:15+00:00",
+      "category": "Société",
+      "communication_angle": "Sur un sujet de santé, la clarté et la prudence sont essentielles : un message imprécis peut créer de l'inquiétude ou de fausses attentes. Les communicants doivent s'appuyer sur des sources médicales fiables, expliquer les incertitudes et adapter le niveau de détail au public. Sujet suivi : « Le lanceur d’alerte Cédric Gouagout, qui dénonçait les poussières cancérogènes dans une carrière d’Imerys, est mort ».",
+      "coverage_sources": [
+        "Libération",
+        "20 Minutes"
+      ],
+      "coverage_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "9765ef00f3d8",
+      "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+      "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction essentiellement représentative réside dans la participation.",
+      "source": "Le Monde",
+      "feed_rank": 9,
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+      "published_at": "2026-12-26T19:31:12+00:00",
+      "category": "Politique",
+      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant ».",
+      "coverage_sources": [
+        "Le Monde"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
     {
       "id": "917a61585c99",
       "title": "Le cri d’alerte de Gilles Goujon, un homme meurt dans un incendie, centième jour de grève à l’Imperator : l’essentiel de l’actu en région",
@@ -842,26 +945,25 @@
       "title": "Il compte Nicolas Sarkozy ou Pavel Durov parmi ses clients : un grand cabinet d'avocats victime d'une cyberattaque",
       "summary": "Le cabinet d'avocats Darrois Villey Maillot Brochier, qui a notamment pour client Nicolas Sarkozy, a confirmé samedi à l'AFP avoir été victime d'une cyberattaque. Selon FrenchBreaches, des cybercriminels ont affirmé avoir dérobé \"des documents judiciaires, financiers et commerciaux confidentiels concernant de grandes entreprises et leurs dirigeants\". Le…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html",
       "published_at": "2026-12-26T19:17:41+00:00",
       "category": "Économie",
       "communication_angle": "Au-delà de l'incident technique, une cyberattaque devient un test de confiance. La communication doit expliquer ce qui est établi, ce qui est encore vérifié, qui est concerné et quelles mesures sont prises, avec des mises à jour régulières plutôt que des assurances prématurées. Sujet suivi : « Il compte Nicolas Sarkozy ou Pavel Durov parmi ses clients : un grand cabinet d'avocats victime d'une cyberattaque ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "TF1 Info (TF1 / LCI)",
+        "Libération",
         "20 Minutes"
       ],
-      "coverage_count": 4,
-      "mention_count": 4
+      "coverage_count": 3,
+      "mention_count": 3
     },
     {
       "id": "68936c485171",
       "title": "Bientôt du camembert américain en Europe ? Donald Trump a signé la Farm Bill, une loi agricole majeure de 1.400 milliards de dollars",
       "summary": "En signant une nouvelle loi agricole, Donald Trump ouvre la voie à l'utilisation de 53 dénominations alimentaires par les producteurs américains, dont plusieurs appellations emblématiques européennes. Une décision qui fait craindre une concurrence déloyale et suscite déjà des inquiétudes au sein de l'Union européenne.",
       "source": "BFMTV",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-bientot-du-camembert-americain-en-europe-donald-trump-a-signe-la-farm-bill-une-loi-agricole-majeure-de-1-400-milliards-de-dollars_VN-202612260224.html",
       "published_at": "2026-12-26T19:17:04+00:00",
       "category": "Économie",
@@ -871,6 +973,22 @@
       ],
       "coverage_count": 1,
       "mention_count": 2
+    },
+    {
+      "id": "4bd9c6722bc6",
+      "title": "NBA : «Il aurait pu blesser Wembanyama», pourquoi un joueur de New York est très critiqué après avoir affronté le Français",
+      "summary": "Ancienne gloire et membre de la «Dream Team» des JO 1992, Charles Barkley a reproché à Karl-Anthony Towns ses actions «déloyales» face à Victor Wembanyama, lors de la victoire de San Antonio contre New York à Noël.",
+      "source": "Le Figaro",
+      "feed_rank": 9,
+      "url": "https://www.lefigaro.fr/sports/basket/nba/nba-il-aurait-pu-blesser-wembanyama-pourquoi-un-joueur-de-new-york-est-tres-critique-apres-avoir-affronte-le-francais-20261226",
+      "published_at": "2026-12-26T19:11:15+00:00",
+      "category": "Sport",
+      "communication_angle": "Cette actualité génère des émotions et rassemble des communautés engagées. Elle invite à observer le récit médiatique, les partenaires associés et les effets possibles sur l'image des personnes ou organisations concernées. Pour travailler ce cas, partez du sujet précis — « NBA : «Il aurait pu blesser Wembanyama», pourquoi un joueur de New York est très critiqué après avoir affronté le Français » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "Le Figaro"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "fa33417206a0",
@@ -935,6 +1053,7 @@
         "Franceinfo (TV)",
         "Le Monde",
         "Le Figaro",
+        "TF1 Info (TF1 / LCI)",
         "BFMTV",
         "CNews",
         "Libération",
@@ -946,8 +1065,8 @@
         "Le JDD",
         "Paris Match"
       ],
-      "coverage_count": 14,
-      "mention_count": 19
+      "coverage_count": 15,
+      "mention_count": 15
     },
     {
       "id": "447cb6379e24",
@@ -986,7 +1105,7 @@
       "title": "Meubles rétro, objets anciens, collections de vinyles… Pourquoi nos intérieurs vont prendre un sérieux coup de nostalgie en 2027",
       "summary": "Chaque année, Pinterest analyse l’évolution des recherches de ses utilisateurs pour déceler les futures tendances. Côté déco, la plateforme identifie trois styles qui s’invitent dans nos intérieurs en 2027. Les matières brutes attirent la Gen X et les baby-boomers, tandis que la Gen Z et les millennials se tournent vers le rétro et les collections.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.tf1info.fr/conso/meubles-retro-objets-anciens-collections-de-vinyles-pourquoi-nos-interieurs-vont-prendre-un-serieux-coup-de-nostalgie-en-2027-2484555.html",
       "published_at": "2026-12-26T19:00:00+00:00",
       "category": "Sciences & tech",
@@ -1034,7 +1153,7 @@
       "title": "EN DIRECT - \"Star Academy\" : qui va quitter le Château à l'issue du prime des évaluations en direct ?",
       "summary": "Ce samedi, le prime de la \"Star Academy\" ne ressemblera à aucun autre : les élèves vont devoir passer leurs évaluations en direct, devant le public. Six académiciens sont sur la sellette, tandis que Zoé, immunisée, est assurée de poursuivre l'aventure en 2027. Retrouvez les meilleurs moments de la \"Star Academy 2026\" en streaming sur TF1+.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.tf1info.fr/culture/star-academy-qui-va-quitter-le-chateau-a-l-issue-du-prime-des-evaluations-en-direct-2484972.html",
       "published_at": "2026-12-26T18:49:32+00:00",
       "category": "Société",
@@ -1050,7 +1169,7 @@
       "title": "Ebola en RDC : l’épidémie a fait plus de 7 000 morts, « la vigilance reste essentielle pour prévenir toute résurgence du virus »",
       "summary": "La flambée actuelle d’Ebola, officiellement déclarée à la mi-mai, est la plus meurtrière du pays, avec un taux de létalité d’environ 50 %",
       "source": "Sud Ouest",
-      "feed_rank": 1,
+      "feed_rank": 2,
       "url": "https://www.sudouest.fr/sante/ebola/ebola-en-rdc-l-epidemie-a-fait-plus-de-7-000-morts-la-vigilance-reste-essentielle-pour-prevenir-toute-resurgence-du-virus-32037122.php",
       "published_at": "2026-12-26T18:49:21+00:00",
       "category": "Société",
@@ -1094,29 +1213,44 @@
       "mention_count": 1
     },
     {
+      "id": "108c6c1fc6d2",
+      "title": "RD Congo. Épidémie d'Ebola : le bilan grimpe à plus de 7 000 morts, près de 14 000 cas confirmés à ce stade",
+      "summary": "La flambée actuelle est devenue en quelques mois la plus meurtrière de l'histoire de la République démocratique du Congo.",
+      "source": "Le Dauphiné Libéré",
+      "feed_rank": 12,
+      "url": "https://www.ledauphine.com/sante/2026/12/26/epidemie-d-ebola-le-bilan-grimpe-a-plus-de-7-000-morts-pres-de-14-000-cas-confirmes-a-ce-stade",
+      "published_at": "2026-12-26T18:40:00+00:00",
+      "category": "Sport",
+      "communication_angle": "Sur un sujet de santé, la clarté et la prudence sont essentielles : un message imprécis peut créer de l'inquiétude ou de fausses attentes. Les communicants doivent s'appuyer sur des sources médicales fiables, expliquer les incertitudes et adapter le niveau de détail au public. Sujet suivi : « RD Congo. Épidémie d'Ebola : le bilan grimpe à plus de 7 000 morts, près de 14 000 cas confirmés à ce stade ».",
+      "coverage_sources": [
+        "Le Dauphiné Libéré"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "1279b037982d",
       "title": "La date de reprise du trafic du RER B au sud de Paris encore incertaine",
       "summary": "<p>Depuis l’incendie survenu samedi 19 décembre, le trafic du RER B est interrompu entre Antony et Le Guichet, au sud de Paris. La date d’un retour à la normale est encore incertaine, a annoncé ce samedi 26 décembre la RATP.</p><p>« La circulation sur le tronçon interrompu ne pourra pas reprendre en début de semaine prochaine. Un nouveau point de…",
       "source": "20 Minutes",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.20minutes.fr/societe/4272159-20261226-date-reprise-trafic-rer-b-sud-paris-encore-incertaine?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T18:38:42+00:00",
       "category": "Environnement",
       "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « La date de reprise du trafic du RER B au sud de Paris encore incertaine ».",
       "coverage_sources": [
         "Le Monde",
-        "Le Figaro",
         "20 Minutes"
       ],
-      "coverage_count": 3,
-      "mention_count": 3
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
       "id": "6845de2e594a",
       "title": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël",
       "summary": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël. Un français sur trois chez les 25-34 ans.",
       "source": "BFMTV",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.bfmtv.com/societe/video-selon-un-sondage-ifop-pour-leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-noel_VN-202612260215.html",
       "published_at": "2026-12-26T18:37:24+00:00",
       "category": "Société",
@@ -1180,7 +1314,7 @@
       "title": "Professeur de chimie, sans étiquette politique… Qui est Radomir Saicic, le favori de l'élection présidentielle en Serbie ?",
       "summary": "Radomir Saicic est le grand favori pour succéder dimanche à Aleksander Vucic à la présidence de la Serbie. Ce professeur de chimie de 65 ans est soutenu pour la Liste étudiante, qui a remporté les élections législatives en octobre. TF1info vous présente ce candidat, sans étiquette et sans expérience politique, qui devrait diriger la Serbie après 14…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.tf1info.fr/international/professeur-de-chimie-sans-etiquette-politique-qui-est-radomir-saicic-le-grand-favori-de-l-election-presidentielle-en-serbie-ce-dimanche-2484968.html",
       "published_at": "2026-12-26T18:33:27+00:00",
       "category": "Politique",
@@ -1196,7 +1330,7 @@
       "title": "Disparition de Joy Valentin: le téléphone de l'adolescente retrouvé, une dizaine d'auditions réalisées... Le point sur l'enquête",
       "summary": "Joy Valentin, 15 ans, a disparu en Meurthe-et-Moselle dans la nuit de mercredi à jeudi. D'importantes recherches sont menées sur le terrain, notamment autour d'un canal qui borde son village. Sa trottinette électrique et son téléphone portable y ont notamment été retrouvés immergés.",
       "source": "BFMTV",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.bfmtv.com/police-justice/disparition-de-joy-valentin-le-telephone-de-l-adolescente-retrouve-une-dizaine-d-auditions-realisees-le-point-sur-l-enquete_AV-202612260213.html",
       "published_at": "2026-12-26T18:31:38+00:00",
       "category": "Société",
@@ -1276,7 +1410,7 @@
       "title": "Trente ans de folie Pokémon : des cours de récré aux salles des ventes, le jeu d’enfants (et de grands) vaut de l’or",
       "summary": "Les coffrets de Pokémon ont encore trouvé leur place sous les sapins de Noël cette année. Cela fait trois décennies que les cartes japonaises déferlent sur toute la planète. Les premiers collectionneurs",
       "source": "Sud Ouest",
-      "feed_rank": 2,
+      "feed_rank": 3,
       "url": "https://www.sudouest.fr/economie/conso-distribution/trente-ans-de-folie-pokemon-des-cours-de-recre-aux-salles-des-ventes-le-jeu-d-enfants-et-de-grands-vaut-de-l-or-32030285.php",
       "published_at": "2026-12-26T18:30:00+00:00",
       "category": "Société",
@@ -1292,7 +1426,7 @@
       "title": "Guerre en Ukraine. Après une courte trêve, Poutine reprend sa stratégie de la terreur et tente de faire plier Kiev",
       "summary": "Le répit aura été de courte durée. La Russie a repris ses attaques contre les civils ukrainiens dès la fin de la trêve de Noël, en attendant deux autres cessez-le-feu de 48 heures. En situation d’échec sur le front, Vladimir Poutine cherche toujours à faire plier l’Ukraine pour l’obliger à capituler.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 12,
+      "feed_rank": 13,
       "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/26/apres-une-courte-treve-poutine-reprend-sa-strategie-de-la-terreur-et-tente-de-faire-plier-kiev",
       "published_at": "2026-12-26T18:30:00+00:00",
       "category": "International",
@@ -1340,7 +1474,7 @@
       "title": "Face aux inondations liées au phénomène El Niño, une ville de 7.500 habitants entièrement évacuée au Paraguay",
       "summary": "À 150 kilomètres au sud de la capitale Asuncion, la ville paraguayenne d'Alberdi est presque entièrement encerclée par les eaux à la suite du phénomène météorologique El Niño et la crue du fleuve Paraguay.",
       "source": "BFMTV",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.bfmtv.com/international/amerique-latine/face-aux-inondations-liees-au-phenomene-el-nino-une-ville-de-7-500-habitants-entierement-evacuee-au-paraguay_AD-202612260210.html",
       "published_at": "2026-12-26T18:23:51+00:00",
       "category": "Environnement",
@@ -1388,7 +1522,7 @@
       "title": "Un grand cabinet d’avocats parisien, avec plusieurs clients de renom, victime d’une cyberattaque",
       "summary": "Les cybercriminels affirment avoir dérobé près d’un téraoctet de données, dont des documents judiciaires, financiers et commerciaux confidentiels, selon le site spécialisé FrenchBreaches.",
       "source": "Le Figaro",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226",
       "published_at": "2026-12-26T18:20:23+00:00",
       "category": "Sciences & tech",
@@ -1580,7 +1714,7 @@
       "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
       "summary": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
       "source": "Le Monde",
-      "feed_rank": 16,
+      "feed_rank": 10,
       "url": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
       "published_at": "2026-12-26T18:00:01+00:00",
       "category": "Politique",
@@ -1628,7 +1762,7 @@
       "title": "Cuisine : voici trois tendances qui devraient inspirer nos assiettes en 2027, selon Pinterest",
       "summary": "Chaque année, Pinterest dévoile ses prédictions sur les tendances à venir. Côté cuisine, la plateforme s’est intéressée aux recettes et saveurs qui vont s’inviter dans nos assiettes en 2027. Voici les trois tendances culinaires qui gagnent du terrain.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.tf1info.fr/conso/cuisine-voici-trois-tendances-qui-devraient-inspirer-nos-assiettes-en-2027-selon-pinterest-2484219.html",
       "published_at": "2026-12-26T18:00:00+00:00",
       "category": "Société",
@@ -1708,7 +1842,7 @@
       "title": "\"Le meilleur cadeau de Noël\" : à 52 ans, l'actrice oscarisée Hilary Swank annonce la naissance de son troisième enfant",
       "summary": "La star oscarisée pour ses rôles dans les films \"Boys Don't Cry\" et \"Million Dollar Baby\" a annoncé vendredi la naissance de son troisième enfant. \"Enfin à la maison\", a écrit Hilary Swank en légende d'un cliché en noir et blanc sur Instagram. L'actrice de 52 ans est déjà mère de jumeaux, nés en 2023.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.tf1info.fr/culture/le-meilleur-cadeau-de-noel-a-52-ans-l-actrice-oscarisee-hilary-swank-annonce-la-naissance-de-son-troisieme-enfant-2484967.html",
       "published_at": "2026-12-26T17:56:24+00:00",
       "category": "Société",
@@ -1772,7 +1906,7 @@
       "title": "«J’ai l’impression qu’on nous torture» : à Kyiv, après la trêve, l’éternel recommencement de la guerre",
       "summary": "La première des trois trêves de fin d’année en Ukraine s’est achevée avec la reprise des frappes russes sur les infrastructures énergétiques à Kyiv, dont des quartiers entiers sont privés d’eau et d’électricité. Volodymyr Zelensky s’attend à une intensification, avant une nouvelle trêve en trompe-l’œil le jour du Nouvel an.",
       "source": "Libération",
-      "feed_rank": 1,
+      "feed_rank": 4,
       "url": "https://www.liberation.fr/international/europe/jai-limpression-quon-nous-torture-a-kyiv-apres-la-treve-leternel-recommencement-de-la-guerre-20261226_5EIDG3L6HJAXJAYHDNER3DE7F4/",
       "published_at": "2026-12-26T17:52:21+00:00",
       "category": "International",
@@ -1798,14 +1932,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "9c102ed855bb",
       "title": "Au Nigeria, 21 morts dans une bousculade",
       "summary": "Au moins 21 personnes sont mortes samedi 26 décembre dans un mouvement de foule à un événement caritatif, après un drame au bilan similaire la veille. Plus de 60% de la population vit sous le seuil de pauvreté au Nigeria, où de nouvelles élections sont prévues en janvier.",
       "source": "Libération",
-      "feed_rank": 2,
+      "feed_rank": 5,
       "url": "https://www.liberation.fr/international/afrique/au-nigeria-21-morts-dans-une-bousculade-20261226_QUFQCZUNJVD5HIAG3ZNSAPFTOM/",
       "published_at": "2026-12-26T17:47:32+00:00",
       "category": "Politique",
@@ -1869,7 +2003,7 @@
       "title": "Élection présidentielle: en baisse dans les sondages, Teddy Riner à la recherche d'un second souffle",
       "summary": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, son archipel d'origine. Teddy Riner prévoit un \"grand accueil populaire\" samedi à 14h à l'aéroport international de Pointe-à-Pitre.",
       "source": "BFMTV",
-      "feed_rank": 15,
+      "feed_rank": 16,
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html",
       "published_at": "2026-12-26T17:42:24+00:00",
       "category": "Politique",
@@ -1885,7 +2019,7 @@
       "title": "L'équipage d'Apollo 8 avait photographié le flash lumineux d'un essai nucléaire chinois depuis l'espace",
       "summary": "Il y a 60 ans, l'équipage d'Apollo 8 avait capturé, sans le savoir, le halo lumineux d'un essai nucléaire chinois depuis l'espace. Grâce à l'intelligence artificielle, un chercheur a pu mettre en évidence cette coïncidence pour le moins remarquable.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 7,
+      "feed_rank": 8,
       "url": "https://www.tf1info.fr/sciences-et-innovation/l-equipage-d-apollo-8-avait-photographie-le-flash-lumineux-d-un-essai-nucleaire-chinois-depuis-l-espace-2484969.html",
       "published_at": "2026-12-26T17:40:56+00:00",
       "category": "Sciences & tech",
@@ -1959,7 +2093,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "137f981d5244",
@@ -1982,7 +2116,7 @@
       "title": "Afrique du Sud. L'influenceuse fitness Sbahle Mpisane retrouvée morte poignardée à Johannesburg",
       "summary": "Suivie par 2,4 millions de personnes sur Instagram, l'influenceuse sud-africaine de 33 ans a été retrouvée poignardée jeudi à Johannesburg.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 13,
+      "feed_rank": 14,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/26/l-influenceuse-fitness-sbahle-mpisane-retrouvee-morte-poignardee-a-johannesburg",
       "published_at": "2026-12-26T17:35:00+00:00",
       "category": "Médias & communication",
@@ -2031,7 +2165,7 @@
       "title": "Tensions entre Donald Trump et Cuba: \"La Chine continuera à soutenir Cuba\", rappelle le porte-parole du ministère des Affaires étrangères chinois, Guo Jiakun",
       "summary": "Alors que les tensions entre Washington et La Havane se sont intensifiées, Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba.",
       "source": "BFMTV",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-tensions-entre-donald-trump-et-cuba-la-chine-continuera-a-soutenir-cuba-rappelle-le-porte-parole-du-ministere-des-affaires-etrangeres-chinois-guo-jiakun_VN-202612260203.html",
       "published_at": "2026-12-26T17:31:07+00:00",
       "category": "International",
@@ -2085,14 +2219,12 @@
       "category": "International",
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Arabie saoudite : deux morts et 24 blessés à Riyad après l'interception d'un missile houthi ».",
       "coverage_sources": [
-        "RFI",
         "CNews",
-        "Ouest-France",
         "Sud Ouest",
         "Le Dauphiné Libéré"
       ],
-      "coverage_count": 5,
-      "mention_count": 5
+      "coverage_count": 3,
+      "mention_count": 3
     },
     {
       "id": "884c9af39b9d",
@@ -2115,7 +2247,7 @@
       "title": "\"On est livrés à nous-mêmes\": le père de Luka, disparu à Kehl, regrette l'absence d'informations des autorités mais salue l'engagement des bénévoles",
       "summary": "Steve Gaugein, le père de Luka, jeune homme qui a disparu à Kehl dans la nuit du 11 au 12 décembre, a témoigné sur BFMTV ce samedi. Il a déploré le manque d'informations des autorités mais a salué l'engagement des bénévoles. Il a précisé que les recherches se poursuivent.",
       "source": "BFMTV",
-      "feed_rank": 17,
+      "feed_rank": 18,
       "url": "https://www.bfmtv.com/international/europe/allemagne/on-est-livres-a-nous-memes-le-pere-de-luka-disparu-a-kehl-regrette-l-absence-d-informations-des-autorites-mais-salue-l-engagement-des-benevoles_AV-202612260202.html",
       "published_at": "2026-12-26T17:24:43+00:00",
       "category": "Culture",
@@ -2163,7 +2295,7 @@
       "title": "Tensions Cuba-États-Unis : \"Je vois mal comment une opération militaire pourrait avoir du sens\", estime le général François Chauvancy",
       "summary": "Un navire de guerre américain a récemment été aperçu à proximité des côtes cubaines. Sa présence pose question alors que Donald Trump n'exclut pas de lancer une offensive à Cuba. Une intervention de Washington est-elle vraiment possible ? L'analyse du général François Chauvancy, invité sur LCI.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.tf1info.fr/international/video-tensions-cuba-etats-unis-je-vois-mal-comment-une-operation-militaire-pourrait-avoir-du-sens-estime-le-general-francois-chauvancy-2484963.html",
       "published_at": "2026-12-26T17:17:50+00:00",
       "category": "International",
@@ -2205,7 +2337,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "26e680f49f93",
@@ -2244,13 +2376,12 @@
       "title": "Guerre en Ukraine : Dès la fin de la trêve de Noël, Kiev frappée et sans chauffage, Zelensky appelle à la désescalade",
       "summary": "<p>Vous avez raté les derniers événements sur la guerre en Ukraine ? <em>20 Minutes</em> fait le point pour vous tous les soirs. Voici l’essentiel de ce samedi 26 décembre 2026, au 1.766e jour du conflit.</p><h2>Le fait du jour</h2><p>Moins d’une heure après l’expiration de la trêve de Noël vendredi soir, <a…",
       "source": "20 Minutes",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.20minutes.fr/monde/ukraine/4272157-20261226-guerre-ukraine-fin-treve-noel-kiev-frappee-chauffage-zelensky-appelle-desescalade?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T17:13:31+00:00",
       "category": "International",
       "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Guerre en Ukraine : Dès la fin de la trêve de Noël, Kiev frappée et sans chauffage, Zelensky appelle à la désescalade ».",
       "coverage_sources": [
-        "France 24",
         "Le Figaro",
         "Mediapart",
         "France Culture",
@@ -2258,8 +2389,8 @@
         "20 Minutes",
         "Midi Libre"
       ],
-      "coverage_count": 7,
-      "mention_count": 9
+      "coverage_count": 6,
+      "mention_count": 7
     },
     {
       "id": "ac6f5b82de98",
@@ -2276,6 +2407,23 @@
       ],
       "coverage_count": 1,
       "mention_count": 1
+    },
+    {
+      "id": "3bf519fd241d",
+      "title": "Équateur : au moins 17 morts dans des glissements de terrain liés au phénomène El Niño",
+      "summary": "Au moins 17 personnes, selon un bilan publié vendredi 25 décembre, ont péri en Équateur dans des glissements de terrain causés par des pluies diluviennes liées au phénomène El Niño, dont les conséquences meurtrières frappent aussi le Paraguay et le Pérou.",
+      "source": "BFMTV",
+      "feed_rank": 21,
+      "url": "https://www.bfmtv.com/international/video-equateur-au-moins-17-morts-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_VN-202612260196.html",
+      "published_at": "2026-12-26T17:12:13+00:00",
+      "category": "Environnement",
+      "communication_angle": "Cette actualité rend visibles des enjeux environnementaux et des attentes envers les organisations. Toute communication associée doit s'appuyer sur des éléments vérifiables et relier les promesses à des actions concrètes. Pour travailler ce cas, partez du sujet précis — « Équateur : au moins 17 morts dans des glissements de terrain liés au phénomène El Niño » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
+      "coverage_sources": [
+        "BFMTV",
+        "Euronews"
+      ],
+      "coverage_count": 2,
+      "mention_count": 2
     },
     {
       "id": "c471983cedd2",
@@ -2378,7 +2526,7 @@
       "title": "Ardoises ou tuiles : pourquoi les toits de Nantes sont-ils différents entre le nord et le sud ?",
       "summary": "Vue du ciel, Nantes change de couleur de part et d’autre de la Loire. Au nord, l'ardoise domine, au sud, c'est la tuile. Le 20H de TF1 remonte le temps pour vous expliquer cette curiosité architecturale.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 10,
+      "feed_rank": 11,
       "url": "https://www.tf1info.fr/traditions-et-patrimoine/video-reportage-tf1-ardoises-ou-tuiles-pourquoi-les-toits-de-nantes-sont-ils-differents-entre-le-nord-et-le-sud-2484485.html",
       "published_at": "2026-12-26T17:06:35+00:00",
       "category": "Société",
@@ -2394,7 +2542,7 @@
       "title": "« Elles gardent la trace » de « l’agriculture ancienne » : une carte inédite dévoile l’état de nos forêts anciennes pour mieux les protéger",
       "summary": "Une collaboration entre l’Inrae et l’IGN a permis de produire la carte des forêts anciennes du territoire européen de la France à partir de la première carte d’état-major datant de 1 850",
       "source": "Sud Ouest",
-      "feed_rank": 3,
+      "feed_rank": 4,
       "url": "https://www.sudouest.fr/environnement/foret/elles-gardent-la-trace-de-l-agriculture-ancienne-une-carte-inedite-devoile-l-etat-de-nos-forets-anciennes-pour-mieux-les-proteger-32036197.php",
       "published_at": "2026-12-26T17:05:58+00:00",
       "category": "Environnement",
@@ -2426,7 +2574,7 @@
       "title": "Série « La Table de Noël ». Emily Harrop, championne olympique de ski alpinisme : « À ma table, il faudrait Mister Bean parce qu’il me fait rire »",
       "summary": "Roger Federer ou Pierre Niney, Simone Veil ou Marion Haerty… qui inviter à sa table des fêtes ? Nous avons demandé à des sportifs des pays de Savoie avec quels convives de renom, que ce soit des artistes, des sportifs ou des politiques, ils aimeraient partager un bon repas pendant les fêtes et avec quel menu. Aujourd’hui, Emily Harrop (ski-alpinisme, 29…",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.ledauphine.com/sport/2026/12/26/emily-harrop-championne-olympique-de-ski-alpinisme-a-ma-table-il-faudrait-mister-bean-parce-qu-il-me-fait-rire",
       "published_at": "2026-12-26T17:05:00+00:00",
       "category": "Culture",
@@ -2506,7 +2654,7 @@
       "title": "\"Le moindre recoin va être optimisé\" : pour faire face aux canicules, la ville de Pau lance la plantation de 1.000 arbres",
       "summary": "Les canicules bouleversent nos habitudes, surtout en ville. La végétalisation est plus que jamais une urgence, et certaines municipalités se lancent dans de grands travaux. À Pau, un millier d'arbres sont en train d'être plantés, un défi de taille en milieu urbain.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.tf1info.fr/environnement-ecologie/mille-arbres-pour-faire-respirer-la-ville-de-pau-2484946.html",
       "published_at": "2026-12-26T17:00:42+00:00",
       "category": "Environnement",
@@ -2538,7 +2686,7 @@
       "title": "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »",
       "summary": "L’essor, aux côtés de menaces terroristes classiques, de nouvelles trajectoires doit inviter les autorités à adapter la politique de lutte contre la radicalisation, explique Laurence Bindner, spécialiste de la communication des groupes extrémistes violents, dans une tribune au « Monde ».",
       "source": "Le Monde",
-      "feed_rank": 15,
+      "feed_rank": 12,
       "url": "https://www.lemonde.fr/idees/article/2026/12/26/nous-assistons-a-une-forme-de-radicalisation-composite-a-la-carte-ou-chacun-se-forge-une-ideologie-ultrapersonnalisee_6825516_3232.html",
       "published_at": "2026-12-26T17:00:13+00:00",
       "category": "Médias & communication",
@@ -2586,7 +2734,7 @@
       "title": "Réveillon de la Saint-Sylvestre : cinq spectacles pour passer à 2027 dans la région",
       "summary": "De Biarritz à La Rochelle en passant par Bordeaux et Billère, voici cinq événements auxquels assister le 31 décembre pour clôturer 2026 en beauté",
       "source": "Sud Ouest",
-      "feed_rank": 4,
+      "feed_rank": 5,
       "url": "https://www.sudouest.fr/culture/theatre/reveillon-de-fin-d-annee-cinq-spectacles-pour-passer-a-2027-dans-la-region-32017378.php",
       "published_at": "2026-12-26T17:00:00+00:00",
       "category": "Société",
@@ -2602,7 +2750,7 @@
       "title": "« Quand je mange une éclade, j’ai un paysage, une saison, un goût, des lieux ». Blandine Giambiasi cuisine et dessine la nature des pertuis charentais",
       "summary": "Blandine Giambiasi prétend n’être ni cartographe ni botaniste, mais elle dessine des cartes et cueille des plantes sauvages... et publie des livres. Elle arpente les sentiers, les forêts et les chemins",
       "source": "Sud Ouest",
-      "feed_rank": 5,
+      "feed_rank": 6,
       "url": "https://www.sudouest.fr/environnement/mer/quand-je-mange-une-eclade-j-ai-un-paysage-une-saison-un-gout-des-lieux-blandine-giambiasi-cuisine-et-dessine-la-nature-des-pertuis-charentais-31751024.php",
       "published_at": "2026-12-26T17:00:00+00:00",
       "category": "Culture",
@@ -2634,7 +2782,7 @@
       "title": "Dans cette ville belge, les employés auront droit à un congé payé pour la mort de leur animal dès le 1ᵉʳ janvier 2027",
       "summary": "La commune belge de Molenbeek a voté un nouveau congé pour ses 1.100 agents. Ils pourront s’absenter lorsque leur animal de compagnie décède. Le congé entre en vigueur le 1ᵉʳ janvier.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 12,
+      "feed_rank": 13,
       "url": "https://www.tf1info.fr/societe/dans-cette-ville-belge-les-employes-auront-droit-a-un-conge-paye-pour-la-mort-de-leur-animal-des-le-1er-janvier-2027-2483256.html",
       "published_at": "2026-12-26T17:00:00+00:00",
       "category": "Politique",
@@ -2724,7 +2872,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "935c18645749",
@@ -2779,7 +2927,7 @@
       "title": "Cyclo-cross. Une bonne gamelle et une 27e victoire de suite : van der Poel s'impose encore en Belgique",
       "summary": "Le Néerlandais, malgré une belle frayeur, a remporté ce samedi à Gavere (Belgique) un 27e succès de suite en cyclo-cross.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.ledauphine.com/sport/2026/12/26/une-bonne-gamelle-et-une-27e-victoire-de-suite-van-der-poel-s-impose-encore-en-belgique",
       "published_at": "2026-12-26T16:51:00+00:00",
       "category": "Société",
@@ -2843,7 +2991,7 @@
       "title": "Disparition de Luka: \"On est plus que déterminé à retrouver mon fils\", déclare le père du jeune homme Steve Gaugein",
       "summary": "Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.",
       "source": "BFMTV",
-      "feed_rank": 24,
+      "feed_rank": 25,
       "url": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-on-est-plus-que-determine-a-retrouver-mon-fils-declare-le-pere-du-jeune-homme-steve-gaugein_VN-202612260189.html",
       "published_at": "2026-12-26T16:45:05+00:00",
       "category": "Société",
@@ -2871,22 +3019,6 @@
       "mention_count": 1
     },
     {
-      "id": "dbb7b6e2ab82",
-      "title": "Panne d'un système de refroidissement sur l'ISS: nouvelle sortie spatiale pour deux astronautes dimanche",
-      "summary": "Une panne d'un système de refroidissement va obliger deux astronautes de l'ISS à une nouvelle sortie dans l'espace ce dimanche. La Nasa a indiqué que les membres d'équipage étaient en sécurité car un autre circuit de refroidissement existe et qu'il fonctionne normalement.",
-      "source": "BFMTV",
-      "feed_rank": 25,
-      "url": "https://www.bfmtv.com/sciences/panne-d-un-systeme-de-refroidissement-sur-l-iss-nouvelle-sortie-spatiale-pour-deux-astronautes-dimanche_AD-202612260188.html",
-      "published_at": "2026-12-26T16:43:00+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "La difficulté ici est de rendre un résultat complexe accessible sans le sur-vendre. Un communicant doit distinguer une piste de recherche d'une application confirmée, expliquer ce qui a réellement été démontré et citer l'équipe ou la publication à l'origine du résultat. Sujet suivi : « Panne d'un système de refroidissement sur l'ISS: nouvelle sortie spatiale pour deux astronautes dimanche ».",
-      "coverage_sources": [
-        "BFMTV"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "135f9ee9ca76",
       "title": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine",
       "summary": "Ce phénomène naturel, qui survient de manière particulièrement forte aux alentours de Noël, accable une partie du continent depuis plusieurs semaines. Cette année, il est extrêmement intense et atteint des records selon les météorologues. Ses effets se font lourdement ressentir en Équateur, au Pérou, ou encore au Paraguay.",
@@ -2907,19 +3039,16 @@
       "title": "El Niño : Un glissement de terrain mortel en Équateur, une ville évacuée au Paraguay",
       "summary": "<p>Le phénomène climatique El Niño continue de faire des ravages en Amérique latine. Le Paraguay a ordonné ce samedi 26 décembre l’évacuation préventive d’une ville de 7.500 habitants, après un glissement de terrain qui a tué 17 personnes en Équateur.</p><p>A quelque 150 kilomètres au sud de <a…",
       "source": "20 Minutes",
-      "feed_rank": 11,
+      "feed_rank": 12,
       "url": "https://www.20minutes.fr/monde/4272155-20261226-el-nino-glissement-terrain-mortel-equateur-ville-evacuee-paraguay?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T16:41:22+00:00",
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « El Niño : Un glissement de terrain mortel en Équateur, une ville évacuée au Paraguay » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "France 24",
-        "BFMTV",
-        "Euronews",
         "20 Minutes"
       ],
-      "coverage_count": 4,
-      "mention_count": 4
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "2535e7933464",
@@ -2958,7 +3087,7 @@
       "title": "Une opération de Trump à Cuba ? Un navire militaire américain repéré par des touristes au large de l'île",
       "summary": "Donald Trump multiplie les menaces d'intervention militaire sur l'île depuis plusieurs semaines. Un navire militaire américain a été repéré vendredi par des touristes à une dizaine de kilomètres au large de Cuba. Il s'agit de l'USS Hershel \"Woody\" Williams, équipé notamment de plusieurs hélicoptères.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 13,
+      "feed_rank": 14,
       "url": "https://www.tf1info.fr/international/une-operation-de-trump-a-cuba-un-navire-militaire-americain-repere-par-des-touristes-au-large-de-l-ile-2484959.html",
       "published_at": "2026-12-26T16:39:16+00:00",
       "category": "Société",
@@ -3016,7 +3145,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "cbcd65f31543",
@@ -3039,7 +3168,7 @@
       "title": "« Roulez plus vite, il reste encore de la place au cimetière » : quand un village manie l’humour noir pour inciter les conducteurs à la prudence",
       "summary": "Dans le Val-d’Oise, une maire a placé ce panneau à l’entrée de son village pour inciter les automobilistes à lever le pied lorsqu’ils le traversent",
       "source": "Sud Ouest",
-      "feed_rank": 6,
+      "feed_rank": 7,
       "url": "https://www.sudouest.fr/societe/securite-routiere/roulez-plus-vite-il-reste-encore-de-la-place-au-cimetiere-quand-un-village-manie-l-humour-noir-pour-inciter-les-conducteurs-a-la-prudence-32036032.php",
       "published_at": "2026-12-26T16:33:52+00:00",
       "category": "Politique",
@@ -3087,7 +3216,7 @@
       "title": "Retour de l'amandier : comment ces calissons d'Aix sont (re)devenus \"un produit 100% Provence\"",
       "summary": "À Aix-en-Provence, les calissons du Roy René sont désormais fabriqués avec des amandes 100% françaises. Un choix qui relance la production locale, mais augmente de 25% les coûts de fabrication. Une équipe de TF1 a rencontré des producteurs d'amandes et de calissons en Provence.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 14,
+      "feed_rank": 15,
       "url": "https://www.tf1info.fr/regions/video-reportage-retour-de-l-amandier-comment-ces-calissons-d-aix-sont-re-devenus-un-produit-100-provence-2484941.html",
       "published_at": "2026-12-26T16:30:44+00:00",
       "category": "Société",
@@ -3119,7 +3248,7 @@
       "title": "Interview : « L’IA nous enchaîne en nous rendant service », l’analyse de l’essayiste Antoine Buéno",
       "summary": "Pour Antoine Buéno, spécialiste en prospective, l’intelligence artificielle nous domine parce qu’elle nous est chaque jour plus indispensable. Un pouvoir inédit, implacable. Et ce n’est qu’un début",
       "source": "Sud Ouest",
-      "feed_rank": 7,
+      "feed_rank": 8,
       "url": "https://www.sudouest.fr/economie/economie-du-numerique/interview-l-ia-nous-enchaine-en-nous-rendant-service-l-analyse-de-l-essayiste-antoine-bueno-31999715.php",
       "published_at": "2026-12-26T16:30:00+00:00",
       "category": "Sciences & tech",
@@ -3135,7 +3264,7 @@
       "title": "Yvelines. Une coiffeuse victime d'un home-jacking à Trappes le soir de Noël, près de 10 000 euros dérobés",
       "summary": "Deux individus cagoulés se sont introduits chez une commerçante vendredi 25 décembre. Les deux intrus sont toujours en fuite.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 17,
+      "feed_rank": 18,
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/26/une-coiffeuse-victime-d-un-home-jacking-a-trappes-le-soir-de-noel-pres-de-10-000-euros-derobes",
       "published_at": "2026-12-26T16:30:00+00:00",
       "category": "Économie",
@@ -3161,24 +3290,6 @@
       ],
       "coverage_count": 1,
       "mention_count": 1
-    },
-    {
-      "id": "68759cb8091a",
-      "title": "🔴 Une adolescente de 15 ans recherchée par 250 bénévoles en Meurthe-et-Moselle",
-      "summary": "Joy Valentin, quinze ans, est recherchée en Meurthe-et-Moselle depuis sa disparition dans la nuit de mercredi à jeudi. Sa trottinette et sa cigarette électronique ont été retrouvées, sans autre trace de l’adolescente.",
-      "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 15,
-      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-une-adolescente-de-15-ans-recherchee-par-250-benevoles-en-meurthe-et-moselle-18775-2484965.html",
-      "published_at": "2026-12-26T16:25:08+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « 🔴 Une adolescente de 15 ans recherchée par 250 bénévoles en Meurthe-et-Moselle » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "TF1 Info (TF1 / LCI)"
-      ],
-      "coverage_count": 3,
-      "mention_count": 3
     },
     {
       "id": "e1f8b7b1c188",
@@ -3217,7 +3328,7 @@
       "title": "Irak : Un groupe pro-iranien menace l’ambassade américaine à Bagdad, Téhéran appelle à la « retenue »",
       "summary": "<p>La situation reste tendue au Moyen-Orient. Ce samedi, l’Irak a averti qu’il frapperait d’une « main de fer » ceux qui portent atteinte à la sécurité du pays, après des menaces du groupe pro-iranien Kataeb Hezbollah contre l’ambassade américaine. Selon une source de sécurité, les autorités viennent de lancer une « campagne d’arrestations », qui se…",
       "source": "20 Minutes",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.20minutes.fr/monde/4272153-20261226-irak-groupe-pro-iranien-menace-ambassade-americaine-bagdad-teheran-appelle-retenue?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T16:23:19+00:00",
       "category": "Politique",
@@ -3265,7 +3376,7 @@
       "title": "La Réunion : suspecté de l’assassinat de son ex-compagne, un homme écroué",
       "summary": "Anny Chow Ting Cheung, 50 ans, avait été retrouvée morte dans la piscine de sa maison, le corps lesté de poids. Son ex-compagnon, suspecté d’être l’auteur de ce féminicide, vient d’être mis en examen et placé en détention provisoire.",
       "source": "Libération",
-      "feed_rank": 3,
+      "feed_rank": 6,
       "url": "https://www.liberation.fr/societe/droits-des-femmes/la-reunion-suspecte-de-lassassinat-de-son-ex-compagne-un-homme-ecroue-20261226_3PAW6L3QOZDYNNH33YHEMLBPEE/",
       "published_at": "2026-12-26T16:20:19+00:00",
       "category": "Société",
@@ -3281,7 +3392,7 @@
       "title": "Menace américaine sur Cuba : Donald Trump peut-il appliquer la même méthode qu'au Venezuela ?",
       "summary": "Cuba et le Venezuela, même combat pour Donald Trump ? Un an après la capture de Nicolas Maduro, le locataire de la Maison Blanche menace d'intervenir sur le territoire cubain. Invité sur LCI, samedi 26 décembre, le géopolitologue Sébastien Regnault décrypte cette possible opération militaire des États-Unis.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 16,
+      "feed_rank": 17,
       "url": "https://www.tf1info.fr/international/video-menace-americaine-sur-cuba-le-venezuela-etait-beaucoup-plus-desorganise-moins-structure-affirme-sur-lci-sebastien-regnault-2484958.html",
       "published_at": "2026-12-26T16:18:38+00:00",
       "category": "International",
@@ -3304,22 +3415,6 @@
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Avalanches : voici les deux départements placés en vigilance jaune ce dimanche » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "CNews"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "3c5dff8b59a2",
-      "title": "Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition",
-      "summary": "Le 17 décembre, le tribunal de première instance d’Abidjan a annulé l’élection de Tidjane Thiam à la tête du Parti démocratique de Côte d’Ivoire (PDCI), et ordonné la désignation d’un chef par intérim.",
-      "source": "Le Monde",
-      "feed_rank": 12,
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html",
-      "published_at": "2026-12-26T16:17:02+00:00",
-      "category": "Société",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition ».",
-      "coverage_sources": [
-        "Le Monde"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -3371,7 +3466,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "cac7eb9cb227",
@@ -3438,22 +3533,6 @@
       "mention_count": 1
     },
     {
-      "id": "afcb8063f282",
-      "title": "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides",
-      "summary": "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025.",
-      "source": "Le Monde",
-      "feed_rank": 9,
-      "url": "https://www.lemonde.fr/societe/article/2026/12/26/j-entends-votre-souffrance-on-va-trouver-une-solution-anna-a-tours-avec-l-equipe-soignante-du-3114-la-ligne-d-ecoute-pour-prevenir-les-suicides_6825510_3224.html",
-      "published_at": "2026-12-26T16:00:12+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « « J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suici » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Le Monde"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
       "id": "50cb1a89e8ed",
       "title": "On a classé tous les films de David Fincher, du pire au meilleur",
       "summary": "Alors que Netflix vient de sortir “Les Nouvelles Mésaventures de Cliff Booth”, nous nous sommes penchés sur la filmographie complète de David Fincher. “Panic Room”, “The Killer”, “Seven”… découvrez notre film préféré du réalisateur américain.",
@@ -3490,7 +3569,7 @@
       "title": "Santé. Après les fêtes : quel est le meilleur sport pour brûler les calories en trop ?",
       "summary": "Les repas de fin d’année sont souvent riches. Heureusement, il existe des sports efficaces pour retrouver la forme et éliminer les excès caloriques de ces festins. Voici quelques activités physiques simples à pratiquer qui vous aideront à brûler un maximum de calories accumulées durant les fêtes.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 18,
+      "feed_rank": 19,
       "url": "https://www.ledauphine.com/magazine-sante/2026/12/26/apres-les-fetes-quel-est-le-meilleur-sport-pour-bruler-les-calories-en-trop",
       "published_at": "2026-12-26T16:00:00+00:00",
       "category": "Sport",
@@ -3580,46 +3659,41 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "f1a0296cd5a3",
       "title": "Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth",
       "summary": "<p>La trêve aura été de courte durée. À peine Noël passé, le Hezbollah a repris sa mobilisation contre le gouvernement libanais. Pneus en flammes, routes jonchées de décombres et voyageurs à pied : le mouvement pro-iranien a bloqué ce samedi 26 décembre les axes routiers menant à l’aéroport de Beyrouth. Depuis le début de la contestation début décembre,…",
       "source": "20 Minutes",
-      "feed_rank": 8,
+      "feed_rank": 9,
       "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T15:49:35+00:00",
       "category": "International",
       "communication_angle": "Cette mobilisation révèle un écart possible entre le discours des organisations et l'expérience vécue par leurs publics. Elle demande d'écouter les revendications, de reconnaître les impacts concrets et d'éviter les formules toutes faites qui risquent d'envenimer le dialogue. Sujet suivi : « Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "RFI",
         "CNews",
         "Sud Ouest",
         "20 Minutes"
       ],
-      "coverage_count": 6,
-      "mention_count": 6
+      "coverage_count": 3,
+      "mention_count": 3
     },
     {
       "id": "7b475250c719",
       "title": "Espace : deux astronautes vont effectuer une nouvelle sortie dimanche pour tenter de réparer la Station spatiale internationale",
       "summary": "Deux astronautes de la Station spatiale internationale (ISS) vont effectuer une seconde sortie orbitale afin de poursuivre le dépannage d’un système de refroidissement défectueux",
       "source": "Sud Ouest",
-      "feed_rank": 9,
+      "feed_rank": 10,
       "url": "https://www.sudouest.fr/sciences-et-technologie/espace/espace-deux-astronautes-vont-effectuer-une-nouvelle-sortie-dimanche-pour-tenter-de-reparer-la-station-spatiale-internationale-32035639.php",
       "published_at": "2026-12-26T15:41:22+00:00",
       "category": "Sciences & tech",
       "communication_angle": "La difficulté ici est de rendre un résultat complexe accessible sans le sur-vendre. Un communicant doit distinguer une piste de recherche d'une application confirmée, expliquer ce qui a réellement été démontré et citer l'équipe ou la publication à l'origine du résultat. Sujet suivi : « Espace : deux astronautes vont effectuer une nouvelle sortie dimanche pour tenter de réparer la Station spatiale internationale ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "Sud Ouest"
       ],
-      "coverage_count": 3,
-      "mention_count": 3
+      "coverage_count": 1,
+      "mention_count": 1
     },
     {
       "id": "776617285f8e",
@@ -3674,7 +3748,7 @@
       "title": "\"Malheureusement, cette année le Père Noël doit passer à l'hôpital\" : atteint d'une leucémie, le petit Gabin toujours dans l'attente d'une greffe",
       "summary": "Gabin, 2 ans, cherche un donneur de moelle osseuse pour guérir de sa maladie, une leucémie. Sa famille a lancé un appel au don en septembre dernier dans l'espoir de voir naître un élan de solidarité. Eddy et Fanny, les parents du petit garçon, ont donné des nouvelles de leur fils dans un message posté sur le réseau social Instagram.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 17,
+      "feed_rank": 18,
       "url": "https://www.tf1info.fr/societe/malheureusement-cette-annee-le-pere-noel-doit-passer-a-l-hopital-malade-d-une-leucemie-le-petit-gabin-2-ans-toujours-dans-l-attente-d-une-greffe-de-moelle-osseuse-2484955.html",
       "published_at": "2026-12-26T15:33:12+00:00",
       "category": "Société",
@@ -3684,23 +3758,6 @@
       ],
       "coverage_count": 1,
       "mention_count": 1
-    },
-    {
-      "id": "945051c64f14",
-      "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
-      "summary": "L'ancien Premier ministre donne rendez-vous à ses partisans pour protester contre le soutien de députés arabes israéliens à la coalition conduite par Gadi Eisenkot.",
-      "source": "Franceinfo (TV)",
-      "feed_rank": 6,
-      "url": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html#xtor=RSS-3-[lestitres]",
-      "published_at": "2026-12-26T15:32:54+00:00",
-      "category": "Politique",
-      "communication_angle": "Cette mobilisation révèle un écart possible entre le discours des organisations et l'expérience vécue par leurs publics. Elle demande d'écouter les revendications, de reconnaître les impacts concrets et d'éviter les formules toutes faites qui risquent d'envenimer le dialogue. Sujet suivi : « En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot ».",
-      "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)"
-      ],
-      "coverage_count": 2,
-      "mention_count": 2
     },
     {
       "id": "a599ebddf2da",
@@ -3723,7 +3780,7 @@
       "title": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
       "summary": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans.",
       "source": "Le Monde",
-      "feed_rank": 11,
+      "feed_rank": 13,
       "url": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
       "published_at": "2026-12-26T15:30:04+00:00",
       "category": "Société",
@@ -3739,7 +3796,7 @@
       "title": "\"On gagne du temps\" : face à la Russie, \"il y a une prudence générale de l'Otan\", assure le général François Chauvancy sur LCI",
       "summary": "La position de l'Otan vis-à-vis de la Russie fait régulièrement parler. La présence d'un engin volant dans le ciel finlandais, qui appartiendrait à Moscou, relance une nouvelle fois le débat. Sur LCI, samedi 26 décembre, le général François Chauvancy analyse la posture de l'alliance.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 18,
+      "feed_rank": 19,
       "url": "https://www.tf1info.fr/international/video-on-gagne-du-temps-face-a-la-russie-il-y-a-une-prudence-generale-de-l-otan-assure-sur-lci-le-general-francois-chauvancy-2484948.html",
       "published_at": "2026-12-26T15:28:09+00:00",
       "category": "International",
@@ -3787,7 +3844,7 @@
       "title": "Inondations, coulées de boue... Le phénomène climatique El Niño frappe encore l'Amérique du Sud",
       "summary": "Au Pérou, une coulée de boue a fait au moins 73 morts et une soixantaine de personnes restent disparues. Au Paraguay, les autorités redoutent une nouvelle montée des eaux après une crue record.",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 19,
+      "feed_rank": 20,
       "url": "https://www.tf1info.fr/environnement-ecologie/videos/video-inondations-coulees-de-boue-le-phenomene-climatique-el-nino-frappe-encore-l-amerique-du-sud-3185-2484962.html",
       "published_at": "2026-12-26T15:20:07+00:00",
       "category": "Environnement",
@@ -3835,7 +3892,7 @@
       "title": "A Toulouse, l’incendie qui a visé le principal fournisseur de matériel de maintien de l’ordre revendiqué par des militants anti-violences policières",
       "summary": "Deux bureaux du groupe Etienne Lacroix ont brûlé mercredi 23 décembre à Muret. Dans un texte publié par le média «Contre attaque», un collectif anonyme revendique un «sabotage» en réponse aux violences des forces de l’ordre.",
       "source": "Libération",
-      "feed_rank": 4,
+      "feed_rank": 7,
       "url": "https://www.liberation.fr/societe/police-justice/a-toulouse-lincendie-qui-a-vise-le-principal-fournisseur-de-materiel-de-maintien-de-lordre-revendique-par-des-militants-anti-violences-policieres-20261226_QCJEOGS6WVBOLNXD35NMZXCJMI/",
       "published_at": "2026-12-26T15:13:39+00:00",
       "category": "Médias & communication",
@@ -3909,7 +3966,7 @@
         "RFI"
       ],
       "coverage_count": 2,
-      "mention_count": 3
+      "mention_count": 1
     },
     {
       "id": "cdfad788bd9b",
@@ -3948,7 +4005,7 @@
       "title": "Basket-ball - Elite 2. En confiance après sa démonstration face à Antibes, Aix Maurienne peut-il enchaîner à Evreux ?",
       "summary": "Pour leur dernier match de l’année 2026, les joueurs d’Aix Maurienne (14e) joueront à 17h, ce dimanche, sur le parquet d’Évreux (13e). Une victoire leur permettrait de se placer idéalement dans la course à la qualification en play-in.",
       "source": "Le Dauphiné Libéré",
-      "feed_rank": 19,
+      "feed_rank": 20,
       "url": "https://www.ledauphine.com/sport/2026/12/26/aix-maurienne-veut-enfoncer-le-clou",
       "published_at": "2026-12-26T15:05:00+00:00",
       "category": "Sport",
@@ -3974,7 +4031,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "1ebd1390d7b2",
@@ -4125,7 +4182,7 @@
       "title": "Eure : un enfant et sa mère grièvement blessés, percutés par deux trains",
       "summary": "Les deux victimes ont été transportées au CHU de Rouen en \"urgence absolue\", a déclaré la sous-préfète des Andelys Myriam Leheilleix. Les circonstances de l'accident sont, pour le moment, encore floues",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 22,
+      "feed_rank": 23,
       "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-eure-un-enfant-et-sa-mere-grievement-blesses-percutes-par-deux-trains-79111-2484957.html",
       "published_at": "2026-12-26T14:40:07+00:00",
       "category": "Société",
@@ -4168,7 +4225,7 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "eff58db7be65",
@@ -4182,22 +4239,6 @@
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Météo : vers l'apparition de flocons en fin de semaine prochaine à Paris ? » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "CNews"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "2380713ca2a5",
-      "title": "Chamonix. + 2€ pour l'aller et retour : traverser le tunnel du Mont-Blanc coûtera plus cher en 2027",
-      "summary": "Au Nouvel An, motards, automobilistes et transporteurs verront les péages augmenter au rythme de l’inflation. Cette hausse intervient au terme d’une année sans longue fermeture, où les poids lourds ont nettement progressé.",
-      "source": "Le Dauphiné Libéré",
-      "feed_rank": 20,
-      "url": "https://www.ledauphine.com/economie/2026/12/26/2-pour-l-aller-et-retour-traverser-le-tunnel-du-mont-blanc-coutera-plus-cher-en-2027",
-      "published_at": "2026-12-26T14:36:00+00:00",
-      "category": "Économie",
-      "communication_angle": "La hausse des prix touche directement les arbitrages quotidiens et la perception de la valeur. Les marques doivent examiner la sensibilité au prix, justifier leurs promesses par des bénéfices tangibles et éviter les messages déconnectés des contraintes vécues. Sujet suivi : « Chamonix. + 2€ pour l'aller et retour : traverser le tunnel du Mont-Blanc coûtera plus cher en 2027 ».",
-      "coverage_sources": [
-        "Le Dauphiné Libéré"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -4219,6 +4260,22 @@
       "mention_count": 1
     },
     {
+      "id": "95ac7504613c",
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : trottinette et téléphone retrouvés, enquête judiciaire, battue citoyenne… Ce que l’on sait",
+      "summary": "Une battue citoyenne a été organisée ce samedi le long du canal à Bauzémont en Meurthe-et-Moselle, pour tenter de trouver des indices après la disparition inquiétante de Joy Valentin, 15 ans",
+      "source": "Sud Ouest",
+      "feed_rank": 12,
+      "url": "https://www.sudouest.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-trottinette-retrouvee-enquete-judiciaire-battue-citoyenne-ce-que-l-on-sait-32035089.php",
+      "published_at": "2026-12-26T14:29:11+00:00",
+      "category": "Société",
+      "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « Disparition de Joy Valentin en Meurthe-et-Moselle : trottinette et téléphone retrouvés, enquête judiciaire, battue citoyenne… Ce que l’on sait ».",
+      "coverage_sources": [
+        "Sud Ouest"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
       "id": "778e71639901",
       "title": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
       "summary": "Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain.",
@@ -4233,14 +4290,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "7ae544a5679c",
       "title": "Incendies, évacuations, dévastations… Un été 2026 sous le signe du feu",
       "summary": "Retour en images sur un été marqué par des incendies hors normes. En tout, ce sont plus de 260 000 personnes qui ont été évacuées à l’été 2026. ­Du jamais-vu en France.",
       "source": "Libération",
-      "feed_rank": 5,
+      "feed_rank": 8,
       "url": "https://www.liberation.fr/plus/numeros-speciaux/incendies-evacuations-devastations-un-ete-2026-sous-le-signe-du-feu-20261226_XIWPD6XIU5CI3FUWEJKC4SDTDQ/",
       "published_at": "2026-12-26T14:26:00+00:00",
       "category": "Environnement",
@@ -4320,7 +4377,7 @@
       "title": "Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit",
       "summary": "Au moment où les inondations ont déjà fait 28 morts dans ce pays d’Amérique du Sud depuis le 8 décembre, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres enregistrés en mai 1983.",
       "source": "Libération",
-      "feed_rank": 8,
+      "feed_rank": 11,
       "url": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/",
       "published_at": "2026-12-26T14:13:46+00:00",
       "category": "Environnement",
@@ -4342,8 +4399,6 @@
       "category": "Société",
       "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre et placé en détention provisoire » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
         "Le Monde",
         "Le Figaro",
         "TF1 Info (TF1 / LCI)",
@@ -4357,8 +4412,8 @@
         "Midi Libre",
         "Paris Match"
       ],
-      "coverage_count": 14,
-      "mention_count": 16
+      "coverage_count": 12,
+      "mention_count": 14
     },
     {
       "id": "3ca93c4ca609",
@@ -4509,27 +4564,11 @@
       "title": "\"Avis de tempête\" : traversée rocambolesque avec Christian Clavier",
       "summary": "Un morceau de patrimoine nous relie à l’Italie : la Joconde, peinte par l’Italien Léonard de Vinci. Mais dans les années 60, le ministre de la Culture, André Malraux, a décidé de la prêter aux Américains en signe d’amitié. Cela a fait beaucoup parler à l'époque. Cette histoire est aujourd’hui portée à l'écran par Christian Clavier dans la comédie \"Avis…",
       "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 24,
+      "feed_rank": 25,
       "url": "https://www.tf1info.fr/culture/videos/video-avis-de-tempete-traversee-rocambolesque-avec-christian-clavier-43007-2484954.html",
       "published_at": "2026-12-26T13:55:11+00:00",
       "category": "Environnement",
       "communication_angle": "L'événement rend un enjeu environnemental concret pour les territoires et les publics. Les communicants doivent privilégier des données attribuées, expliquer l'impact local et relier les engagements écologiques à des actions mesurables afin d'éviter le greenwashing. Sujet suivi : « \"Avis de tempête\" : traversée rocambolesque avec Christian Clavier ».",
-      "coverage_sources": [
-        "TF1 Info (TF1 / LCI)"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "f2e77876bf7f",
-      "title": "\"On a tout digitalisé\" : face aux cyberattaques, \"il faudra penser aux données qu'il est nécessaire de garder en ligne\", estime un spécialiste",
-      "summary": "Le rôle pris par le digital dans notre société interroge. La protection de nos données est régulièrement mise à mal avec la multiplication des cyberattaques. Invité sur LCI, samedi 26 décembre, Thomas Lazzaroni, fondateur d'un site spécialisé, alerte sur la sécurité de nos informations en ligne.",
-      "source": "TF1 Info (TF1 / LCI)",
-      "feed_rank": 25,
-      "url": "https://www.tf1info.fr/high-tech/video-on-a-tout-digitalise-face-aux-cyberattaques-il-faudra-penser-aux-donnees-qu-il-est-necessaire-de-garder-en-ligne-estime-un-specialiste-2484937.html",
-      "published_at": "2026-12-26T13:48:28+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "Au-delà de l'incident technique, une cyberattaque devient un test de confiance. La communication doit expliquer ce qui est établi, ce qui est encore vérifié, qui est concerné et quelles mesures sont prises, avec des mises à jour régulières plutôt que des assurances prématurées. Sujet suivi : « \"On a tout digitalisé\" : face aux cyberattaques, \"il faudra penser aux données qu'il est nécessaire de garder en ligne\", estime un spécialiste ».",
       "coverage_sources": [
         "TF1 Info (TF1 / LCI)"
       ],
@@ -4567,7 +4606,7 @@
         "RFI"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "5f68a9afb996",
@@ -4596,9 +4635,6 @@
       "category": "Société",
       "communication_angle": "Un dossier judiciaire exige une grande rigueur de formulation : présomption d'innocence, faits établis et déclarations doivent être distingués. Pour une organisation, une prise de parole mal calibrée peut créer un risque juridique et amplifier l'atteinte à la réputation. Sujet suivi : « Un mois après sa sortie de prison, le rappeur Maes de nouveau arrêté au Maroc, soupçonné d'avoir commandité plusieurs assassinats ».",
       "coverage_sources": [
-        "France Info (Radio)",
-        "Franceinfo (TV)",
-        "RFI",
         "CNews",
         "Libération",
         "Sud Ouest",
@@ -4606,8 +4642,8 @@
         "Midi Libre",
         "Paris Match"
       ],
-      "coverage_count": 9,
-      "mention_count": 9
+      "coverage_count": 6,
+      "mention_count": 6
     },
     {
       "id": "17ce9529bb92",
@@ -4630,7 +4666,7 @@
       "title": "VIDEO. Japon : plus de 200 vols annulés ce samedi en raison de fortes chutes de neige",
       "summary": "Un violent blizzard perturbe fortement les transports aériens et routiers dans le nord et l’ouest du Japon en pleine période de vacances",
       "source": "Sud Ouest",
-      "feed_rank": 13,
+      "feed_rank": 14,
       "url": "https://www.sudouest.fr/international/asie/japon/video-japon-plus-de-200-vols-annules-ce-samedi-en-raison-de-fortes-chutes-de-neige-32034716.php",
       "published_at": "2026-12-26T13:33:26+00:00",
       "category": "Société",
@@ -4678,7 +4714,7 @@
       "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
       "summary": "Fadella Ouidef, 41 ans, est la cible de propos injurieux et racistes depuis son passage dans un programme de David Pujadas. Elle a saisi la justice et l’Arcom après une insulte proférée lundi par le polémiste Erik Tegnér, révèle «le Parisien» samedi 26 décembre.",
       "source": "Libération",
-      "feed_rank": 11,
+      "feed_rank": 14,
       "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
       "published_at": "2026-12-26T13:24:13+00:00",
       "category": "Médias & communication",
@@ -4694,7 +4730,7 @@
       "title": "La Réunion : Une enseignante retrouvée morte dans sa piscine, son ex-compagnon écroué après plus d’un mois de fuite",
       "summary": "<p>Un homme, soupçonné d’avoir assassiné son ex-compagne le 18 novembre dernier, dans le sud de l’île de la Réunion, a été mis en examen et placé en détention provisoire samedi 26 décembre, a appris l’AFP auprès du parquet de Saint-Pierre de La Réunion.</p><h2>En fuite depuis plus d’un mois</h2><p>Lesté d’un poids, le corps de cette professeure des…",
       "source": "20 Minutes",
-      "feed_rank": 13,
+      "feed_rank": 14,
       "url": "https://www.20minutes.fr/justice/4272148-20261226-reunion-enseignante-retrouvee-morte-piscine-ex-compagnon-ecroue-apres-plus-mois-fuite?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T13:24:09+00:00",
       "category": "Société",
@@ -4711,7 +4747,7 @@
       "title": "Insuffler de la bonne humeur au pays ? Vaste programme, et pas seulement pour les politiques !",
       "summary": "Alors que les deux tiers des Français voient le futur en noir, le pessimisme ambiant, sur lequel prospèrent les populismes, est propre aux démocraties qui ne déclarent pas l’avenir écrit d’avance. Pour le faire reculer, il faut multiplier les «images positives» en rendant visibles les rêves, les souhaits et les projets dans le débat public, analyse la…",
       "source": "Libération",
-      "feed_rank": 12,
+      "feed_rank": 15,
       "url": "https://www.liberation.fr/idees-et-debats/tribunes/insuffler-de-la-bonne-humeur-au-pays-vaste-programme-et-pas-seulement-pour-les-politiques-20261226_WXMVR2GAZFHKHCKEUSW5GNLYCA/",
       "published_at": "2026-12-26T13:19:54+00:00",
       "category": "Politique",
@@ -4883,6 +4919,24 @@
       "mention_count": 1
     },
     {
+      "id": "595eb047c1d5",
+      "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
+      "summary": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre.",
+      "source": "Le Monde",
+      "feed_rank": 16,
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
+      "published_at": "2026-12-26T12:52:57+00:00",
+      "category": "Société",
+      "communication_angle": "Cette mobilisation révèle un écart possible entre le discours des organisations et l'expérience vécue par leurs publics. Elle demande d'écouter les revendications, de reconnaître les impacts concrets et d'éviter les formules toutes faites qui risquent d'envenimer le dialogue. Sujet suivi : « Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot ».",
+      "coverage_sources": [
+        "France Info (Radio)",
+        "Franceinfo (TV)",
+        "Le Monde"
+      ],
+      "coverage_count": 3,
+      "mention_count": 2
+    },
+    {
       "id": "49cf44ba514e",
       "title": "Info ou opinion ? Comment faire le tri dans les débats",
       "summary": "Dans les médias et sur les réseaux sociaux, les débats occupent une place croissante. Mais ils véhiculent souvent plus d’opinions que d’informations. Quelques bons réflexes à adopter pour faire la part des choses.",
@@ -4910,6 +4964,22 @@
       "communication_angle": "Cette décision ou prise de position influe sur le débat public. Le communicant doit identifier les publics touchés, séparer annonce et mesure effective et anticiper les questions qui pourraient émerger. Pour travailler ce cas, partez du sujet précis — « Chypre du Nord : les partis favorables à la réunification forment un nouveau \"gouvernement\" » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
       "coverage_sources": [
         "Euronews"
+      ],
+      "coverage_count": 1,
+      "mention_count": 1
+    },
+    {
+      "id": "00854c387233",
+      "title": "Menaces russes en Finlande : après avoir abattu un probable missile russe, Helsinki dénonce une nouvelle violation de son espace aérien",
+      "summary": "Quelques heures seulement après une conférence de presse où il attribuait à Moscou l’engin abattu par les troupes finlandaises la veille, Helsinki a fait état d’une nouvelle violation de son espace aérien, vendredi 25 décembre, au large de Porvoo, dans le golfe de Finlande.",
+      "source": "Libération",
+      "feed_rank": 16,
+      "url": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/",
+      "published_at": "2026-12-26T12:39:31+00:00",
+      "category": "International",
+      "communication_angle": "Dans un contexte de conflit, les images et les récits circulent vite et peuvent être instrumentalisés. Les communicants doivent vérifier l'origine des contenus, dater les informations, contextualiser les chiffres et éviter de relayer des images choquantes ou non authentifiées. Sujet suivi : « Menaces russes en Finlande : après avoir abattu un probable missile russe, Helsinki dénonce une nouvelle violation de son espace aérien ».",
+      "coverage_sources": [
+        "Libération"
       ],
       "coverage_count": 1,
       "mention_count": 1
@@ -5063,7 +5133,7 @@
       "title": "Israël : malgré les violences racistes, Nétanyahou continue d’appeler aux manifestations contre Eisenkot",
       "summary": "L’ex-Premier ministre, évincé du pouvoir au début du mois, continue de demander à ses partisans de se rassembler, cette fois ce samedi 26 décembre. S’il leur demande d’éviter toutes violences, il continue de reproduire la rhétorique inflammatoire faisant des partis palestiniens israéliens des soutiens du Hamas.",
       "source": "Libération",
-      "feed_rank": 14,
+      "feed_rank": 17,
       "url": "https://www.liberation.fr/international/moyen-orient/israel-malgre-les-violences-racistes-netanyahou-continue-dappeler-aux-manifestations-contre-eisenkot-20261226_6WE7E6MAOBGQBOOUJ2M3UDOEJY/",
       "published_at": "2026-12-26T12:14:31+00:00",
       "category": "Société",
@@ -5095,7 +5165,7 @@
       "title": "Renault immobilise plus de 1 100 voitures Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
       "summary": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur.",
       "source": "Le Monde",
-      "feed_rank": 14,
+      "feed_rank": 11,
       "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
       "published_at": "2026-12-26T12:06:21+00:00",
       "category": "Environnement",
@@ -5169,14 +5239,14 @@
         "Franceinfo (TV)"
       ],
       "coverage_count": 2,
-      "mention_count": 2
+      "mention_count": 1
     },
     {
       "id": "2cf6fb8da4e2",
       "title": "Vendée : Un Gabonais sous OQTF conteste son assignation à résidence car le pointage est à « deux heures de marche »",
       "summary": "<p>La cour administrative d’appel de Nantes a rejeté sa requête. Un Gabonais de 26 ans, arrivé légalement en France en 2019 pour étudier, contestait son assignation à résidence à Saint-Christophe-du-Ligneron, en Vendée. Visé par une obligation de quitter le territoire français depuis janvier 2023, l’homme avait été interpellé pour conduite sans permis,…",
       "source": "20 Minutes",
-      "feed_rank": 18,
+      "feed_rank": 19,
       "url": "https://www.20minutes.fr/faits_divers/4272144-20261226-vendee-gabonais-sous-oqtf-conteste-assignation-residence-car-pointage-deux-heures-marche?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T11:57:54+00:00",
       "category": "Économie",
@@ -5235,7 +5305,7 @@
         "France Inter"
       ],
       "coverage_count": 3,
-      "mention_count": 3
+      "mention_count": 2
     },
     {
       "id": "c7f5f20b8ae5",
@@ -5322,7 +5392,7 @@
       "title": "« La Chronique des Bridgerton » : Netflix dévoile la date de sortie de la saison 5 et réserve une bonne surprise",
       "summary": "<p>Voilà un cadeau que les amateurs de romances en costumes et de potins à l’anglaise ne devraient pas chercher à revendre. Six ans jour pour jour après la mise en ligne de la première saison de <em>La Chronique des Bridgerton</em>, la plateforme de streaming a dévoilé, vendredi 25 décembre, la date de sortie et les premières images du cinquième volet de…",
       "source": "20 Minutes",
-      "feed_rank": 21,
+      "feed_rank": 22,
       "url": "https://www.20minutes.fr/arts-stars/serie/4272142-20261226-chronique-bridgerton-netflix-devoile-date-sortie-saison-5-reserve-bonne-surprise?at_medium=display&at_campaign=149",
       "published_at": "2026-12-26T11:36:23+00:00",
       "category": "Culture",
@@ -5601,86 +5671,6 @@
       "communication_angle": "Cette évolution autour de l'énergie confronte innovation, coût, usages et impact écologique. Elle fournit un cas utile pour communiquer sur une transition sans simplifier les arbitrages, en présentant les bénéfices, les limites et les preuves disponibles. Sujet suivi : « À la recherche de l’astre fantôme aux confins du système solaire ».",
       "coverage_sources": [
         "Mediapart"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "862416d2146f",
-      "title": "L’info du jour | 26 décembre 2026 - Mi-journée",
-      "summary": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 26 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le divertissement.",
-      "source": "Euronews",
-      "feed_rank": 11,
-      "url": "https://fr.euronews.com/video/2026/12/26/linfo-du-jour-26-decembre-2026-mi-journee",
-      "published_at": "2026-12-26T11:00:51+00:00",
-      "category": "International",
-      "communication_angle": "Le contexte international change la manière dont un événement est interprété selon les pays et les publics. Les communicants doivent vérifier les faits, donner les repères utiles et tenir compte des sensibilités locales. Pour travailler ce cas, partez du sujet précis — « L’info du jour | 26 décembre 2026 - Mi-journée » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Euronews"
-      ],
-      "coverage_count": 1,
-      "mention_count": 3
-    },
-    {
-      "id": "2fdad30bff88",
-      "title": "Six podcasts à suspense pour frissonner au chaud pendant les vacances de Noël",
-      "summary": "Polar, thriller ou dystopie ? Alors que France Inter diffuse sa superproduction “Cybernation”, voici six autres séries immersives que vos oreilles ne voudront plus lâcher.",
-      "source": "Télérama",
-      "feed_rank": 8,
-      "url": "https://www.telerama.fr/radio/six-podcasts-a-suspense-pour-frissonner-au-chaud-pendant-les-vacances-de-noel-7034514.php",
-      "published_at": "2026-12-26T11:00:06+00:00",
-      "category": "Culture",
-      "communication_angle": "Cette actualité culturelle montre comment une œuvre se construit une place dans l'attention collective. Les communicants peuvent observer le rôle de la bande-annonce, du bouche-à-oreille, des communautés de fans et du calendrier de sortie dans la visibilité d'un lancement. Sujet suivi : « Six podcasts à suspense pour frissonner au chaud pendant les vacances de Noël ».",
-      "coverage_sources": [
-        "Télérama"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "acb1420133b0",
-      "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français",
-      "summary": "DÉCRYPTAGE - Dotés d’un appétit insatiable, les deux groupes multiplient les ouvertures et le développement de leur réseau de franchises.",
-      "source": "Le Figaro",
-      "feed_rank": 18,
-      "url": "https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226",
-      "published_at": "2026-12-26T11:00:00+00:00",
-      "category": "Société",
-      "communication_angle": "Cette actualité révèle une attente ou une tension vécue par une partie de la population. Elle invite à écouter les personnes concernées, éviter les généralisations et choisir des formulations empathiques et précises. Pour travailler ce cas, partez du sujet précis — « McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français » — puis identifiez les publics concernés, le message à adapter et les preuves nécessaires avant de communiquer.",
-      "coverage_sources": [
-        "Le Figaro"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "95a5adbd21f7",
-      "title": "Savoie. Disparition inquiétante d’Antoine Tison : le survol en hélicoptère n’a rien donné, les recherches ne reprendront pas",
-      "summary": "Le Chambérien de 34 ans était toujours introuvable, ce vendredi 25 décembre, malgré un balayage aérien de zones non explorées par la gendarmerie. L’épaisseur du manteau neigeux, de plusieurs mètres, empêche pour le moment de nouvelles investigations à cause du risque avalanche.",
-      "source": "Le Dauphiné Libéré",
-      "feed_rank": 9,
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/26/disparition-inquietante-d-antoine-tison-le-survol-en-helicoptere-n-a-rien-donne-les-recherches-ne-reprendront-pas",
-      "published_at": "2026-12-26T11:00:00+00:00",
-      "category": "Sciences & tech",
-      "communication_angle": "La difficulté ici est de rendre un résultat complexe accessible sans le sur-vendre. Un communicant doit distinguer une piste de recherche d'une application confirmée, expliquer ce qui a réellement été démontré et citer l'équipe ou la publication à l'origine du résultat. Sujet suivi : « Savoie. Disparition inquiétante d’Antoine Tison : le survol en hélicoptère n’a rien donné, les recherches ne reprendront pas ».",
-      "coverage_sources": [
-        "Le Dauphiné Libéré"
-      ],
-      "coverage_count": 1,
-      "mention_count": 1
-    },
-    {
-      "id": "e7e31d7f57f4",
-      "title": "\"Je ne me résigne pas à un duel Mélenchon-Le Pen\" : le pari de Pascal Canfin pour unir les progressistes",
-      "summary": "Sa plate-forme peut-elle former un pont entre les candidats de \"l’espace progressiste\" ? Pascal Canfin, eurodéputé Renew, travaille, depuis un an et demi, avec l’économiste Eric Hazan et la maire de Quingey (Doubs), Sarah Faivre, à \"créer les conditions d’une coalition\". Nourri de son expérience à Bruxelles et Strasbourg, où il faut quotidiennement…",
-      "source": "L'Express",
-      "feed_rank": 4,
-      "url": "https://www.lexpress.fr/politique/je-ne-me-resigne-pas-a-un-duel-melenchon-le-pen-le-pari-de-pascal-canfin-pour-unir-les-progressistes-SWXLSVNU7FBEZDKUPAIL7W4SAA/",
-      "published_at": "2026-12-26T11:00:00+00:00",
-      "category": "Société",
-      "communication_angle": "Le résultat et la campagne se lisent aussi à travers les récits, les symboles et les publics mobilisés. Pour les communicants, c'est un cas d'école de segmentation des audiences, de cadrage des messages et de vérification des chiffres ou sondages avant toute reprise. Sujet suivi : « \"Je ne me résigne pas à un duel Mélenchon-Le Pen\" : le pari de Pascal Canfin pour unir les progressistes ».",
-      "coverage_sources": [
-        "L'Express"
       ],
       "coverage_count": 1,
       "mention_count": 1
